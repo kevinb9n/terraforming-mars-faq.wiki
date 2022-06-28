@@ -1,9 +1,9 @@
-Work in progress
+**Work in progress**
 
 # Terraforming Mars Comprehensive FAQ VERSION 1.7
 ## Compiled by Jeffrey Anchan
-### Transferred to Markdown by Robert Konigsberg
 
+Transferred to Markdown by Robert Konigsberg
 Source: https://boardgamegeek.com/filepage/199985/comprehensive-faq-and-card-clarification-reference
 
 ## Foreword
