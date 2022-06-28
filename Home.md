@@ -4,6 +4,7 @@
 ## Compiled by Jeffrey Anchan
 
 Transferred to Markdown by Robert Konigsberg
+
 Source: https://boardgamegeek.com/filepage/199985/comprehensive-faq-and-card-clarification-reference
 
 ## Foreword
