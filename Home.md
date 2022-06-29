@@ -127,7 +127,7 @@ on the picture of the moon itself. As soon as any card is put into play that hol
   * (Prelude) Along with their corporation and starting project cards, if playing the Prelude expansion each player selects 2 out of their 4 Preludes to play.
   * Note that everyone must make decisions on what corporation and Preludes they are playing, and what project cards they are keeping BEFORE corporations and Preludes are revealed by all players.
 
-**Starting Con1ditions**
+**Starting Conditions**
 
 7. In turn order, starting with the first player, each player first reveals and plays their corporation card, triggers any immediate corporation effects and gains all associated resources and/or production, pays for their starting cards (3 MC per card, 5 MC for Polyphemos and 1 MC for Terralabs), discards unselected project cards facedown in the discard pile, and returns unselected corporations to the box before the remaining players do the same one by one.
   * Note that this process occurs BEFORE the Prelude phase if playing with
@@ -690,9 +690,7 @@ Goal
 variant
 TR
 production*  Government?
-VN
-P
-C
+VN (P) (C)
 game end
 **X **
 **X **
@@ -1027,3 +1025,1467 @@ a volcanic area (e.g., “Lava Flows” [51], “Lava Tube Settlement” [50]) C
 The 6 MC cost for placing a bonus is an effect that can be resolved any time during the action to place a tile there. For example, you can place a tile there, place the ocean, and then use MC from that placement to pay for the 6 MC cost. If there are no ocean tiles remaining, you still must pay 6 MC to place a tile on the south pole (receiving nothing in return).
 
 Cards that are specific to volcanic areas (e.g., “Lava Tube Settlement” [50]) can be placed ANYWHERE on the Hellas board (as there are no volcanic areas).
+
+
+Corporation Clarifications
+Card types:  S = Standard, CE = Corporate Era, VN = Venus Next, P = Prelude, PRO = Promo, C = Colonies, T = Turmoil, B = Big Box **Corporation **
+**Type **
+**Notes/Clarifications **
+
+### Aphrodite (VN)
+
+The “Effect” of this card is triggered whenever ANY player terraforms Venus. Any cards that/actions that would raise Venus after it is maxed out would not trigger the ability, however. This effect is triggered even if Venus is raised during the World Government phase.
+
+### Arcadian Communities (PRO)
+
+This corporation has a mandatory first action – place a community. You can do a second action that turn if you choose, but no more than that until the following turn.
+
+The very first action of the game for this corporation (place a community) DOES NOT follow the regular requirements of the *action* to place a community (placing adjacent to a tile or marked area).
+
+Therefore, you can place this first community anywhere, even if you had already placed a city or greenery during the Prelude phase.
+
+Note that “Land Claim” [49] acts as a community for Arcadian Communities, but can be placed anywhere, not just adjacent to a tile or marker owned by the player. You still obtain 3 MC for placing a tile on your Land Claim as this corporation.
+
+You cannot place your tile on a “Land Claim” [49] played by another player.
+
+Note that placing Communities will NOT allow you ignore placement restrictions for a greenery (or “Mining Area” [42]) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own.
+
+[(Source 1, ](https://boardgamegeek.com/article/30006976#30006976)[Source 2, ](https://boardgamegeek.com/article/27635582#27635582)[Source 3)](https://boardgamegeek.com/article/31163534#31163534)
+
+### Aridor (C)
+
+This corporation has a mandatory first action – put an additional Colony Tile in play. You can do a second action that turn if you choose, but no more than that until the following turn.
+
+When playing solo with this corporation, you would draw 4 Colony tiles, then choose 3 and discard 1. As your first action, you may put into play any unused Colony of your choice, INCLUDING the one that you discarded previously.
+
+Only blue cards, green cards and Preludes played trigger the effect of this corporation. Event cards DO NOT trigger Aridor’s effect.
+
+Each new tag will trigger this effect separately (e.g., a card with 2, 3 or 4 new tags will increase MC production 2, 3 or 4 steps respectively.) The wild tag from “Research Coordination” [55] or from the Research Network Prelude card does not trigger this corporation’s effect, as these tags can’t be used as ANY tag until they are already in play and you are performing a completely different action.
+
+If using the starting effect is used to put Titan, Enceladus, or Miranda in play, they still remain inactive until a card that holds the appropriate resource is put into play.
+
+[(Source)](https://boardgamegeek.com/article/31188090#31188090)
+
+### Celestic (VN)
+
+As the first action of the game, this corporation requires you to reveal cards (to all players) from the deck until you find two cards with a floater icon; then, take those cards into hand and discard all other cards that were drawn. Both the cards that are drawn and discarded (if any) and the cards taken into hand should be visible to all players. The floater icon indicates the cloud symbol; for the purposes of Celestic’s first action of the game (drawing cards to reveal 2 cards with floater icons) the cards in question need only have the **floater icon** on them to qualify (this IS NOT a tag). This would include cards that put floaters on another card (e.g., “Air-Scrapping Expedition” [56]), cards that have a floater icon in the requirement or as a required cost of the card (e.g., “Aerosport Tournament” [57], “Stratospheric Birds” [15]) as well as cards that hold floaters themselves (e.g., “Extractor Balloons” [12]).
+
+When playing another card that adds (a) resource(s)/floater(s) to a Venus card, this corporation card counts as a Venus card that can have resources added to it.
+
+[(Source)](https://boardgamegeek.com/article/27922341#27922341)
+
+### Credicor (S)
+
+This ability is triggered for any card that has a face value of 20 MC or more, EVEN IF discounts from other cards would bring the amount paid below 20 MC. You still get 4 MC back if you paid for the card with only steel/titanium. Note that the “City” (costing 25 MC) and the “Greenery” (costing 23 MC) Standard Projects would trigger this corporation ability.
+
+### Ecoline (S)
+
+The ability on this card is NOT an action, but rather an “Effect” – all greeneries placed with plants by this player only cost 7 plants instead of the standard 8. This ability is permanent (i.e., you can convert 7 plants to a greenery as many times per generation as you are able) as it simply modifies the conversion action that is on the player board.
+Factorum (PRO)
+The first ability on this card CANNOT be used at all if you possess any energy resources, even if being used in an attempt to stall (as a “null” action); the action itself is only available if the prerequisite is met (having NO ENERGY RESOURCES). The second ability on this card allows you to spend 3 MC to draw and reveal cards (to all players) from the deck until you find a building tag; then, take that card into hand. Both the cards that are drawn and discarded (if any) and the card taken into hand should be visible to all players. If you use the second ability to search for a building tag in the deck, and the deck no longer contains any cards with building tags (i.e., you go through the deck and no building tag is revealed), then the action is cancelled and no card is obtained. In this rare case, the action can be repeated indefinitely, revealing the entire deck to all players before reshuffling, but would be cancelled again each time once no building tag is revealed without the action every being exhausted (although this would be cumbersome, time consuming and excessively bothersome to other players).
+
+[(Source 1, ](https://boardgamegeek.com/thread/2525032/article/36092950#36092950)[Source ](https://boardgamegeek.com/thread/2351530/article/34083951#34083951)2[, Source 3)](https://boardgamegeek.com/thread/1705209/article/37732543#37732543)
+
+### Helion (S)
+
+While the Helion player can use heat as MC, heat resources cannot be removed by other players with cards that would steal/remove MC (e.g., “Hired Raiders” [58], “Flooding” [22]). Furthermore, the Helion player cannot choose to forfeit heat instead of MC when targeted by such a card. As well, when two players are tied for TR at the end of the game and it goes to the tiebreaker (MC), heat does not count towards the tiebreaker. Heat CAN be used as MC for paying any cost, including paying for a Prelude card or buying cards during the Research Phase. Heat CANNOT be used to pay a penalty for a Global Event that removes MC.
+
+[(Source 1, ](https://boardgamegeek.com/article/23397638#23397638)[Source 2)](https://boardgamegeek.com/thread/2573427/article/36673023#36673023)
+
+### Interplanetary Cinematics (S)
+
+To trigger the Effect on this card (Gain 2 MC when you play an event) you
+must first pay for the event fully before receiving the 2 MC back. This is NOT a discount on the initial price of the event.
+
+### Inventrix (S)
+
+This corporation has a mandatory first action – draw 3 cards. You can do a second action that turn if you choose, but no more than that until the following turn. Your global requirements are +/- 2 steps for all parameters – ocean tiles, temperature, oxygen, as well as Venus (even though the last is not mentioned on the card).  The 2-step wording is important; this means you can play a card requiring 0°C at -4°C, as each STEP for temperature is 2 degrees.  The same is true for Venus, as each step is 2% Venus. The effect of this card stacks with the ability of the “Adaptation Technology” [39] card and the “Special Design” card, such that when used with one (or both) of these other effects you can play a card 4 (or 6) steps above or below the global parameter requirements on that card. This corporation ability cannot be used to supersede other card requirements (tag requirements, TR requirements, etc.) [(Source)](https://boardgamegeek.com/article/28304412#28304412)
+
+### Lakefront Resorts (T)
+This corporation receives 1 MC production when any ocean is placed, even if during the World Government or Turmoil Steps (Global Event) of the Solar Phase.
+
+### Manutech (VN)
+
+This corporation receives resources when increasing production, but does not lose resources when decreasing production. These resources are earned immediately upon gaining the production, and can be used later in the same action (see “**What order do you resolve the effects/triggers of a card that you play?**”). You only gain resources at the time you are increasing production, and only the number of resources corresponding to the number of steps of production you receive (e.g., if increasing steel production 2 steps, from 5 to 7, you would obtain 2 steel, NOT 7).
+
+### Mining Guild (S)
+
+The effect of this corporation is triggered upon placing any tiles on the board, INCLUDING ocean tiles (as long as you were the one placing the ocean). You only get 1 steel production per tile, regardless of whether you collect 1 or 2 resources from a placement bonus. The Effect text (as of the 3rd printing) should read: “Each time you place a tile on an area with a steel or titanium placement bonus, increase your steel production 1 step”, which was made clearer compared to older versions.
+
+When Mars First is the ruling party (Turmoil expansion), granting a steel resource whenever a tile is placed on Mars, the Mining Guild effect is still not triggered unless the tile is placed on an area with a printed steel/titanium bonus. The Ruling Policy does not count as a Placement Bonus.
+
+[(Source)](https://boardgamegeek.com/article/23636756#23636756)
+
+### Mons Insurance (PRO)
+
+The starting condition of this corporation that comes into effect when played (All opponents decrease their MC production 2 steps) is not considered an “attack” for the purposes of the “Law Suit” [59] card, as each opponent decreases their own production (rather than the Mon Insurance player decreasing their opponents’ production). Therefore, the “Law Suit” card cannot be played against the Mons Insurance player based on this starting effect alone. They must play another card reducing production or removing resources from another player to be targeted by “Law Suit”. If a player plays a card during the Prelude phase (with the Ecology Experts or Excentric Sponsor preludes) that reduces another players production or removes resources, the victim must be compensated by Mons Insurance even though this occurs prior to the action phase. If the active player chooses to trigger Mons Insurance’s effect at any point in an action when the Mons player has no money, then no money needs to be paid to the attacked player (even if the Mons player obtains money later in that action). E.g., The Mons insurance player attacks another player while having not money, triggers his corporation effect to compensate the target 0 MC, then collects 2 MC from an ocean placement in the same action.
+
+When played solo, all attack cards are targeted to a neutral player. As such, any reduced production (mandatory) directed at the neutral player would require that Mons Insurance pay compensation to the neutral player (i.e., the general supply). Any cards played that “steal” resources can still be played against the neutral opponent, but again compensation of 3 MC must be paid to the general supply if you choose to steal those resources from the neutral player. Any removal of resources from another player is optional, and you can choose not to remove those resources to avoid having to pay compensation (whether playing solo or multiplayer). This applies whether the card played says “remove” or “steal”.
+
+Reducing production as required by a card however is MANDATORY; if you do not want to reduce an opponent’s production (if the card allows you to do so) then you must reduce your own. If both of a player’s actions on a turn are attacks (either removing resources or production from an opponent) Mons Insurance has to pay 3 MC for each instance to the respective victim (even if the victim of both attacks was the same) for a total of 6 MC.
+
+When any cards state to “steal” resources, this counts as a single action of removing resources from one player and adding them to another player (“Hire Raiders” [58], “Law Suit” [59], “Air Raid”). The Mons Insurance effect cannot be triggered in between the removal and addition of resources; the full transfer of resources must be resolved, and THEN Mons Insurance must compensate the victim. If the ability of the Pharmacy Union corporation is triggered by another player playing a microbe tag (lose 4 MC and add a disease token), Mons Insurance DOES NOT have to compensate that player for the loss, as it is the ability of Pharmacy Union that resulted in the loss of resources, not the other player. The Effect of Mons Insurance is NOT triggered when Global Events are resolved, as it is the Global Event causing the loss of resources/production, not a player.
+
+[(Source 1, ](https://boardgamegeek.com/article/33618871#33618871)[Source 2, ](https://boardgamegeek.com/article/32049249#32049249)[Source 3, ](https://boardgamegeek.com/thread/2331247/article/33592778#33592778)[Source 4, ](https://boardgamegeek.com/thread/2451066/article/35146956#35146956)[Source 5)](https://boardgamegeek.com/thread/2695672/article/38137047#38137047)
+
+### Morning Star Inc. (VN)
+
+As the first action of the game, this corporation requires you to reveal cards (to all players) from the deck until you find three cards with a Venus tag; then, take those cards into hand and discard all other cards that were drawn. Both the cards that are drawn and discarded (if any) and the cards taken into hand should be visible to all players. Your Venus global requirements are +/- 2 STEPS. This means you can play a card requiring 6% Venus at 2% Venus, as each STEP for Venus is 2%. The effect of this card stacks with the “Adaptation Technology” [39] card and the “Special Design” card, such that when used with one (or both) of these other effects you can play a card 4 (or 6) Venus steps above or below the global parameter requirements on that card.
+
+### Pharmacy Union (B/PRO)
+
+If another player plays a microbe tag and you are forced to remove 4 MC
+(or any amount up 4 MC) to trigger Pharmacy Union’s ability, this is NOT considered an attack; it is not the player playing the microbe tag that removes the resources, but rather Pharmacy Union’s own ability. As such, playing a microbe tag cannot be considered a valid trigger to allow “Law Suit” [59] to be played, nor does it require compensation by the Mons Insurance Corporation. The “disease” resource that is stored on Pharmacy Union is NOT the same as a microbe resource. The Science tag card that is drawn by the Pharmacy Union player is obtained when the corporation is PLAYED, and NOT during the first action of the game. This is different than other similar corporations, like Morning Star Inc., Celestic, Splice, etc. but similar to Point Luna (which draws a card as soon as it is played).
+
+When played, this corporation requires you to reveal cards (to all players) from the deck until you find one card with a science tag; then, take that card into hand and discard all other cards that were drawn. Both the cards that are drawn and discarded (if any) and the card taken into hand should be visible to all players. After this corporation card has been flipped by playing a science tag, it acts like a played event card and goes into the event pile; its tags have no effect, its passive ability no longer is active, and it DOES NOT count as a tagless card.
+
+When Pharmacy Union is flipped facedown, it is added to the player’s event pile.
+
+- This card counts towards the Legend milestone on the Elysium map, and is also counted as an event when any player plays “Media Archives” [60]
+
+- It DOES NOT trigger “Media Group” [40] because it does not count as “playing” an event.
+If a card with both a microbe tag and a science tag is played as this corporation, the following should be considered:
+- Both the science tag trigger and the microbe tag trigger MUST be resolved
+- The active player chooses the order to resolve these triggers, but they both MUST be resolved
+- As such, if there are no disease resources on the corporation, you can choose to trigger the science tag first to flip the corporation card and gain 3 TR. HOWEVER, the microbe tag trigger must still be resolved (as it was added to the “pool” of actions when the project card was originally played) therefore you would lose 4 MC, but would not place any disease cubes (as there is no longer a valid card to hold this resource).
+
+If you play “Research” [47], and use the first science tag trigger to flip Pharmacy Union, then the second tag does nothing (as the corporation card text states that you MAY flip the corporation facedown and gain 3 TR, making it an optional effect, and ultimately impossible to do a second time given you have already flipped it once). Note that the first two effects on Pharmacy Union (the first triggered by ANY microbe tag played, the second triggered by the Pharmacy Union player when playing science tags) are MANDATORY.  As such, if the Red Party (Turmoil Expansion) are ruling, then a science tag cannot be played if: 1) There is at least one disease resource on Pharmacy Union, AND 2) You do not have 3 MC (after paying for the card and triggering all appropriate effects) to pay for the Reds ruling policy for raising TR. If there are no disease resources on Pharmacy Union when the Reds are ruling, however, then science tags CAN be played and the 3rd effect (flipping over the corporation card) can be ignored as it is an optional effect. If you choose to enact it, you MUST have at least 9 MC to pay for the Reds ruling policy (as TR will be raised 3 steps).
+
+[(Source ](https://boardgamegeek.com/thread/2451066/article/35146956#35146956)1[, Source 2, ](https://boardgamegeek.com/thread/2470876/article/35415932#35415932)[Source 3)](https://boardgamegeek.com/thread/2451064/article/35824269#35824269)
+
+### Philares (PRO)
+
+A “new adjacency” refers to a border between your tile and another player’s tile.
+* This can occur if the Philares player places a tile next to another
+player’s tile, or another player places a tile next to the Philares player’s tile.
+* When Philares places a tile, each border formed with another
+player’s tile counts as 1 trigger of the effect (e.g., placing a tile between 3 opponents’ cities will trigger the effect 3 times).
+* Each trigger of the effect is distinct; as such, the Philares player
+can select a different resource to receive for each trigger.
+* The adjacencies with other tiles do not have to be from separate
+players; placing a tile next to 4 tiles owned by the same player would trigger the effect 4 times.
+* In solo play, this effect can only be triggered when placing tiles
+next to the neutral city and greenery.
+* This effect is NOT triggered when playing oceans (either yourself
+or another player), as no player can own these tiles.
+* This corporation’s Effect CANNOT be triggered by any city that is
+not on Mars (“Ganymede Colony,” “Phobos Space Haven”, “Luna Metropolis”, “Stratopolis”, “Maxwell Base”, “Dawn City”, “Stanford Torus”)
+[(Source)](https://boardgamegeek.com/thread/2337858/article/33675205#33675205)
+
+### Point Luna (P)
+
+The tag from this card triggers its own effect, which allows you to draw a card immediately when the corporation is played (even before the next players reveal their corporations, and before the Prelude phase begins). If there are multiple earth tags on a card, each tag triggers the corporation effect.
+Polyphemos (C)
+Cards purchased into hand cost 5 MC rather than 3 MC; this includes the starting 10 cards, cards from every Research phase, and cards purchased from “Business Network” [61] or “Inventor’s Guild” [62]. Cards obtained from “Restricted Area” [63] do not cost any more than the 2 MC required to use that action. Any actions that let you “draw” cards (as opposed to buying them) will not have an additional cost with this corporation. The ruling policy of the Scientists party still costs 10 MC for 3 cards and is not modified by this corporation.
+Pristar (T)
+Playing a Prelude card that increases your Terraform Rating would negate the effect of Pristar for the first generation and not allow you to add a preservation resource or gain 6 MC, since the Prelude phase is considered part of Generation 1 of the game. In order to obtain the benefit of Pristar during the Production phase, you must not have gained TR at any point prior in the generation (i.e., during the Action Phase, as the Production phase happens after the Action phase).  Conversely, any TR gained during the Solar phase (e.g., during the Turmoil step) will NOT disqualify a player from gaining the benefit of Pristar as the Solar phase is AFTER the Production phase.
+
+[(Source)](https://boardgamegeek.com/thread/2318302/article/33443675#33443675)
+
+### Recyclon (PRO)
+
+Note that playing a building tag is required to convert 2 microbes into 1 plant production – you cannot make this conversion any other way. Therefore, 3 building tags must be played for each plant production you get. Microbe cards can be added to this card by other cards (e.g., “Symbiotic Fungus” [11], “Extreme-Cold Fungus” [2]) as well as removed by “Ants” [16]. You may choose to add more microbes to the card (instead of converting 2 microbes to a plant production), even if you have enough microbes to trigger the other effect.
+
+### Robinson Industries (P)
+
+When using the action on this card, you MUST choose your lowest production to raise by one step. If multiple resources are tied for the least production, you can choose any of the tied resources to raise. If your MC production is currently negative, you must choose to raise it rather than another resource.
+Saturn Systems (CE)
+The Jovian tag on this corporation triggers its own Effect, thus giving this corporation an extra 1 MC production when played. Corporation and Prelude cards that have a Jovian tag will trigger this effect. Corporation cards will trigger this effect only if played AFTER this corporation in turn order.
+Septem Tribus (T)
+As the Chairman is not a member of *any* party, it does not count as a Party Leader for the action on Septem Tribus. The wild tag counts as any tag of your choice only AFTER it is played (i.e., playing it will not activate other project cards/corporations that trigger from specific tags). This tag, once played, can be counted as a single tag of *any* type when:
+* Playing a card requiring specific tags to play
+*  Claiming a milestone that requires specific tags – Builder,
+Ecologist, Rim Settler, Diversifier
+* Playing a card that grants effects based on the number of certain
+tags that you own (e.g., “Terraforming Ganymede” [64] – gain 1 TR for each Jovian tag you have played, “Satellites” [65] – gain 1 MC production for each Space tag you have)
+Note that when performing an action, you must choose one of the 11 tags in the game to be represented by the wild tag; it cannot represent a tag other than the 11 that are in the game. This card CANNOT be used as a tag:
+* When it is first played, to trigger another card or to obtain a
+discount – it has NO tag until *after* it is played.
+* When an opponent plays a card that triggers from other players’
+tags (E.g., “Toll Station” [66], 1 MC production for each space tag your opponents have).
+* At the end of the game when resolving Awards (this wild tag
+would not count towards any Award).
+
+* When drawn during an action that requires a certain tag to be
+drawn (e.g., “Search For Life” [1] - *If the card has a microbe tag, add a Science resource here*)
+* At the end of the game when scoring (e.g., it does not count as a
+Jovian tag when scoring any Jovian multiplier, for example “Ganymede Colony” [67])
+* When counting events for “Media Archives” [60] (gain 1 MC for
+each event EVER PLAYED by all players) or for the Legend Milestone, as event symbols are NOT considered tags.
+* When resolving Global Events that count tags (e.g., Diversity,
+Homeworld Support, Interplanetary Trade). The Turmoil phase does not involve “actions”; therefore, the Wild tag cannot be treated as any tag.
+The wild tag cannot be used as a Venus tag if you are not playing with the Venus expansion that game. You can choose what tag the wild tag acts as for each action individually. For example, you could state the tag is a Space tag for the first action in a turn, and a Venus tag for the second action. You cannot use the wild tag as more than one tag *within a single action* (e.g., you could not use it as both a Venus and an Earth tag when playing “Gyropolis” [68], nor can you use one wild tag as multiple Science tags to meet a card requirement).
+
+When playing “Community Services” [69], Research Network counts as a card with NO tags – i.e., the Wild Tag is not considered a tag until you designate it as one during an action.
+
+[(Source ](https://boardgamegeek.com/article/29611733#29611733)1[, Source 2, ](https://boardgamegeek.com/thread/2031069/wild-tag-no-tag)[Source 3)](https://boardgamegeek.com/thread/2334454/article/33717702#33717702)
+
+### Splice (PRO)
+
+When the player using this corporation plays a microbe tag, he/she benefits from BOTH effects – either gaining 4 MC or gaining 2 MC and a microbe on the card played. The microbe tag on this corporation triggers its own effect, giving you 4 MC when the corporation is put into play. Corporation and Prelude cards that have a microbe tag will trigger this effect. Corporation cards will trigger this effect only if played AFTER this corporation in turn order. As the first action of the game, this corporation requires you to reveal cards (to all players) from the deck until you find one card with a microbe tag; then, take that card into hand and discard all other cards that were drawn. Both the cards that are drawn and discarded (if any) and the card taken into hand should be visible to all players.
+
+### Stormcraft Inc. (C)
+
+Floaters on this card can be used as heat; there is no need to convert them to heat before using them. The floaters can be used with heat resources in any combination when using the “convert 8 heat to 1 temperature step” action (e.g., 2 floaters + 4 heat, or 1 floater + 6 heat). Each temperature step is still considered a separate action; converting 8 floaters to 2 temperature steps, for example, would be considered 2 actions (and you would have to wait until next turn to perform any more actions).
+
+Floaters on this card can be consumed to play “Local Heat Trapping” [24]  or to use the action on “Caretaker Contract” [70]. They can also be converted to steel with “Meltworks”, although if you use 3 floaters (6 heat worth) for the action, you do not get “change” in the form of 1 heat back. Floaters on this card do NOT count towards the Thermalist Award.
+
+[(Source)](https://boardgamegeek.com/thread/2108715/article/30672335#30672335)
+
+### Tharsis Republic (S)
+
+This corporation has a mandatory first action – place a city tile. You can do a second action that turn if you choose, but no more than that until the following turn. While the first Effect of this card is triggered only on Mars, the second effect is triggered for ANY city you place, whether it is on or off Mars (When you place a city, gain 3 MC). If you place a city on Mars as this corporation, you get both effects. The effects of this corporation apply to any Prelude cards that place a city. The neutral cities placed at the beginning of the game in the solo variant trigger the effect of Tharsis Republic and grant 1 MC production each.
+
+### Teractor (CE)
+
+Despite the fact that this corporation states “When you play an Earth *card*” the discount applies to each TAG – a card with two Earth tags (e.g., “Luna Governor”) would be discounted by 6 MC with Teractor.
+
+[(Source)](https://boardgamegeek.com/article/30055939#30055939)
+
+### Terralabs (T)
+
+This corporation’s ability allows cards to be purchased for 1 MC each at the beginning of the game, during each research phase, and using the actions of “Business Network” [61] or “Inventor’s Guild” [62]. Cards obtained from “Restricted Area” [63] will still require that 2 MC be paid for the action. The ruling policy of the Scientists party still costs 10 MC for 3 cards, and is not modified by this corporation.
+
+### Thorgate (S)
+
+The discount on energy tags does not apply to Prelude cards with an Energy tag, since the MC requirement on Preludes is an **effect, not a cost** (e.g., you would still need to forfeit the MC indicated on the Prelude card in order to play it).
+UNMI (S)
+The Prelude phase is part of generation 1; Prelude cards that grant TR in any way count towards raising Terraforming Rating in the first generation. Thus, playing at least one such Prelude card would allow UNMI to use its Action to raise TR another step in the first generation (even if no other actions have been taken). Cards that only raise TR (without raising a global parameter) will still allow this ability to be used.
+
+When the Reds party (Turmoil Expansion) is ruling, UNMI must pay an additional 3 MC when performing the corporation action to raise TR. If the UNMI player has not raised TR in any way during a given generation, that player cannot use the UNMI action and do nothing (as a stalling move); the action itself is not available unless the prerequisite (raising TR that generation) is met.
+
+[(Source)](https://boardgamegeek.com/thread/2525032/article/36092950#36092950)
+
+### Utopia Invest (T)
+
+This corporation action requires that you reduce YOUR production of any one resource, NOT an opponent’s.
+
+Production/resources refers to the 6 standard resources on the player board – MC, steel, titanium, plants, energy, and heat. You can reduce your MC production below 0 using this corporation action, but no lower than -5. For all other standard resources, you must have at least 1 production in that resource in order to reduce production and gain the appropriate resources.
+
+[(Source)](https://boardgamegeek.com/thread/2295214/article/33176232#33176232)
+
+### Valley Trust (P)
+
+This corporation has a mandatory first action – draw 3 Prelude cards and play one of them. You can do a second action that turn if you choose, but no more than that until the following turn. As the Prelude card that Valley Trust draws is the first action of the game, this occurs after all players have chosen and revealed corporations and played their 2 Prelude cards each. Depending on turn order, some players may have done first generation actions as well. Note that the 3 Prelude cards drawn are from the Prelude pile, AFTER the setup. Note that the Prelude cards discarded by all players are NOT returned to the Prelude pile, but remain in a separate discard pile and cannot be drawn again by Valley Trust. The 2 MC discount provided by Valley Trust is **per Science tag**. Therefore, when playing “Research” [47], with 2 Science tags, the total discount is 4 MC.
+
+### Viron (VN)
+
+This corporation allows you to use a blue action card a second time in a generation after having used it once.  It can only be used on your own card, not that of another player. If the card in question has two different actions on it, you are not required to do the same action twice with Viron; you can do one action on the card, and then with Viron use the card again to do the *other* action on the card.
+
+[(Source ](https://boardgamegeek.com/thread/1878294/viron-venus-next-ability)1[, Source 2)](https://boardgamegeek.com/article/30209348#30209348)
+
+### Vitor (P)
+
+If there are awards that happen to be funded before Vitor takes its first action (fund an award for free) then it still gets to fund an award without cost – but it will be the 14 MC or 20 MC one instead.  Note that the award funded is still one of the only 3 that can be funded – it is not an “extra” (4th) award. The effect of this corporation (receive 3 MC when playing a card with a non-negative VP) includes cards with multiplier VP effects (e.g., “Fish” [14] – 1 VP/animal, “Ganymede Colony” [67] – 1 VP/Jovian tag, “Immigration Shuttles” [71] – 1 VP/3 cities in play, etc.) as these are all non-negative values.
+
+When playing this corporation, the “?” VP icon triggers its own Effect, thus granting 3 MC immediately. In solo play, the “Fund an Award for Free” effect is not used.
+
+[(Source ](https://boardgamegeek.com/thread/2035514/vitor-question)1[, Source 2)](https://boardgamegeek.com/article/29639045#29639045)
+
+## Project Card Clarifications
+
+Card types:  S = Standard, CE = Corporate Era, VN = Venus Next, P = Prelude, PRO = Promo, C = Colonies, T = Turmoil, T/PRO = Turmoil Promo, B/PRO = Big Box Promo **Number **
+
+### Adaptation Technology 153 (S)
+Your global requirements are +/- 2 STEPS for all parameters – ocean tiles, temperature, oxygen, as well as Venus (even though the last is not noted on the symbology on the card). This means you can play a card requiring -4°C at -8°C, as each STEP for temperature is 2 degrees.  The same is true for Venus, as each step is 2% Venus. The effect of this card stacks with the ability of the Inventrix corporation, the Morning Star Inc. corporation and the “Special Design” card, such that when used with one (or two) of these other effects you can play a card 4 (or 6) steps above or below the corresponding global parameter requirements on that card. “Adaptation Technology” cannot be used to supersede other card requirements (tag requirements, TR requirements, etc.)
+
+[(Source)](https://boardgamegeek.com/article/28304412#28304412)
+071 (CE)
+Advanced Alloys
+This Effect increases the value of your titanium to 4 MC per resource, and for steel to 3 MC per resource.  If you are playing Phobolog or have the “Mercurian Alloys” [27] card the Effect stacks, and your titanium resources are now worth 5 MC per resource (or 6 MC if you have all three). If you play the “Rego Plastics” [28] card along with this one, this Effect stacks and your steel resources are now worth 4 MC per resource.
+
+### When played, this Effect applies to any steel or titanium resources you may currently not have spent yet. Your steel and titanium are worth more when spending them on cards, as well as when spending them on certain blue card actions (e.g., for “Water Import from Europa” [72], which allows you to use titanium towards the cost of the action.)
+C02 (C)
+Air Raid
+When playing any solo variant of the game, you steal 5 MC from your neutral opponent (i.e., take the resources from the general supply). The “steal” action is a simultaneous removal of resources from an opponent and addition of resources to the active player, rather than two separate actions. As such, it cannot be split up for the purposes of resolving the effect of the Mons Insurance corporation. In order to play this card, you MUST forfeit 1 floater from a card you own, even if you decide not to steal any MC (e.g., to avoid triggering the “Law Suit” card).
+
+[(Source)](https://boardgamegeek.com/thread/2300815/article/36488491#36488491)
+
+035 (S)
+Ants [16]
+You cannot use the action on this card to if there are **no microbes in play** that can be taken, as a microbe is the cost for this action.  You CAN perform this action if:
+* Another player has microbes on a project card or
+corporation that are not protected (by “Protected Habitats” [73])
+* You have another project card or corporation card
+containing microbes that you are willing to remove
+* “Ants” has cubes on it already and you choose to
+consume an ant to produce an ant (in which case the number of microbe resources on this card would remain unchanged) – mostly for stalling purposes
+Note that if you choose to consume a cube on “Ants” and replace it with another, it will still trigger “Topsoil Contract” [74]. If playing the solo game, you can remove microbes from the “imaginary neutral opponent” to add to “Ants”.
+
+[(Source)](https://boardgamegeek.com/article/24387139#24387139)
+
+### Aquifer Pumping 187 (S)
+You can use steel towards the total cost for this action (8 MC); you may mix and match steel and MC to pay the 8 MC to lay down an ocean tile (you do not have pay all in MC or all in steel). If you have “Advanced Alloys” [26] each steel you use is worth 3 MC towards paying for an ocean tile with this card, just like paying for building cards. Discounts on building tags (Cheung Shing Mars Corporation) DO NOT apply to this action.
+023 (S)
+Arctic Algae
+This card is triggered (and the player who played it gets 2 plants) even when an ocean tile is placed during the World Government or Turmoil phases (Global Event).
+
+### Asteroid Mining Consortium 002 (CE)
+
+If there is no opponent you want to reduce a titanium production from, you can reduce your own, and then increase it again (if you need the Jovian tag or just want the victory point).
+
+### Atmoscoop 217 (VN)
+
+When playing this card, you may choose to raise either parameter, even if the one you choose is maxed out and there are still steps available for the other (e.g., choose Venus as the card’s effect, even though Venus is maxed and temperature is only at -10 °C). This would be important for cases such as if playing Turmoil and the Reds were ruling; you could choose a maxed parameter in order to avoid raising TR and paying the Reds ruling policy “tax”. As with all actions, you are permitted to do an action that raises a global parameter that is already maxed out, with the result that it does nothing.
+
+[(Source)](https://boardgamegeek.com/article/29535551#29535551)
+### Bactoviral
+X35 (PRO)
+The card that is chosen to place microbes onto must be able to
+Research
+hold microbes (the microbes cannot be placed onto a card that does not collect microbes).
+
+If you have no card that holds microbes, this can still be played but the microbes collected are discarded.
+
+[(Source)](https://boardgamegeek.com/thread/2738624/article/38619096#38619096)
+
+### Banned Delegate
+T02 (T)
+
+This card may cause the Dominant Party to change (i.e., a
+different party has MORE delegates than the current Dominant Party). This would take effect immediately. If playing this card causes two or more parties to have more delegates than the current Dominant Party (in a tie), then the dominance switches to the party closest to the current Dominant Party in clockwise order. This card may cause the Party Leader to change (i.e., a different player has MORE delegates in the party than the current Party Leader). This would take effect immediately. If playing this card causes two or more players to have more delegates than the current Party Leader (in a tie), then the Party Leader switches to the player closest to the active player in clockwise order (the active player is considered “first” for this purpose, the neutral player is considered “last”). This card cannot be used to remove yourself as chairman. However, it can be used to remove one of your own delegates from a party.
+
+[(Source 1, ](https://boardgamegeek.com/thread/2300815/article/33265930#33265930)[Source 2, ](https://boardgamegeek.com/thread/2372250/article/34081166#34081166)[Source 3)](https://boardgamegeek.com/thread/2300815/article/33265930#33265930)
+### Birds
+072 (S)
+
+The two plant production reduced for this card must be reduced from a single player, and cannot be split between multiple players.
+### Business Network
+110 (CE)
+You may perform this action even if you do not have the
+required 3 MC to buy the card you draw. In this case you must simply draw, look at and discard the card. If you choose to buy the drawn card as Polyphemos (or Terralabs), you must pay 5 MC (1 MC with Terralabs) rather than 3 MC.
+
+[(Source)](https://boardgamegeek.com/article/28573169#28573169)
+### Capital [52] 008 (S)
+This tile is considered a city; therefore, it activates all city triggers (“Immigrant City” [44] – 1 MC Production, “Pets” – 1 Animal, etc.), will benefit from greeneries placed around it (in addition the ocean tiles), and follows all city placement restrictions (not adjacent to another city). It counts as a city for other cards, as well as for the Mayor milestone. The white city tile is used when this card is played to indicate that it counts points for adjacent water tiles in addition to greeneries.
+154 (CE)
+### Caretaker Contract [70]
+If playing this card as the Stormcraft corporation, you may spend
+floaters as 2 heat each when using the action on “Caretaker Contract”.
+### CEO’s Favorite
+Project [23]
+149 (CE)
+If you have no project/corporation cards that a resource can
+legally be placed on, this card can still be played without effect.
+
+You cannot add a resource to a card unless it already has one or more resources on it already. “CEO's Favorite Project” can be played to add one resource to a card on “Self Replicating Robots”, because it does not specify that the card must be in play, only that it has resources on it. This card can be played to add an additional resource to “Search for Life” [1] after it already has one, but this will not add any points to the card (“Search for Life” can only score a maximum of 3 points for one or more resources on it).
+085 (CE)
+### Commercial District
+While this tile benefits from being next to a city or cities, it is not
+REQUIRED to be placed next to a city. It can be placed on any non-reserved area.
+C04 (C)
+### Community Services [69]
+This card counts only YOUR OWN cards without tags, not every
+player’s tagless cards. The wild tag cards “Research Coordination” [55], Research Network (Prelude card) and Septem Tribus (Corporation) count as cards with no tags for “Community Services” [69]; the wild tag counts as *no tag at all* until you choose it to be one for a given action. In addition to blue and green cards, “Community Services” [69] includes both corporations and Prelude cards that do not have tags when resolving it.
+
+[(Source 1, ](https://boardgamegeek.com/article/29614168#29614168)[Source 2)](https://boardgamegeek.com/thread/2084527/some-rules-clarifications)
+### Conscription
+C05 (C)
+This card discounts the next card you play *this generation*. The discounted card can be played on any later turn. You can do other actions (claim a Milestone/Award, use standard projects, use blue actions on cards, trade with colonies) before playing the discounted card. However, as soon as you play any card, that card must be the one you discount. This card will not reduce the cost of a card below zero (i.e., you do not get any excess money back). A card that costs 16 MC or less will be discounted to zero when this card is used.
+### Corroder Suits
+219 (VN)
+The resource that this card adds can be a floater, an animal, or a microbe depending on which card is targeted. This card can also be used to add a resource to a card on “Self Replicating Robots” if it has a Venus tag. If you do not have any valid Venus cards to add a resource to, this effect on the card is ignored and the other effect still applies (increase MC production by 2 steps).
+### Cryo-Sleep
+C07 (C)
+This card allows you to pay one less standard resource (energy, titanium, or MC) when performing the Trade action. This would reduce the cost of a trade from 3 energy/3 titanium/9 MC to 2 energy/2 titanium/8 MC. The Effect stacks with that of “Rim Freighters”; having both cards would make the cost of a trade 1 energy/1 titanium/7 MC.
+
+Note that this card has no effect on “Titan Floating Launch-Pad” (spend 1 floater to trade for free). A floater must still be spent to trade using that card, even with “Cryo-Sleep”.
+### Cultural Metropolis
+T03 (T)
+Part of the card effect includes placing 2 delegates. These
+delegates must come from the reserve (which includes the Lobby for supply purposes). If you do not have enough delegates in the reserve/Lobby, you cannot play this card.
+
+[(Source)](https://boardgamegeek.com/thread/2570071/article/36719863#36719863)
+X17
+(B/PRO)
+###  Cutting Edge Technology
+A requirement includes any parameter immediately to the right
+of the card cost that must be met in order to play the card, including, but not limited to:
+-
+Global parameter requirements (Temperature, Oxygen, Oceans, Venus)
+-
+Tag requirements
+-
+Tile requirements (e.g., “Ecological Zone” [4] – Requires that you have a greenery tile)
+-
+Colony requirements
+-
+Party requirements
+131 (S)
+### Decomposers
+If the Ecology Experts prelude is used to play this card, then the tags on the prelude WOULD trigger “Decomposers” to add 2 extra microbes onto it, as playing “Decomposers” is an effect that is part of the action of playing the Ecology Experts prelude.
+
+[(Source)](https://boardgamegeek.com/thread/2096075/article/30501757#30501757)
+X32
+B/PRO  Deimos Down
+For the Big Box Promo version of this card, the tile placed by “Deimos Down” is not considered a city itself. This tile cannot be legally placed next to any city (including “Capital”). After this tile has been placed, a city can be placed next to it with no restriction.
+T04 (T)
+### Diaspora
+This card grants 1 MC for Jovian tags played by ALL players,
+Movement
+including Prelude, Corporation, and Project Cards. The tag on this card counts towards the total tallied; it should include the text “including this”, but this was an oversight.
+222 (VN)
+### Dirigibles [13]
+Floaters on this card can be used to pay for a Venus tag card without using an extra action – the floaters themselves can be spent like titanium or steel and do not need to be converted to MC first. The action portion is to place a floater on the card.
+X23
+B/PRO
+### Diversity Support  This event requires that the player using the card possesses 9
+different types of resource cubes *at the time that it is played*. The 9 types can be any combination of the following:
+-
+The 6 Standard resources
+  * MC
+   * Steel
+   * Titanium
+   * Plants
+   * Energy
+   * Heat
+-
+Card based resources
+
+  * Microbes
+   * Animals
+   * Floaters
+   * Fighter resources (“Security Fleet” [20])
+   * Camp resources (“Refugee Camps”)
+   * Science resources
+   * Asteroid resources
+   * Disease resources (Pharmacy Union
+corporation)
+  * Preservation resources (Pristar corporation)
+Resources on “Self-Replicating Robots” DO NOT count towards “Diversity Support” since the resources on this card do not have a type. If you use your last MC on this card, MC will still count as one of the 9 types required at the time that it was played.
+
+[(Source ](https://boardgamegeek.com/thread/2456543/article/36334042#36334042)1[, Source 2)](https://boardgamegeek.com/thread/2556691/article/36488290#36488290)
+128 (S)
+### Ecological Zone
+When played, this card’s 2 tags trigger its effect to immediately
+[4]
+to produce 2 animals (each tag triggers the effect once). If this card is played by a player who has already played “Viral Enhancers” [48], each of the 2 tags would trigger this card’s effect once each, then trigger “Viral Enhancers” once each (for an extra 2 animals – total 4, or for 2 plants in addition to the initial 2 animals). The tile placed by this card is a special tile, and IS NOT considered a greenery (and would not be scored as a greenery tile). If the Ecology Experts prelude is used to play this card, then the plant tag on the prelude WOULD trigger “Ecological Zone” [4] to add 1 extra animal onto it, as playing “Ecological Zone” is an effect that is part of the action of playing the Ecology Experts prelude. This is of course assuming you have met the requirement for a greenery on the board already (e.g., from another prelude) as Ecology Experts would not allow you to ignore this requirement (it only allows you to ignore global requirements).
+
+[(Source 1, ](https://boardgamegeek.com/thread/2713548/article/38324168#38324168)[Source 2)](https://boardgamegeek.com/thread/2096075/article/30501757#30501757)
+105 (CE)
+### Earth Office
+While the text on early versions of this project state “Effect: When you play an Earth card, you pay 3 MC less for it”, it *should* read “When you play an Earth TAG”. The discount is applied for each tag, not per card. Therefore, “Luna Governor” (with 2 Earth tags) would be discounted to 0 MC with “Earth Office”.
+X03
+T/PRO
+### Energy Market
+“X” in the action of this card must be 1 or more; you cannot convert 0 MC to 0 energy as a stalling tactic using this card.
+
+[(Source)](https://boardgamegeek.com/thread/2559952/article/36521772#36521772)
+026 (S)
+### Eos Chasma
+If you have no animal cards in play when you play Eos Chasma,
+National Park
+you may ignore this effect and resolve the other effects (2 MC production, 3 plants).
+
+T05 (T)
+### Event Analysts
+This card grants an extra influence at all times. While normally you can achieve a maximum of 3 influence (1 for Chairman, 1 for Party Leader of the Dominant Party, 1 for any amount of non-Leader delegates in the Dominant Party), this card will allow you to have a maximum of 4 influence (if you meet all 3 of those requirements) or a minimum of 1 influence (if you meet none of those 3 requirements).
+227 (VN)
+### Freyja Biodomes
+When playing this card, you can choose to obtain *either* option for resources, no matter what other cards you may have. For example, if you also have “Stratospheric Birds” [15] (a Venus animal), but no Venus microbes, you can still choose to take microbes when playing Freyja Biodomes and simple discard them.
+
+[(Source)](https://boardgamegeek.com/thread/2561134/article/36532024#36532024)
+081 (S)
+### Ganymede Colony
+When scoring this card at end game, Jovian tags on your
+corporation and on your Preludes count towards the score.
+033 (S)
+### GHG Producing Bacteria
+You may keep adding microbes to this card (with no effect) even
+after the temperature has been maxed out.
+T06 (T)
+### GMO Contract
+Each distinct tag will trigger this effect separately. For example, a card that has both a plant and an animal tag will generate 2 MC for each, for a total of 4 MC. This card CAN be played during the Prelude phase with the Ecology Experts or Excentric Sponsor preludes, as the Greens are ruling during the Prelude phase (although their Ruling policy is not active until the Action phase).
+
+[(Source)](https://boardgamegeek.com/thread/2325619/article/33526434#33526434)
+230 (VN)
+### Gyropolis
+When counting tags to determine MC production, each wild tag can only be counted ONCE; you cannot count a single wild tag as both an Earth and Venus tag – you must choose one or the other.
+X04
+T/PRO
+
+### Hi-Tech Lab
+
+“X” in the action of this card must be 1 or more; you cannot spend 0 energy to draw 0 cards as a stalling tactic using this card.
+
+[(Source)](https://boardgamegeek.com/thread/2559952/article/36521772#36521772)
+124 (CE)
+### Hired Raiders
+
+When playing any solo variant of the game, you steal 3 MC or 2
+[58]
+Steel from your neutral opponent (i.e., take the resources from the general supply). The “steal” action is a simultaneous removal of resources from an opponent and addition of resources to the active player, rather than two separate actions. As such, it cannot be split up for the purposes of resolving the effect of the Mons Insurance corporation.
+
+[(Source)](https://boardgamegeek.com/thread/2300815/article/36488491#36488491)
+231 (VN)
+### Hydrogen to Venus
+All floaters obtained from this card must be placed on a single
+Venus card, and cannot be split amongst multiple cards.
+200 (S)
+Immigrant City
+This card will allow a player to raise their MC production by 1
+[44]
+MC for every city placed thereafter (including the city placed by
+
+the “Immigrant City” card). This includes cities not on Mars, as well as “Capital” [52].
+
+### When playing this card, you must reduce your energy production by 1, reduce your MC production by 2, and raise your MC production by 1 when the effect is triggered. This means that the net change is -1 Energy production and -1 MC production, but it is worthwhile remembering that when you increase your MC production by 1 with the Manutech Corporation, which would grant 1 MC when playing this card. Note that the above effects can be done in ANY order after the card has been paid for. Therefore, if you are at -4 MC production, you can choose to place the city, gain 1 MC production, then lose 2 MC production thereafter (to avoid going below -5 MC production, which is not allowed). The effect of this card applies to cities that are not on Mars (“Ganymede Colony,” “Phobos Space Haven”, “Luna Metropolis”, “Stratopolis”, “Maxwell Base”, “Dawn City”, “Stanford Torus”) as well as those on Mars.
+198 (S)
+### Immigration Shuttles [71]
+This card counts all cities for scoring, including those not on
+Mars, as well as “Capital” [52].
+195 (CE)
+### Indentured Workers
+This card discounts the next card you play *this generation*. The
+discounted card can be played on any later turn. You can do other actions (claim a Milestone/Award, use standard projects, use blue actions on cards, trade with colonies) before playing the discounted card. However, as soon as you play any card, that card must be the one you discount. This card will not reduce the cost of a card below zero (i.e., you do not get any excess money back). A card that costs 8 MC or less will be discounted to zero when this card is used.
+152 (S)
+### Insulation
+“X” in the text of this card must be 1 or more; you cannot convert 0 heat production to 0 MC production just to play this card (e.g., as a stalling tactic).
+
+[(Source)](https://boardgamegeek.com/thread/2559952/article/36521772#36521772)
+X05
+T/PRO
+### Interplanetary Trade
+This card can grant a maximum of 11 MC production (for the 11
+different tags in the game), or 10 if playing without Venus Next. A wild tag(s) cannot grant additional production beyond this, as it must represent a tag that would normally be face up on your cards (not an imaginary 12th type of tag) [(Source)](https://boardgamegeek.com/thread/2334454/article/33717702#33717702)
+006 (CE)
+### Inventor’s Guild
+You may perform this action even if you do not have the required 3 MC to buy the card you draw. In this case you must simply draw, look at and discard the card. If you choose to buy the drawn card as Polyphemos (or Terralabs), you must pay 5 MC (1 MC with Terralabs) rather than 3 MC.
+
+[(Source)](https://boardgamegeek.com/article/28573169#28573169)
+
+092 (CE)
+### Io Mining
+When scoring this card at end game, Jovian tags on your
+Industries
+corporation and on your Preludes count towards the score.
+101 (S)
+### Ironworks [36]
+The action on this card can be used even after the oxygen has been maxed out, to obtain the steel/titanium rewards. Energy cubes must still be consumed to do so.
+C02
+C/PRO
+### Jovian Lanterns
+The PROMO version of this card has an extra tag (a space tag) and is 1 MC higher in cost when compared to the version that was released in Colonies. This was a deliberate balancing change, and the version that costs 20 MC, without the space tag is the one which should be used as per the designers.
+C19 (C)
+### Jupiter Floating Station
+There is no limit to the number of floater resources that can be
+added to this card – just the number of MC that can be obtained from using it (maximum 4).
+
+### When using this card to obtain MC, you do not remove floaters from it; they remain permanently on the card (you just collect an equal amount of MC from the bank and add it to your pool).
+
+[(Source)](https://boardgamegeek.com/article/30157213#30157213)
+066 (CE)
+### Land Claim [49]
+This card cannot be used to claim a spot reserved for an ocean, or one reserved for Noctis City on the standard board.
+
+When playing this card as Arcadian Communities (Promo Corporation), the following should be noted:
+* The Land Claim cube acts as a community, without the
+placement restriction of placing next to another community/tile you own
+* You receive 3 MC when you place a tile on the Land
+Claim area, similar to any other community
+Note that placing a Land Claim will NOT allow you ignore placement restrictions for a greenery (or “Mining Area” [42]) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own. Subsequently placing a tile on a “Land Claim” is optional – you may choose to leave the marker there for the remainder of the game without ever placing a tile there. If you have no legal placements available for a greenery (or are placing your first greenery), you can place the greenery anywhere on the board, as normal. You are not forced to place the greenery on a previously played “Land Claim”.
+
+[(Source 1, ](https://boardgamegeek.com/article/27635582#27635582)[Source 2)](https://boardgamegeek.com/article/31163534#31163534)
+140 (S)
+### Lava Flows
+This tile can only be placed on volcanic areas, including those that are on Elysium (and not specifically named on the card). These are spots with **bolded** names, and include:
+* Tharsis Tholus, Ascraeus Mons, Pavonis Mons or Arsia
+Mons on the Standard map
+* Arsia Mons, Olympus Mons, Elysium Mons, or Hecates
+Tholus on the Elysium map
+* Since the Hellas map lacks volcanoes, this tile can be
+placed anywhere
+
+Due to the placement restrictions on the Standard and Elysium maps, if all volcanic spots are already covered on those maps, this card CANNOT be played.
+P37 (P)
+### Lava Tube Settlement
+This tile can only be placed on volcanic areas. These are spots
+with **bolded** names, and include:
+* Tharsis Tholus, Ascraeus Mons, Pavonis Mons or Arsia
+Mons on the Standard map
+* Arsia Mons, Olympus Mons, Elysium Mons, or Hecates
+Tholus on the Elysium map
+* Since the Hellas map lacks volcanoes, this tile can be
+placed anywhere, following *normal city placement restrictions* (on this map, this city CANNOT be placed adjacent to another city)
+Due to the placement restrictions on the Standard and Elysium maps, if all volcanic spots are already covered on those maps, this card CANNOT be played.
+
+[(Source)](https://boardgamegeek.com/article/29627211#29627211)
+X06
+T/PRO
+### Law Suit [59]
+This card will activate effects that trigger on events when played if the person *playing the card* has those effects in play; they do not trigger effects owned by the target player. For example, when a player plays “Law Suit” after having previously played “Media Group” [40], only that person would gain 3 MC, not the target of the card (even though it would end up with their event stack). Furthermore, if the target player had “Media Group” [40] active, it would not be triggered since the target is not the one playing the event. If a player plays a card during the Prelude phase (with the Ecology Experts or Excentric Sponsor preludes) that reduces another players production or removes resources, the victim can play “Law Suit” against the attacking player in the action phase of the first generation (as the Prelude phase is considered part of generation 1). This event would count towards the Legend milestone for the person who is *targeted* by it (as it will be in their event pile after it is played). At the end of the game, the negative point on the card is counted against the player that was targeted by the card (who should have it in their event pile). After you have passed in a generation, you cannot perform any more actions that generation; that includes playing this card, even if someone were to remove resources/production from you after you had passed. This card is not playable in the solo game. In this case it becomes a card that does nothing, but can still be sold for 1 MC. The “steal” action is a simultaneous removal of resources from an opponent and addition of resources to the active player, rather than two separate actions. As such, it cannot be split up
+
+for the purposes of resolving the effect of the Mons Insurance corporation. The starting condition of the Mons Insurance corporation (All opponents decrease their MC production 2 steps), is not considered an attack for the purposes of “Law Suit”, as each opponent is decreasing their own production, rather than the Mons Insurance player decreasing their opponents’ production. As such, this starting event alone would not allow you to play “Law Suit” against the Mons Insurance player. This card cannot be played against yourself, as it is unplayable in the solo game.
+
+[(Source 1, ](https://boardgamegeek.com/thread/2300815/article/36488491#36488491)[Source 2, ](https://boardgamegeek.com/thread/2695672/article/38137047#38137047)[Source 3)](https://boardgamegeek.com/thread/2191701/article/32049252#32049252)
+190 (S)
+### Local Heat Trapping [24]
+If playing the Stormcraft Inc. corporation, you can use floaters to
+pay for the 5 heat required by the card.
+C20 (C)
+### Luna Governor
+Since this card has 2 Earth tags and costs 4 MC, it is discounted to 0 when played with “Earth Office” [38] or the Teractor Corporation (both of these provide a 3 MC discount per Earth tag).
+059 (S)
+### Mangrove
+This greenery tile can be placed on any ocean area even if it is not adjacent to another tile you own, unlike a standard greenery.
+C23 (C)
+### Market Manipulation
+This card requires that both effects be completely FULLY in order
+for it to be played. If you cannot both raise one colony track by one step and decrease another by one step, then you cannot play the card.  Both manipulated tracks must be different (the track that is raised and the one that is lowered) – you cannot increase a track then decrease the same track with this card.
+073 (CE)
+### Mars University
+The effect of this card is optional – you need not use its trigger if
+[7]
+you do not want to. You cannot, however, draw a card without first discarding one when you choose to use the effect. “Research” [47] will trigger this effect twice, but you must draw and discard in two separate actions (drawing and discarding from the first trigger before drawing and discarding for the second). Note that you must discard a card FIRST, before drawing a new one; this is not a case where you can choose the order in which to resolve the Effect.
+T07 (T)
+### Martian Media Center
+This card will allow you to place one of YOUR delegates from the
+reserve into any party for 3 MC.   This card action cannot be used if you have no delegates in the reserve (The Lobby is considered part of the reserve for supply purposes, and a delegate can be taken from the Lobby if it is the last unassigned delegate you have remaining).
+C24 (C)
+### Martian Zoo
+In order to play this card, there need to be 2 cities in play. These can be cities owned by ANY player and need not be your own.
+
+When using this card to obtain MC, you do not remove animals from it; they remain permanently on the card (you just collect an amount of MC from the bank equal to the number of animals and add it to your supply). Animals can be added to this card by other cards or by trading/building a colony on Miranda, and can be removed by other cards (“Predators” [25], “Virus” [34]).
+238 (VN)
+### Maxwell Base
+This card can be used to place a resource to any other Venus card that holds resources (including animals, microbes, or floaters). This card can be used to add a resource to a card attached to “Self Replicating Robots”, as long as the card has a Venus tag.
+X30
+B/PRO
+### Meat Industries
+If you gain an animal but have no card to place it onto, it will NOT trigger “Meat Industries”. If you choose to use “Predators” [25] to consume an animal on itself (remove an animal from “Predators” and replace with another, which is allowed) this WILL trigger Meat Industries to provide 2 MC as a new animal is being gained.
+109 (CE)
+### Media Group
+You must pay for the event **in full** before you can get the 3 MC
+[40]
+back as a “rebate”. This does NOT reduce the original cost of the card. This card stacks with “Optimal Aerobraking” [75] (for a total of 6 MC and 3 heat received when playing a space event).
+207 (CE)
+### Medical Lab
+This card increases your production based on the building tags you have in play *at the time it is played *only.
+X21
+B/PRO
+### Meltworks
+If playing the Stormcraft corporation, you can use floaters to pay some or all of the cost for the action on “Meltworks”. If you choose to use 3 floaters (6 heat worth), you will NOT get “change” in the form of 1 heat back,
+X07
+T/PRO
+### Mercurian Alloys
+This card’s effect stacks with “Advanced Alloys” [26] and with
+[27]
+the Phobolog Corporation effect; if you have two (or three) of these, your titanium resources are worth 5 (or 6) MC each.
+064 (CE)
+### Mining Area [42]
+This tile MUST be placed on a space that grants 1 (or more) steel OR 1 (or more) titanium.
+* It CAN be placed on spots that grant other resources in
+addition to steel or titanium
+* It MUST be placed next to a tile you own – not only next
+to a marker from “Land Claim” [49] or the Arcadian Communities Corporation.
+* If you have no tiles on the board, this card cannot be
+played.
+If this card is copied by “Robotic Workforce” [76], you must copy the exact production that was obtained when the tile was first placed. If this tile is placed by the Mining Guild Corporation, you obtain 1 steel production (for the corporation) PLUS 1 steel or titanium production (based on where you placed the tile).
+
+067 (S)
+### Mining Rights
+This tile MUST be placed on a space that grants 1 (or more) steel
+[41]
+OR 1 (or more) titanium.
+* It CAN be placed on spots that grant other resources in
+addition to steel or titanium
+If this card is copied by “Robotic Workforce” [76], you must copy the exact production that was obtained when the tile was first placed. If this tile is placed by the Mining Guild Corporation, you obtain 1 steel production (for the corporation) PLUS 1 steel or titanium production (based on where you placed the tile).
+C26 (C)
+### Minority Refuge
+This card cannot be played if your MC production is -4 or -5 unless you can legally place a colony on Luna.
+044 (S)
+### Natural Preserve
+This tile can only be placed in a spot free of adjacent tiles, INCLUDING ocean tiles. If there is no such spot remaining on the board, this card cannot be played.
+037 (S)
+### Nitrogen-Rich
+This card raises your terraform rating by a total of 3 steps – 2
+Asteroid
+extra terraform rating in addition to the 1 for raising temperature. If this card is played after the temperature has been maxed out, then it still grants 2 TR.
+017 (S)
+### Noctis City
+This city (on the standard map) MUST be placed on the space reserved for Noctis City, disregarding normal placement restrictions – i.e., it can be played on that space even if there are other cities adjacent to the space already. On the Elysium and Hellas maps, there is no reserved spot for this city and it can be played anywhere, respecting **normal city placement rules** (not adjacent to another city).
+185 (CE)
+### Olympus Conference [8]
+You may choose which effect to use when the card triggers. You
+can keep adding resources to the card when playing cards rather than taking them off to draw a card. “Research” [47] will trigger this effect twice; you can either add two resources, remove two resources to draw two cards (if you have enough on the card already) or you can add then remove/remove then add a resource to draw a card.
+031 (S)
+### Optimal Aerobraking [75]
+You must pay for the space event **in full** before you can get the 3 MC and 3 heat back as a “rebate”. This does NOT reduce the original cost of the card. This card stacks with “Media Group” [40] (for a total of 6 MC and 3 heat received when playing a space event).
+104 (S)
+### Ore Processor
+The action on this card can be used even after the oxygen has been maxed out, to obtain the steel/titanium rewards. Energy cubes must still be consumed to do so.
+172 (S)
+### Pets
+The effect of this card applies to cities that are not on Mars (“Ganymede Colony,” “Phobos Space Haven”, “Luna Metropolis”, “Stratopolis”, “Maxwell Base”, “Dawn City”, “Stanford Torus”) as well as those on Mars.
+
+Animals on this card CANNOT be removed, even by the owner of the card.
+C29 (C)
+### Pioneer Settlement
+This card cannot be played if your MC production is -4 or -5
+unless you can legally place a colony on Luna.
+193 (S)
+### Plantation
+The greenery placed with this card must follow all standard greenery placement rules – namely it must be adjacent to a tile you own.
+X09
+T/PRO
+### Political Alliance
+Note that the Chairman does not count as a Party Leader, as the Chairman is not in any party.
+194 (CE)
+### Power Infrastructure
+This action cannot be used unless at least 1 energy cube is being
+converted to MC (cannot be used on 0 resources).
+
+[(Source)](https://boardgamegeek.com/article/28564463#28564463)
+160 (CE)
+### Power Supply Consortium
+While the production effects of the card are MANDATORY, they
+can be resolved in any order. As such, if no player has energy production, this card can still be played to raise your own energy production and then reduce it again (i.e., if you required the tag, etc.).
+024 (S)
+### Predators [25]
+You cannot use the action on this card to if there are no animals in play that can be taken, as an animal is the cost for this action.  You CAN perform this action if:
+* Another player has animals on a project card or
+corporation that are not protected (by “Protected Habitats” [73])
+* You have another project card or corporation card
+containing animals that you are willing to remove
+* Predators has cubes on it already and you choose to
+consume a predator to produce a predator (in which case the number of animal resources on this card would remain unchanged)
+Note that if you choose to consume a cube on “Predators” [25] and replace it with another, it would still trigger “Meat Industry” [77]. If playing the solo game, you can remove animals from the “imaginary neutral opponent” to add to “Predators” [25].
+
+[(Source)](https://boardgamegeek.com/article/24387139#24387139)
+C30 (C)
+### Productive Outpost
+When playing this card, you choose the order to collect each of
+your colony bonuses in. Note that if you have multiple colonies on Pluto, each colony bonus must be resolved **separately** (draw 1 card, discard 1 card for each colony, one draw/discard at a time).
+X02
+T/PRO
+### Project Inspection
+This card allows you to use one of YOUR card actions a second
+time in a generation, and not another player’s.  It works exactly like the Viron corporation ability. Note that this card CANNOT be played to reuse the Ruling Policy of the Scientists Party (Pay 10 MC to draw 3 Cards). This card CAN be used to repeat a corporation action if there is an action on your corporation card.
+
+[(Source)](https://boardgamegeek.com/article/31887687#31887687)
+173 (CE)
+### Protected Habitats
+This card does not prevent the player who plays it from
+removing their own resources. This is important if using “Ants” [16] to move lower scoring microbes onto that card or “Predators” [25] to do the same with lower scoring animals. A player with “Protected Habitats” is NOT protected from global events and can have resources removed by these.
+
+[(Source)](https://boardgamegeek.com/article/33448496#33448496)
+174 (S)
+### Protected Valley
+This greenery tile can be placed on any ocean area even if it is not adjacent to another tile you own, unlike a standard greenery.
+P39 (P)
+Psychrophiles
+Microbes on this card can be used as MC when paying for a plant card – this means any card with a plant tag (whether or not that card gives you plants or plant production). The action on the card is only to add microbes on to it – it does not take an extra action to use/convert microbes to MC, they are simply spent like MC when paying for a separate plant card.
+T11 (T)
+### Recruitment
+This card can cause the Party Leader to change (i.e., a different player has MORE delegates in the party than the current Party Leader).  If playing this card causes two players to have more delegates than the current Party Leader, then the Party Leader switches to the active player, or (if the active player is not one of the tied players) the player closest to the active player in **clockwise** order. This card cannot be played if you have no delegates in the reserve (The Lobby is considered part of the reserve for supply purposes, and a delegate can be taken from the Lobby if it is the last unassigned delegate you have remaining). The “exchange” of a neutral delegate with one of your own is an instantaneous action, rather than two separate steps (e.g., remove a neutral delegate, then add one of your own). As such, the Dominant party will not change while is card is being played.
+
+[(Source 1, ](https://boardgamegeek.com/thread/2300815/article/33265930#33265930)[Source 2)](https://boardgamegeek.com/thread/2300815/article/36488491#36488491)
+T12 (T)
+### Red Tourism Wave
+This card counts empty areas as hexes lacking a tile that are
+adjacent to your tiles and grants 1 MC per area.
+* Since it counts “areas”, not adjacencies, an empty hex
+bordering 2 or more of your tiles counts only as 1 empty area. Each unique empty hex that borders your tiles count as a single empty area.
+* Areas around ALL of your tiles are counted, not just one.
+*  Ocean spaces (without ocean tiles on them) and
+reserved hexes (e.g., Noctis City) without tiles on them count as empty areas.
+* If your tile is on the edge of the board, sections that
+extend past the edge of the board DO NOT count as empty areas.
+
+* Tiles in space (i.e., not on Mars) are considered to have
+zero empty areas adjacent to them.
+* Areas with only a “Land Claim” [49] token or a
+community placed by the Arcadian Communities corporation are still considered “empty” for the purposes of this card, as they do not have tiles on them.
+[(Source 1,](https://boardgamegeek.com/thread/2334454/article/33634574#33634574)[ Source 2)](https://boardgamegeek.com/thread/2324045/article/33502759#33502759)
+X10
+T/PRO
+### Rego Plastics
+This card’s effect stacks with “Advanced Alloys” [26]; if you have
+[28]
+both cards, your steel resources are worth 4 MC each.
+033 (S)
+### Regolith Eaters
+You may keep adding microbes to this card (with no effect) even after the oxygen has been maxed out.
+090 (CE)
+### Research
+Playing this card counts as playing 2 Science cards only for the purposes of triggering any Science tag effects twice sequentially (e.g., “Olympus Conference” [8] or “Mars University” [7]). Although this card states that it “counts as playing 2 Science cards”, you are still allowed to do a second action on the same turn that you play it (i.e., playing it only consumes 1 action). This card is discounted by 4 MC when playing with the Valley Trust corporation (2 MC per Science tag). Once played, this card only counts as a single card; as such it would not count as 2 cards towards the Tycoon milestone or the Magnate award.
+
+[(Source 1, ](https://boardgamegeek.com/thread/1655268/article/23975719#23975719)[Source 2)](https://boardgamegeek.com/thread/1801879/article/26218983#26218983)
+C34 (C)
+### Research Colony
+This card cannot be used to contravene the “maximum 3 colonies per colony tile” rule – i.e., you can still only place this colony on a tile with 2 or fewer colonies already on it.
+P40 (P)
+### Research Coordination
+The wild tag counts as any tag of your choice only AFTER it is
+played (i.e., playing it will not activate other project
+[55]
+cards/corporations that trigger from specific tags). This tag, once played, can be counted as a single tag of *any* type when:
+* Playing a card requiring specific tags to play
+*  Claiming a milestone that requires specific tags –
+Builder, Ecologist, Rim Settler, Diversifier
+* Playing a card that grants effects based on the number
+of certain tags that you own (e.g., “Terraforming Ganymede” [64] – gain 1 TR for each Jovian tag you have played, “Satellites” [65] – gain 1 MC production for each Space tag you have)
+Note that when performing an action, you must choose one of the 11 tags in the game to be represented by the wild tag; it cannot represent a tag other than the 11 that are in the game. This card CANNOT be used as a tag:
+* When it is first played, to trigger another card or to
+obtain a discount – it has NO tag until *after* it is played.
+
+* When an opponent plays a card that triggers from other
+players’ tags (E.g., “Toll Station” [66], 1 MC production for each space tag your opponents have).
+* When drawn during an action that requires a certain tag
+to be drawn (e.g., “Search For Life” [1] - *If the card has a microbe tag, add a Science resource here*)
+* When counting events for “Media Archives” [60] (gain 1
+MC for each event EVER PLAYED by all players) or for the Legend Milestone, as event symbols are NOT considered tags.
+* At the end of the game when resolving Awards (this wild
+tag would not count towards any Award).
+* At the end of the game when scoring (e.g., it does not
+count as a Jovian tag when scoring any Jovian multiplier, for example “Ganymede Colony” [67])
+* When resolving Global Events that count tags (e.g.,
+Diversity, Homeworld Support, Interplanetary Trade). The Turmoil phase does not involve “actions”; therefore, the Wild tag cannot be treated as any tag.
+The wild tag cannot be used as a Venus tag if you are not playing with the Venus expansion that game. You can choose what tag the wild tag acts as for each action individually. For example, you could state the tag is a Space tag for the first action in a turn, and a Venus tag for the second action. You cannot use the wild tag as more than one tag *within a single action* (e.g., you could not use it as both a Venus and an Earth tag when playing “Gyropolis” [68], nor can you use one wild tag as multiple Science tags to meet a card requirement).
+
+### When playing “Community Services” [69], Research Network counts as a card with NO tags – i.e., the Wild Tag is not considered a tag until you designate it as one during an action.
+
+[(Source ](https://boardgamegeek.com/article/29611733#29611733)1[, Source 2, ](https://boardgamegeek.com/thread/2031069/wild-tag-no-tag)[Source 3)](https://boardgamegeek.com/thread/2334454/article/33717702#33717702)
+020 (S)
+### Research Outpost
+This tile can only be placed in a spot free of adjacent tiles,
+INCLUDING ocean tiles. If there is no such spot remaining on the board, this card cannot be played.
+C35 (C)
+### Rim Freighters
+This card allows you to pay one less standard resource (energy, titanium, or MC) when performing the Trade action. This would reduce the cost of a trade from 3 energy/3 titanium/9 MC to 2 energy/2 titanium/8 MC. The Effect stacks with that of “Cryo-Sleep”; having both cards would make the cost of a trade 1 energy/1 titanium/7 MC. Note that this card has no effect on “Titan Floating Launch-Pad” (spend 1 floater to trade for free). A floater must still be spent to trade using that card, even with “Rim Freighters”.
+086 (CE)
+### Robotic Workforce [76]
+* This card ONLY copies the production box (brown
+background) on the bottom of a building card, not other
+
+effects. Any decreases in production outlined in the box must still be performed.  For example, if playing this card on “Immigrant City” [44], you would copy only the bottom production box (minus 1 energy production, minus 2 MC production) and not the top production box (1 MC production when a city is played).
+* This card can be used to duplicate production from a
+Prelude card with a building tag.
+* This card can be used to copy the Research Network
+prelude card to gain 1 MC production (by treating the Wild tag as a building tag for that action).
+* This card can also be used to duplicate production from
+a corporation with a building tag (e.g., Manutech).
+* It cannot copy production boxes that are part of an
+effect or action in the upper panel of a blue card or on a corporation.
+* Only a production box on the lower panel (on a green or
+blue card) can be copied, or production on a corporation that is NOT part of an action or effect. For example, “Robotic Workforce” can copy the steel production from the Factorum corporation, but not the energy production.
+* If copying a card that reduces production of any player
+(e.g., “Heat Trappers” [78]) you once again can choose any player to reduce production from (even a different player than was chosen for the originally played card).
+* This card cannot be played if you have no building cards
+in play with a production box that you can fully copy.
+* This card cannot be used on an opponent’s project
+card/Prelude card/corporation – only your own.
+* When copying “Mining Rights” [41] or “Mining Area”
+[42] (placed on a space with a steel or titanium placement bonus, granting the corresponding production) Robotic Workforce will copy the exact production that was obtained from the tile **when it was placed** (either titanium or steel).
+* When copying “Medical Lab” [79], you recount your
+current number of building tags when you play “Robotic Workforce” and increase your MC production accordingly (in which case you may gain more production than when you originally played “Medical Lab” [79]).
+* [(Source 1, ](https://boardgamegeek.com/article/29600749#29600749)[Source 2, ](https://boardgamegeek.com/article/29424267#29424267)[Source 3)](https://boardgamegeek.com/thread/1631060/can-someone-please-explain-how-robotic-workforce-c/page/2)
+243 (VN)
+### Rotator Impacts
+You can use titanium towards the total cost for this action (6 MC); you may mix and match titanium and MC to pay the 6 MC
+
+to put a resource on this card (you do not have pay all in MC or all in titanium). If you are playing Phobolog, have “Advanced Alloys” [26] or “Mercurian Alloys” [27] (or multiple of these) your titanium is worth more towards paying for a resource on this card, just like paying for space cards. Discounts on space tags DO NOT apply to this action.
+038 (S)
+### Rover Construction
+The effect of this card applies to cities that are not on Mars
+(“Ganymede Colony,” “Phobos Space Haven”, “Luna Metropolis”, “Stratopolis”, “Maxwell Base”, “Dawn City”, “Stanford Torus”) as well as those on Mars.
+175 (CE)
+### Satellites
+This card only increases MC production for each space tag you have in play (e.g., only on green cards, blue cards, Prelude cards and Corporation cards you have already played).  It does not count event cards or cards in your hand.
+X11
+T/PRO
+### Saturn Surfing
+Using this action requires that you spend one floater on this card to activate its ability; although that floater is counted towards the bonus received, it must be then removed from the card. This card can hold more than 5 floaters; however, the action will only count a maximum of 5 floaters and grant a maximum of 5 MC per use.
+005 (S)
+### Search for Life
+When using this card, the top card of the deck must be revealed
+[1]
+(i.e., shown to all players) before discarding it. Once there is one science resource on this card, the action can still be performed as long as the cost is paid, but getting a second (or third, fourth, etc.) cube on the card will earn no further victory points (a maximum of 3 VPs are scored for 1 or more cubes on the card). If you draw “Research Coordination” [55] with the wild tag, this DOES NOT count as a microbe tag, as the wild tag can only be used as such after it is played.
+210 (PRO)
+### Self-Replicating Robots
+* The action on this card can only be used once per
+generation, like any other action card (except for the action from Viron, which allows it to be used again).
+* When using this card, you can either add a new
+Building/Space card from hand with 2 generic resources added onto it OR double the resources on a card that is already on SRR.
+* There can be several cards on SRR. Each card has its
+own resources.
+* When using this card action to double resources, you
+can only double those on ONE card, not all of them. If there are multiple attached cards, you choose which one to double.
+* Cards on SRR can be played AS IF from hand - they are
+not actually in hand, and so they do not count for the Planner milestone.
+
+* Cards on SRR do not count towards the “Scientific
+Community” Global Event from Turmoil (Gain 1 MC for each card in hand) as these cards are not in hand.
+* Cards on SRR cannot be discarded to resolve the
+“Paradigm Breakdown” Global Event from Turmoil (Discard 2 cards from hand).
+* Cards on SRR cannot be sold for 1 MC (“Sell Patents”
+standard project) as they are not in hand.
+* Cards on SRR are not in play either, so their resources do
+not count for the Excentric award, because that award only counts resources on cards IN PLAY.
+* You CAN play cards onto SRR that have requirements
+that have not been met yet, as the restrictions apply only when the card is played (i.e., paid for).
+* Any triggers from cards played onto SRR (e.g., Immigrant
+City – 1 MC Production for each city played [44]) will only activate when the card is PLAYED, not when it is placed on SRR.
+* CEO's Favorite Project can be played to add one
+resource to a card on SRR, because it does not specify that the card must be in play, only that it has resources on it.
+* When playing a card from SRR (as if from hand), the cost
+is reduced by the number of resources. The cost cannot be below zero.
+* When playing a card from SRR, you discard all
+accumulated resources and discount the card by the same amount. The resources do not remain on SRR to be used/accumulated on another card.
+* “Corroder Suits” [80] and “Maxwell Base” [81] (add a
+resource to another Venus card) can be used to add a resource to a Venus card that is on SRR.
+* You can use the actions on this card twice with Viron –
+either put two cards on it in one generation with 2 resources each, put one card on it with 2 resources and double the resources on any card on SRR (including the one you placed that generation), or double the resources on any card on SRR twice (or two cards once each).
+* The resources placed onto a card on SRR come from the
+general supply.
+* The resources on SRR do not have a type, and therefore
+do not count towards “Diversity Support”
+[(Source 1, ](https://boardgamegeek.com/thread/1861808/how-use)[Source 2, ](https://boardgamegeek.com/article/29629881#29629881)[Source 3)](https://boardgamegeek.com/thread/2556691/article/36488290#36488290)
+076 (S)
+### Space Mirrors
+Like any other blue action card, this action can only be performed once per generation. To obtain another energy
+
+production in the same generation, you would have to play a card or use a standard project.
+C39 (C)
+### Space Port
+The requirement for this card is that YOU have at least one colony in play, not just for a colony to be in play.
+C40 (C)
+### Space Port Colony
+The requirement for this card is that YOU have at least one
+colony in play, not just for a colony to be in play. This card cannot be used to contravene the “maximum 3 colonies per colony tile” rule – i.e., you can still only place this colony on a tile with 2 or fewer colonies already on it.
+206 (S)
+### Special Design
+Your global requirements are +/- 2 STEPS for all parameters – ocean tiles, temperature, oxygen, as well as Venus (even though the last is not noted on the symbology on the card) for the next card you play this generation. This means you can play a card requiring -4°C at -8°C, as each STEP for temperature is 2 degrees.  The same is true for Venus, as each step is 2% Venus. The effect of this card stacks with the ability of the Inventrix corporation, the Morning Star Inc. corporation and the “Adaptation Technology” [39] card, such that when used with one (or two) of these other effects you can play a card 4 (or 6) steps above or below the corresponding global parameter requirements on that card. It cannot be used to supersede other card requirements (tag requirements, TR requirements, etc.) After playing this card, you may perform other actions (standard projects, claiming milestones/awards, blue card actions, trade, lobby etc.) before playing the card that you want to use the effect on. You can use “Special Design” on another card that has no global requirements (or has requirements that are not considered a global parameter – e.g., tags, tiles, production, etc.)  In this case, “Special Design” would have no effect on the played card. As soon as you play a card after “Special Design”, the effect “expires” even if that card has no requirements, has global requirements that are met already, or has requirements that are unrelated to global parameters. The +2/-2 effect cannot be “saved” for a subsequent card.
+
+[(Source)](https://boardgamegeek.com/article/28304412#28304412)
+C41 (C)
+### Spin-off
+This ability is triggered for any card that has a face value of 20
+Department
+MC or more, EVEN IF discounts from other cards would bring the amount paid below 20 MC. This Effect is not triggered when placing a 20+ MC card onto “Self-Replicating Robots” – it only triggers when that card is played.
+247 (VN)
+### Sponsored Academies
+You cannot play this card unless you can discard a card (i.e., you
+cannot play this card if there are no cards left in your hand to discard).
+
+This card specifies the order in which it must be resolved; a card must be discarded FIRST before your draw 3 cards, and you cannot change the order of these actions. A card on Self-Replicating Robots cannot be discarded to resolve Sponsored Academy, since any card on SRR is not considered IN your hand.
+
+[(Source)](https://boardgamegeek.com/article/29757803#29757803)
+156 (CE)
+### Standard Technology [43]
+This card is activated by ANY standard project (except Sell
+Patents); this includes all 5 listed on the game board, the Air Scrapping standard project on the Venus board, the Buffer Gas standard project (exclusive to solo play in the Prelude expansion) and the Build Colony standard project in Colonies.  The “Trade” action in Colonies and the “Lobby” action in Turmoil are NOT Standard Projects, and therefore do not benefit from this card. Converting 8 heat to 1 Temperature step or 8 plants to 1 greenery tile are NOT considered Standard Projects.
+X12
+T/PRO
+### Stanford Torus
+This city tile is placed on the board in space and not on the planet; as such it does not count as a city ON MARS. There is no defined space for this city on the map, and it can be placed anywhere in the outer space (black) area of the board that is not assigned to something else. This city cannot make any adjacencies, even with off-planet cities like “Phobos Space Haven” or “Ganymede Colony”, and therefore it CANNOT trigger the Philares corporation ability. This city counts towards the Landlord Award, and also counts towards scoring “Immigration Shuttles” [71].
+
+[(Source 1, ](https://boardgamegeek.com/thread/2372410/article/34083938#34083938)[Source 2)](https://boardgamegeek.com/thread/1705209/article/33881124#33881124)
+103 (S)
+### Steelworks
+The action on this card can be used even after the oxygen has been maxed out, to obtain the steel/titanium rewards. Energy cubes must still be consumed to do so.
+249 (VN)
+### Stratospheric Birds
+Note that the floater that you spend to play this card must be
+from one of YOUR cards, not an opponent’s.
+251 (VN)
+### Sulfur-Eating Bacteria
+“X” in the action of this card must be 1 or more; you cannot
+convert 0 microbes to 0 MC as a stalling tactic using this card.
+
+[(Source)](https://boardgamegeek.com/thread/2559952/article/36521772#36521772)
+133 (S)
+### Symbiotic Fungus
+The action on this card can be used even if you do not have a
+card that can hold microbes; if used in this case, the microbe obtained would be discarded (applicable mainly as a stalling action).
+
+[(Source)](https://boardgamegeek.com/thread/2525032/article/36092950#36092950)
+C44 (C)
+### Titan Floating Launch-Pad
+The cost of the trade action using this card (1 floater) is not
+affected by “Cryo-Sleep” or “Rim Freighters” (When you trade, pay 1 less resource for it). You must still spend a floater to trade with this card.
+
+Note that to use this card to trade, you must still have an available Trade Fleet to use for the trade. It does NOT let you trade without a Trade Fleet.
+C45 (C)
+### Titan Shuttles
+“X” in the action of this card must be 1 or more; you cannot convert 0 floaters to 0 titanium as a stalling tactic using this card.
+
+[(Source)](https://boardgamegeek.com/thread/2559952/article/36521772#36521772)
+099 (CE)
+### Toll Station [66]
+This card increases production for EVERY opponent’s space tags, not just for one opponent. Tags on corporations and Prelude cards count as well.
+
+[(Source)](https://boardgamegeek.com/thread/1643577/toll-station)
+X25
+B/PRO
+### Topsoil Contract
+If you gain a microbe but have no card to place it onto, it will
+[74]
+NOT trigger “Topsoil Contract”. If you choose to use “Ants” [16] to consume a microbe on itself (remove a microbe from “Ants” and replace with another, which is allowed) this WILL trigger “Topsoil Contract” to provide 1 MC as a new microbe is being gained. If you play “Topsoil Contract” and have already played “Decomposers” previously (Effect: When you play an Animal, Plant, or Microbe tag, including this, add a Microbe to this card.) then the microbe added to “Decomposers” WILL immediately trigger “Topsoil Contract” and grant 1 MC.
+C46 (C)
+### Trade Envoys
+The Effect on this card is optional; you may choose not to advance the colony marker on the track when trading. This Effect stacks with that of “Trading Colony”; if you have played both, you can increase the colony marker up to two steps prior to trading. The Effect of “Trade Envoys” applies whether you use energy, titanium, MC or the “Titan Floating Launch-Pad” card to trade.
+C47 (C)
+### Trading Colony
+The Effect on this card is optional; you may choose not to advance the colony marker on the track when trading. This Effect stacks with that of “Trade Envoys”; if you have played both, you can increase the colony marker up to two steps prior to trading. The Effect of “Trading Colony” applies whether you use energy, titanium, MC or the “Titan Floating Launch-Pad” card to trade.
+255 (VN)
+### Venus Governor
+If you receive a discount for Venus Tags from “Venus Waystation” [82], then you get 4 MC off the price (2 MC per tag).
+074 (CE)
+### Viral Enhancers
+When the effect of this card is triggered, you may choose which benefit to gain (either a microbe/animal resource or a plant resource); if the card played can hold an animal or microbe resource, you can still choose to take the plant instead. If playing a card that does not hold any resources on it, you MUST choose the plant resource.
+
+If taking a microbe/animal resource, it must go on the card that triggered “Viral Enhancers”, rather than another already played card. If playing a card with multiple applicable tags (e.g., both a plant and an animal tag) each tag will trigger “Viral Enhancers” separately, and can be resolved separately (e.g., playing “Ecological Zone” [4] and taking a plant for one tag and an animal for the other). If the Ecology Experts prelude is used to play this card, then the tags on the prelude WOULD trigger “Viral Enhancers” to grant 2 plants, as playing “Decomposers” is an effect that is part of the action of playing the Ecology Experts prelude.
+
+[(Source)](https://boardgamegeek.com/article/23907366#23907366)
+050 (CE)
+### Virus
+If removing animals from another player, you must choose a single card from which to remove animals. If there is only 1 animal on a card, you can remove that animal, but you CANNOT choose a second card from which to remove an additional animal. This card can be played without resolving either of the effects listed, as removing resources from other players is always optional.
+T16 (T)
+### Vote of No Confidence
+This card cannot be played if you have no delegates in the
+reserve (The Lobby is considered part of the reserve for supply purposes, and a delegate can be taken from the Lobby if it is the last unassigned delegate you have remaining).
+012 (S)
+### Water Import from Europa [72]
+You can use titanium towards the total cost for this action (12
+ MC); you may mix and match titanium and MC to pay the 12 MC
+to lay down an ocean tile (you do not have pay all in MC or all in titanium). If you are playing Phobolog or have “Advanced Alloys” [26] (or both) your titanium is worth more towards paying for an ocean tile with this card, just like paying for space cards. Discounts on space tags DO NOT apply to this action.
+
+### When scoring this card at end game, Jovian tags on your corporation and on your Preludes count towards the score.
+T15 (T)
+### Wildlife Dome
+This card CAN be played during the Prelude phase with the Ecology Experts or Excentric Sponsor preludes, as the Greens are ruling during the Prelude phase (although their Ruling policy is not active until the Action phase, so you would not get 4 MC for placing this greenery).
+
+[(Source)](https://boardgamegeek.com/thread/2325619/article/33526434#33526434)
+
+
+
+## Milestone/Award Clarifications
+Boards: S = Standard, H = Hellas, E = Elysium, A = All; Type: M = Milestone, A = Award **Milestone/Award  Board:Type  Notes/Clarifications
+
+### Banker
+S:A
+This award goes the player with the most **MC production **only, with no regard to terraform rating.
+### Celebrity
+E:A
+This award goes to the player with the most blue and green cards with a face value greater than or equal to 20 MC, regardless of the price that was paid for the card (with discounts, etc.) Event cards are not counted for this award.
+### Diversifier
+H:M
+Tags on blue cards, green cards, corporations, and Prelude cards all
+### Builder
+S:M
+count towards these Milestones and Awards.
+### Contractor
+H:A
+Tags on event cards DO NOT count towards any of these Milestones
+### Ecologist
+E:M
+and Awards.
+### Rim Settler
+H:M
+Wild tags (from the project card “Research Coordination” [55], the Septem Tribus corporation or the Prelude card “Research Network”)
+### Space Baron
+H:A
+count towards all of the listed Milestones, but NOT towards any
+### Venuphile
+H/E/S:A
+
+Awards.
+
+[(Source)](https://boardgamegeek.com/article/26761449#26761449)
+### Excentric
+H:A
+Errata: The Excentric Award should read “Most resources on cards *in play*”. Note that any type of resource counts towards this Award, and both resources on cards and resources on corporations (Celestic, Recyclon) are included. Resources that are on an unplayed card placed on “Self Replicating Robots”, however, are NOT counted towards Excentric.
+
+[(Source 1, ](https://boardgamegeek.com/article/27647699#27647699)[Source 2)](https://boardgamegeek.com/article/26880799#26880799)
+### Generalist
+E:M
+This requires at least 2 production in all 6 standard resources in the Standard game (as you start with 1 production of all resources) or at least 1 production in all 6 standard resources in the Corporate Era game *at the time when the milestone is claimed*. Production gained from Prelude cards, corporations and project cards all count toward this milestone.
+
+[(Source ](https://boardgamegeek.com/article/26760872#26760872)1[, Source 2)](https://boardgamegeek.com/article/29432153#29432153)
+### Hoverlord
+A:M
+If playing with the Venus Next expansion, this Milestone is added to the 5 existing Milestones on the board you are playing with. Only 3 of the 6 Milestones can still be claimed.
+### Industrialist
+E:A
+This award goes to player with the highest number of combined steel and energy **resources** (cubes) at the end of the game, NOT production. Note that as energy becomes heat every round, the energy resources will be only those produced in the final production phase (as opposed to steel, which can accumulate).
+### Landlord
+S:A
+This award goes to the player with the most tiles in play. This includes:
+* Cities and greenery tiles on Mars.
+*  Special (brown) tiles, associated with specific cards, placed
+on Mars.
+
+* Cities that are on designated spots not on Mars - Ganymede
+Colony, Phobos Space Haven, Luna Metropolis, Stratopolis, Dawn City and Maxwell Base.
+* The Stanford Torus city in space.
+Not counted towards this Award are:
+* Ocean tiles, which are not owned by anyone.
+*  Player markers from Arcadian Communities.
+*  The player marker from the “Land Claim” [49] card.
+Legend
+E:M
+This can be claimed once a player has 5 cards in their event pile, including:
+-
+“Law Suit” [59], played by another player but placed in the target’s event pile
+-
+The Pharmacy Union corporation after it is flipped, as it is placed in the event pile once this happens.
+[(Source)](https://boardgamegeek.com/thread/2451064/article/35867765#35867765)
+### Mayor
+S:M
+The Milestone counts cities both on and off Mars. In addition, the “Capital” [52] card (white city) is a city for all purposes including for this Milestone.
+### Thermalist
+S:A
+Note that when resolving this award, floaters on the Stormcraft corporation do NOT count towards the milestone. These floaters can be used as heat, but are still considered floaters.
+
+[(Source)](https://boardgamegeek.com/thread/2108715/article/30672335#30672335)
+### Venuphile
+
+Tags on blue cards, green cards, corporations, and Prelude cards all count towards this Award. Tags on event cards DO NOT count towards Awards. Wild tags (from the project card “Research Coordination” [55], the Septem Tribus corporation or the Prelude card “Research Network”) do NOT count towards any Awards. If playing with the Venus Next expansion, this Award is added to the 5 existing Awards on the board you are playing with. Only 3 of the 6 Awards can still be funded.
+
+[(Source)](https://boardgamegeek.com/article/26761449#26761449)
+
+
+
+## Prelude Card Clarifications
+**Prelude **
+**Notes/Clarifications **
+### Acquired Space Agency
+When played, this Prelude requires you to reveal cards (to all players) from the
+deck until you find two cards with a space tag; then, take those cards into hand and discard all other cards that were drawn. Both the cards that are drawn and discarded (if any) and the cards taken into hand should be visible to all players.
+## Ecology Experts
+When playing a card from hand, ONLY global requirements (temperature, ocean, oxygen, or Venus) can be ignored. Other requirements must be satisfied. Note that all 4 global parameters can be ignored (some translations of the card note only 3, which is an error). Note that the Prelude phase occurs AFTER choosing a corporation and purchasing project cards that you choose to keep. Therefore, the card played with this prelude must also be purchased for 3 MC at the start of the game. The card played must still be paid for at face value, minus any discounts (it is not free). If the card has other effects that must be satisfied (e.g., reducing plant production) these effects must be carried out, or the card cannot be played. Ecology Experts and Excentric Sponsor cannot target the same card – they must be played individually with separate project cards. Any card played with this prelude would trigger any corporation effects as normal (e.g., a microbe tag triggering Splice, or a tile placement triggering Philares). If playing with Turmoil, any card that requires a specific ruling party to be in power OTHER THAN the Greens CANNOT be played with Ecology Experts. Conversely, the Greens are the ruling party during the Prelude phase (even though their ruling policy is not active); therefore, “GMO Contract” and “Wildlife Dome”, both of which require the Greens to be ruling, CAN be played with Ecology Experts. If the Ecology Experts prelude is used to play ”Viral Enhancers”, “GMO Contract”,  “Ecological Zone” or “Decomposers” then the tags on the prelude WOULD trigger the respective card (to grant 2 plants, 4 MC, 1 animal or 2 microbes respectively), as playing the card is an effect that is part of the action of playing the Ecology Experts prelude.
+
+[(Source 1, ](https://boardgamegeek.com/article/29779398#29779398)[Source 2, ](https://boardgamegeek.com/thread/2325619/article/33526434#33526434)[Source 3)](https://boardgamegeek.com/article/23907366#23907366)
+### Excentric Sponsor
+
+Note that the Prelude phase occurs AFTER choosing a corporation and purchasing
+project cards that you choose to keep. Therefore, the card played with this prelude must also be purchased for 3 MC at the start of the game. The cost of the card cannot be reduced below 0 – you can play the card for free but cannot get any MC back. All requirements of the card (global requirements, tag requirements, etc.) must still be met, and all effects of the card must be resolved as usual, or else the card cannot be played. Ecology Experts and Excentric Sponsor cannot target the same card – they must be played individually with separate project cards. Any card played with this prelude would trigger any corporation effects as normal (e.g., a microbe tag triggering Splice, or a tile placement triggering Philares). If playing with Turmoil, any card that requires a specific ruling party to be in power OTHER THAN the Greens CANNOT be played with Excentric Sponsor.
+
+Conversely, the Greens are the ruling party during the Prelude phase (even though their ruling policy is not active); therefore, “GMO Contract” and “Wildlife Dome”, both of which require the Greens to be ruling, CAN be played with Excentric Sponsor.
+
+[(Source 1, ](https://boardgamegeek.com/article/29779398#29779398)[Source 2)](https://boardgamegeek.com/thread/2325619/article/33526434#33526434)
+### Experimental Forest
+This greenery must follow all normal greenery placement rules – i.e., it must be
+placed next to a tile you own, unless it is your very first tile on Mars. This Prelude requires you to reveal cards (to all players) from the deck until you find two cards with a plant tag; then, take those cards into hand and discard all other cards that were drawn. Both the cards that are drawn and discarded (if any) and the cards taken into hand should be visible to all players. If playing with Turmoil, you would not get 4 MC for placing this greenery, as the Greens are ruling but their Ruling policy is only active during the Action phase.
+### Early Settlement
+These city placements must follow standard city placement rules (i.e., next to no
+### Self-sufficient Settlement
+other city, and not on the space reserved for Noctis City on the base map).
+These cities will trigger the effect of Tharsis Republic if someone is playing that corporation.
+### Research Network
+The wild tag counts as any tag of your choice only AFTER it is played (i.e., playing it
+will not activate other project cards/corporations that trigger from specific tags). This tag, once played, can be counted as a single tag of *any* type when:
+* Playing a card requiring specific tags to play
+*  Claiming a milestone that requires specific tags – Builder, Ecologist, Rim
+Settler, Diversifier
+* Playing a card that grants effects based on the number of certain tags that
+you own (e.g., “Terraforming Ganymede” [64] – gain 1 TR for each Jovian tag you have played, “Satellites” [65] – gain 1 MC production for each Space tag you have)
+Note that when performing an action, you must choose one of the 11 tags in the game to be represented by the wild tag; it cannot represent a tag other than the 11 that are in the game. This card CANNOT be used as a tag:
+* When it is first played, to trigger another card or to obtain a discount – it
+has NO tag until *after* it is played.
+* When an opponent plays a card that triggers from other players’ tags (E.g.,
+“Toll Station” [66], 1 MC production for each space tag your opponents have).
+* At the end of the game when resolving Awards (this wild tag would not
+count towards any Award).
+* When drawn during an action that requires a certain tag to be drawn (e.g.,
+“Search For Life” [1] - *If the card has a microbe tag, add a Science resource here*)
+* At the end of the game when scoring (e.g., it does not count as a Jovian tag
+when scoring any Jovian multiplier, for example “Ganymede Colony” [67])
+* When counting events for “Media Archives” [60] (gain 1 MC for each event
+EVER PLAYED by all players) or for the Legend Milestone, as event symbols are NOT considered tags.
+
+* When resolving Global Events that count tags (e.g., Diversity, Homeworld
+Support, Interplanetary Trade). The Turmoil phase does not involve “actions”; therefore, the Wild tag cannot be treated as any tag.
+The wild tag cannot be used as a Venus tag if you are not playing with the Venus expansion that game. This tag can be used as a building tag when playing “Robotic Workforce” [76], so that its 1 MC production can be duplicated. You can choose what tag the wild tag acts as for each action individually. For example, you could state the tag is a Space tag for the first action in a turn, and a Venus tag for the second action. You cannot use the wild tag as more than one tag *within a single action* (e.g., you could not use it as both a Venus and an Earth tag when playing “Gyropolis” [68], nor can you use one wild tag as multiple Science tags to meet a card requirement).
+
+When playing “Community Services” [69], Research Network counts as a card with NO tags – i.e., the Wild Tag is not considered a tag until you designate it as one during an action.
+
+[(Source ](https://boardgamegeek.com/article/29611733#29611733)1[, Source 2, ](https://boardgamegeek.com/thread/2031069/wild-tag-no-tag)[Source 3)](https://boardgamegeek.com/thread/2334454/article/33717702#33717702)
+
+
+
+
+## Colony Clarifications
+
+**Colony**
+**Notes/Clarifications**
+### Enceladus
+These moons cannot be colonized or traded with until cards that *collect* their
+### Miranda
+respective resources are put into play (Microbes for Enceladus, Animals for
+### Titan
+Miranda, Floaters for Titan). Tags on cards DO NOT put these Colony tiles into play – only cards that COLLECT those resources do. This would include corporation cards that can hold resources such as Arklight (animals), Celestic (floaters), Recyclon (microbes), etc. which would put the appropriate colony into play immediately. The white markers on these colony tiles are NOT advanced every generation until they are put into play (as noted above).
+### Europa
+When trading with this moon, you gain the production indicated below the spot where the white marker is sitting; the trade bonus is NOT cumulative (i.e., you do not get the production from that spot and every spot before it). You are not allowed to choose a trade income in a spot to the left or the right of the marker. For example, in the third spot you would be required to take an energy production and cannot opt for a MC production.
+
+### When building a colony on this tile, you get to place an ocean tile and obtain the corresponding TR (if there are any oceans left).  You can still place a colony here if there are no ocean tiles left.
+
+[(Source)](https://www.youtube.com/watch?v=qlvKD2UA8qk)
+### Pluto
+When trading with Pluto, you can take the Trade Income first (X cards) and draw a card for the Colony Bonus (if you have a colony there) before discarding a card from hand. The card that you discard for the colony bonus of Pluto can be ANY card from your hand, not restricted to one of the cards you just drew. If you have two colonies on Pluto, you must resolve each colony one after the other. This means you must draw and discard for the first colony before drawing and discarding a second time.
+
+[(Source)](https://www.youtube.com/watch?v=qlvKD2UA8qk)
+
+
+
+## Global Event Clarifications
+**Global Event **
+**Notes/Clarifications **
+**(Card name)
+
+### Aquifer Released by Public Council (Democratic Reform)
+The first player places an ocean tile, but no player gets any TR or placement
+bonuses for the ocean placement.
+Any triggers for ocean placement (e.g., Plants for “Arctic Algae” [37], MC production for Lakefront Resorts corporation, etc.) would still apply. If placing an ocean with this event would max all parameters, the game still goes another generation until a game end check (which occurs in the Solar Phase BEFORE the Turmoil Phase).
+### Asteroid Mining (Mining Restrictions)
+### Diversity (Free Academia Treaty)
+### Homeworld Support (Red Resistance)
+### Improved Energy Templates (Second Energy Crisis)
+Wild tag symbols do not count towards these Global Events, as they only
+count as tags *during the action phase* of the player who holds them (not
+### Interplanetary Trade (Charismatic WG President)
+during the Turmoil phase).
+### Spin-off Products (Bioengineering Boom)
+### Venus Infrastructure (Martian Protectionism)
+### Corrosive Rain (Immigration to Venus)
+### Dry Deserts (Minimal Impact Policy)
+The floaters removed for this event must both come from the same card.
+The ocean that is removed from the board goes back to its designated area
+and can be placed again later. No players lose a terraform rating for the removed ocean. If all of the oceans have been placed already, the first part of this Global Event has NO EFFECT (since Global Parameters that are at maximum cannot be affected for the remainder of the game). Standard resources gained by the event include each of the 6 resources printed on player mats (MC, steel, titanium, plants, energy, or heat).
+
+[(Source ](https://boardgamegeek.com/article/31756714#31756714)1[, Source 2)](https://boardgamegeek.com/article/33634574#33634574)
+### Election (Self-sufficiency Program)
+Wild tag symbols do not count towards this Global Event, as they only count
+as tags *during the action phase* of the player who holds them (not during the
+Turmoil phase). Ties are friendly (i.e., both tied players get the benefit). If there is a tie for 1st place, no 2nd place benefit is awarded.
+### Global Dust Storm (Heat First Policy)
+For this event, the heat is lost FIRST, then each player loses MC based on
+building tags. As with all events, effects are resolved left to right; as such the Helion corporation cannot use heat to pay for the penalty for the second effect.
+
+[(Source)](https://boardgamegeek.com/thread/2330604/article/33588052#33588052)
+### Jovian Tax Rights (Jovian Colony Boom)
+Errata: The event should read “Increase MC production 1 step for each
+colony *(max 5)*. Gain 1 titanium for each influence.”
+* The original text did not include the “(max 5)”, when in fact you can
+count only maximum 5 colonies for the event resolution.
+[(Source)](https://boardgamegeek.com/article/33629564#33629564)
+
+### Mud Slides (Thaw Mining)
+Each tile is only counted once, even if next to multiple ocean tiles.
+### Revolution (World Government Directives)
+When counting Earth tags for this event, there is no limit to the number
+which can be counted – ALL tags should be counted.
+If there are ties for 1st place, there is no 2nd place penalty (i.e., all tied players lose 2 TR, and no one else loses anything). A player must have at least 1 Earth tag OR influence to be considered 1st or 2nd place. If you have no Earth tags and no influence, you are immune from this event.
+
+[(Source)](https://boardgamegeek.com/article/33297099#33297099)
+### Riots (Independence Movement)
+This event is resolved for cities that YOU own.
+Cities that are not on Mars still count towards this event (“Ganymede Colony,” “Phobos Space Haven”, “Luna Metropolis”, “Stratopolis”, “Maxwell Base”, “Dawn City”, “Stanford Torus”).
+### Snow Cover (Mohole Lake)
+If this event decreases temperature to 0°, this does not trigger the ocean
+bonus. If this event decreases temperature below 0°, nothing happens, but the ocean tile bonus may be triggered a second time when the temperature is raised again to 0° subsequently. If the temperature is at maximum (8°C), the first part of this Global Event has NO EFFECT (since Global Parameters that are at maximum cannot be affected for the remainder of the game).
+
+[(Source)](https://boardgamegeek.com/article/33634574#33634574)
+### Sponsored Projects (Science Summit)
+This Global Event card adds resources to ALL cards, including corporations
+that collect resources (e.g., Celestic, Pristar, Arklight) and to the “Self Replicating Robots” PROMO card.
+
+[(Source ](https://boardgamegeek.com/article/33633309#33633309)1[, Source 2)](https://boardgamegeek.com/article/33634574#33634574)
+### Strong Society (Moral Movement)
+This event is resolved for cities that YOU own.
+Cities that are not on Mars still count towards this event (“Ganymede Colony,” “Phobos Space Haven”, “Luna Metropolis”, “Stratopolis”, “Maxwell Base”, “Dawn City”, “Stanford Torus”).
+### Volcanic Eruptions (Patera Boring)
+
+If the increase in temperature triggers the 0° ocean bonus, the first player
+will place the ocean tile (if available), but no player gets the bonuses. If increasing the temperature with this event would max all parameters, the game still goes another generation until a game end check (which occurs in the Solar Phase BEFORE the Turmoil Phase).
+
+## Party Clarifications
+**Party **
+**Notes/Clarifications **
+
+### Greens
+
+The Ruling Policy for all parties, including this one (Gain 4 MC each time you place a Greenery tile) is only active during the Action Phase. As such, any Prelude Card that would give you a Greenery would NOT trigger this effect, as it occurs prior to the action phase. The greenery placed by the Philares corporation WOULD trigger this effect, as placing the greenery would be your first action of the game.
+
+### Mars First
+
+When Mars First is the ruling party, granting a steel resource whenever a tile is placed on Mars, the Mining Guild corporation effect (“Each time you place a tile on an area with a steel or titanium placement bonus, increase your steel production 1 step”) is still not triggered unless the tile is placed on an area with a printed steel/titanium bonus. The Ruling Policy does not count as a Placement Bonus. Ocean tiles placed during the Turmoil phase (by global events) or during the World Government phase DO NOT trigger the Ruling Policy, since the Ruling Policy is only active during the Action Phase.
+
+### Reds
+
+To clarify the rulebook text further, you **cannot play a card that raises terraforming** in any way if you cannot pay the 3 MC cost per TR on that card while the Reds are ruling. This does not simply mean you can play the card in question but just ignore the TR boost if you lack the funds.
+
+When the Reds take power and the Leader of the Dominant Party becomes Chairman and gains a TR, there is no 3 MC penalty since Ruling Policies are only active during the ACTION phase. Similarly, any TR gained in the Turmoil phase (i.e., from Global Events) by any player(s) will not trigger the Reds’ Ruling Policy. In the solo game, for the Reds’ Ruling Bonus, you receive 1 TR if you have 20 TR or below.
+
+[(Source)](https://boardgamegeek.com/article/33274228#33274228)
+
+### Scientists
+For the ruling policy, a player can pay 10 MC to draw 3 cards
+* Note that this is a fixed 10 MC, and the same even if playing
+Polyphemos (buying cards costs 5 MC instead of 3 MC) or Terralabs (buying cards costs 1 MC instead of 3 MC). Since you are paying 10 MC to *draw 3 cards*, rather than *buying* 3 project cards, the corporation effects would not apply.
+* This action can only be done once per player. As such, the Viron
+corporation cannot repeat this action, nor can the “Project Inspection” card be used to perform this action again.
+
+
+
+## Acknowledgements
+
+This document was compiled by Jeffrey Anchan. Thanks to Jacob Fryxelius for designing such a masterpiece of a game that continues to entertain and excite for hours and hours on end! Thanks to the rest of the Fryxelius family, including but not limited to Enoch, Daniel, Jonathan, and Isaac Fryxelius for their involvement in this stellar game. Thanks to Stephen Buonocore and the entire team at Stronghold Games for publishing this game and all associated expansions. Thanks to Malcolm Knoll for proofreading and vetting this document for me. Thanks to my Lord and Saviour Jesus Christ for richly blessing me beyond what I deserve, especially through the troubling COVID-19 pandemic. Even amidst this turmoil, I have the blessing of enjoying board games with friends and family. Proud member of the Secret Cabal – striving lest our company be lazy cowardly manure!
+
+
+(Semi-Comprehensive) List of Referenced Cards
+[1]   Search for Life (3 MC, Blue Card, Maximum 6% Oxygen Requirement), *Top - Action: Spend 1 MC to *
+*reveal and discard the top card of the draw deck. If that card has a microbe tag, add a science resource here; Bottom - Oxygen must be 6% or less. 3 VPs if you have one or more science resources here.*
+[2]   Extreme-Cold Fungus (13 MC, Blue Card, Maximum -10°C Temperature Requirement), *Top - Action: *
+*Gain 1 plant or add 2 microbes to ANOTHER card; Bottom - It must be -10°C or colder.*
+[3]   Rotator Impacts (6 MC, Blue Card, Maximum 14% Venus Requirement), *Top – Action: Spend 6 MC *
+*to add an asteroid resource to this card (Titanium may be used), or spend a resource from this card to increase Venus 1 step.; Bottom – Venus must be 14% or lower.*
+[4]   Ecological Zone (12 MC, Blue Card, Greenery Requirement), *Top - Effect: When you play an animal *
+*or a plant tag (including these 2), add an animal to this card; Bottom - Requires that you have a greenery tile. Place this tile ADJACENT TO ANY GREENERY TILE. 1 VP per 2 animals on this card.*
+[5]   Asteroid Mining Consortium (13 MC, Green Card, Titanium Production Requirement), *Requires *
+*that you have titanium production. Decrease any titanium production 1 step and increase your own 1 step.*
+[6]   E. Solar Probe (9 MC, *Draw 1 card for every 3 science tags you have, including this.*
+[7]   Mars University (8 MC, Blue Card), *Effect: When you play a science tag, including this, you may *
+*discard a card from hand to draw a card.*
+[8]   Olympus Conference (10 MC, Blue Card), *When you play a science tag, including this, either add a *
+*science resource to this card, or remove a science resource from this card to draw a card.*
+[9]   Acquired Space Agency (Prelude), *Gain 6 titanium. Reveal cards from the deck until you have *
+*revealed 2 space cards. Take those into hand, and discard the rest.*
+[10]  Experimental Forest (Prelude), *Place a greenery tile and increase oxygen 1 step. Reveal cards from *
+*the deck until you have revealed 2 plant-tag cards. Take these into your hand, and discard the rest.*
+[11]  Symbiotic Fungus (4 MC, Blue Card, Maximum -14°C Temperature Requirement), *Top - Action: Add *
+*a microbe to ANOTHER card; Bottom - Requires -14°C or warmer.*
+[12]  Extractor Balloons (21 MC, Blue Card), *Top – Action: Add 1 floater to this card, or remove 2 floaters *
+*here to raise Venus 1 step; Bottom – Add 3 floaters to this card.*
+[13]  Dirigibles (11 MC, Blue Card), *Action: Add 1 floater to ANY card. Effect: When playing a Venus tag, *
+*floaters here may be used as payment, and are worth 3 MC each.*
+
+[14]  Fish (9 MC, Blue Card, +2°C Temperature Requirement), *Top - Action: Add 1 animal to this card; *
+*Bottom - Requires +2°C or warmer. Decrease any plant production 1 step. 1 VP for each animal on this card.*
+[15]  Stratospheric Birds (12 MC, Blue Card, 12% Venus Requirement), *Top - Action: Add 1 animal to this *
+*card; Bottom - Requires Venus 12%, and that you spend 1 floater from any card. 1 VP for each animal on this card.*
+[16]  Ants (9 MC, Blue Card, 4% Oxygen Requirement), *Top - Action: Remove 1 microbe from any card to *
+*add 1 to this card; Bottom - Requires 4% oxygen. 1 VP per 2 microbes on this card.*
+[17]  Nitrite Reducing Bacteria (11 MC, Blue Card), *Top - Action: Add 1 microbe to this card, or remove 3 *
+*microbes to increase your TR 1 step; Bottom - Add 3 microbes to this card.*
+[18]  Venusian Insects (5 MC, Blue Card, 12% Venus Requirement), *Top - Action: Add 1 microbe to this *
+*card; Bottom - Requires Venus 12%. 1 VP per 2 microbes on this card.*
+[19]  Physics Complex (12 MC, Blue Card), *Top - Action: Spend 6 energy to add a science resource to this *
+*card; Bottom - 2 VP for each science resource on this card.*
+[20]  Security Fleet (12 MC, Blue Card), *Top - Action: Spend 1 titanium to add 1 fighter resource to this *
+*card; Bottom - 1 VP for each fighter resource on this card.*
+[21]  Deimos Down (31 MC, Event) - Standard Version, *Raise temperature 3 steps and gain 4 steel. *
+*Remove up to 8 plants from any player.*
+[22]  Flooding (7 MC, Event), *Place an ocean tile. IF THERE ARE TILES ADJACENT TO THIS OCEAN TILE, *
+*YOU MAY REMOVE 4 MC FROM THE OWNER OF ONE OF THOSE TILES.*
+[23]  CEO's Favorite Project (1 MC, Event), *Add 1 resource to a card with at least 1 resource on it.*
+[24]  Local Heat Trapping (1 MC, Event), *Spend 5 heat to gain either 4 plants, or to add 2 animals to *
+*ANOTHER card..*
+[25]  Predators (14 MC, Blue Card, 11% Oxygen Requirement), *Top - Action: Remove 1 animal from any *
+*card and add it to this card; Bottom - Requires 11% oxygen. 1 VP per animal on this card.*
+[26]  Advanced Alloys (9 MC, Blue Card), *Effect: Each titanium you have is worth 1 MC extra. Each steel *
+*you have is worth 1 MC extra.*
+[27]  Mercurian Alloys (Blue Card, 3 MC, 2 Science tag requirement), *Effect: Your titanium resources are *
+*worth 1 MC extra.*
+[28]  Rego Plastics (Blue Card, 10 MC), *Effect: Your titanium resources are worth 1 MC extra.*
+[29]  Aquifer Pumping (18 MC, Blue Card), *Action: Spend 8 MC to place 1 ocean tile. Steel may be used *
+*as if you were playing a building card.*
+
+[30]  Rover Construction (8 MC, Blue Card), *Effect: When any city tile is placed, gain 2 MC..*
+[31]  Imported Nitrogen (23 MC, Event), *Raise your TR 1 step and gain 4 plants. Add 3 microbes to *
+*ANOTHER card and 2 animals to ANOTHER card.*
+[32]  Sponsored Academies (9 MC, Green Card), *Discard 1 card from hand and THEN draw 3 cards. All *
+*OPPONENTS draw 1 card.*
+[33]  Tardigrades (4 MC, Blue Card), *Top - Action: Add 1 microbe to this card; Bottom - 1 VP per 4 *
+*microbes on this card.*
+[34]  Virus (1 MC, Event), *Remove up to 2 animals or 5 plants from any player.*
+[35]  Water Splitting Plant (12 MC, Blue Card, 2 Ocean Requirement), *Top - Action: Spend 3 energy to *
+*raise oxygen 1 step; Bottom - Requires 2 ocean tiles.*
+[36]  Ironworks (11 MC, Blue Card), *Action: Spend 4 energy to gain 1 steel and increase oxygen 1 step.*
+[37]  Arctic Algae (12 MC, Blue Card, Maximum -12°C Temperature Requirement), *Top - Effect: When *
+*anyone places an ocean tile, gain 2 plants; Bottom: It must be -12°C or colder to play. Gain 1 plant.*
+[38]  Earth Office (1 MC, Blue Card), *Effect: When you play an Earth tag, you pay 3 MC less for it.*
+[39]  Adaptation Technology (12 MC, Blue Card), *Effect: Your global requirements are +2 or -2 steps, *
+*your choice in each case.*
+[40]  Media Group (6 MC, Blue Card), *Effect: After you play an event card, you gain 3 MC.*
+[41]  Mining Rights (9 MC, Green Card), *Place this tile on an area with a steel or titanium placement *
+*bonus. Increase that production 1 step.*
+[42]  Mining Area (4 MC, Green Card), *Place this tile on an area with a steel or a titanium placement *
+*bonus, adjacent to another of your tiles. Increase your production of that resource 1 step.*
+[43]  Standard Technology (6 MC, Blue Card), *Effect: After you pay for a standard project, except selling *
+*patents, you gain 3 MC.*
+[44]  Immigrant City (13 MC, Blue Card), *Top - Effect: Each time a city tile is placed, including this, *
+*increase your MC production 1 step; Bottom - Decrease your energy production 1 step and decrease your MC production 2 steps. Place a city tile.*
+[45]  Giant Ice Asteroid (36 MC, Event), *Raise temperature 2 steps and place 2 ocean tiles. Remove up to *
+*6 plants from any player.*
+[46]  Nitrophilic Moss (8 MC, Green Card, 3 Ocean Requirement), *Requires 3 ocean tiles and that you *
+*lose 2 plants. Increase your plant production 2 steps.*
+[47]  Research (11 MC, Green Card), *Counts as playing 2 science cards. Draw 2 cards.*
+
+[48]  Viral Enhancers (9 MC, Blue Card), *Effect: When you play a plant, microbe, or an animal tag, *
+*including this, gain 1 plant or add 1 resource to that card.*
+[49]  Land Claim (1 MC, Event), *Place your marker on a non-reserved area. Only you may place a tile *
+*here.*
+[50]  Lava Tube Settlement (15 MC, Green Card), *Decrease your energy production 1 step. Increase your *
+*MC production 2 steps. Place a city tile on a volcanic area, same as Lava Flows, regardless of adjacent cities.*
+[51]  Lava Flows (18 MC, Event), *Raise temperature 2 steps and place this tile on either Tharsis Tholus, *
+*Ascraeus Mons, Pavonis Mons or Arsia Mons.*
+[52]  Capital (26 MC, Green Card, 4 Ocean Requirement), *Requires 4 ocean tiles. Place this tile. Decrease *
+*your energy production 2 steps and increase your MC production 5 steps. 1 ADDITIONAL VP FOR EACH OCEAN TILE ADJACENT TO THIS TILE.*
+[53]  Herbivores (12 MC, Blue Card, 8% Oxygen Requirement), *Top - Effect: When you place a greenery *
+*tile, add an animal to this card; Bottom - Requires 8% oxygen. Add 1 animal to this card. Decrease any plant production 1 step. 1 VP per 2 animals on this card.*
+[54]  Space Port (22 MC, Green Card, 1 Colony Requirement), *Requires 1 colony. Gain 1 Trade Fleet. *
+*Place a city tile. Decrease your energy production 1 step, and increase your MC production 4 steps.*
+[55]  Research Coordination (4 MC, Green Card), *After being played, when you perform an action, the *
+*wild tag counts as any tag of your choice.*
+[56]  Air Scrapping Expedition (13 MC, Event), *Raise Venus 1 step. Add 3 floaters to ANY VENUS CARD.*
+[57]  Aerosport Tournament (7 MC, Event, 5 Floater Requirement), *Requires that you have 5 floaters. *
+*Gain 1 MC for each city tile in play.*
+[58]  Hired Raiders (1 MC, Event), *Steal up to 2 steel, or 3 MC from any player.*
+[59]  Law Suit (2 MC, Event), *Steal 3 MC from a player that removed your resources or decreased your *
+*production this generation. Place this card face down in that player's event pile.*
+[60]  Media Archives (8 MC, Green Card), *Gain 1 MC for each event EVER PLAYED by all players.*
+[61]  Business Network (4 MC, Blue Card), *Top - Action: Look at the top card and either buy it or discard *
+*it; Bottom - Decrease your MC production 1 step.*
+[62]  Inventor's Guild (9 MC, Blue Card), *Action: Look at the top card and either buy it or discard it.*
+[63]  Restricted Area (11 MC, Blue Card), *Top - Action: Spend 2 MC to draw a card; Bottom - Place this *
+*tile.*
+
+[64]  Terraforming Ganymede (33 MC, Green Card), *Raise your TR 1 step for each Jovian tag you have, *
+*including this.*
+[65]  Satellites (10 MC, Green Card), *Increase your MC production 1 step for each space tag you have, *
+*including this.*
+[66]  Toll Station (12 MC, Green Card), *Increase your MC production 1 step for each space tag your *
+*OPPONENTS have.*
+[67]  Ganymede Colony (20 MC, Green Card), *Place a city tile ON THE RESERVED AREA. 1 VP per Jovian *
+*tag you have.*
+[68]  Gyropolis (20 MC, Green Card), *Decrease your energy production 2 steps. Increase your MC *
+*production 1 step for each Venus and Earth tag you have. Place a city tile.*
+[69]  Community Services (13 MC, Green Card), *Increase your MC production 1 step per CARD WITH NO *
+*TAGS, including this.*
+[70]  Caretaker Contract (3 MC, Blue Card, 0°C Temperature Requirement), *Action: Spend 8 heat to *
+*increase your terraform rating 1 step.*
+[71]  Immigration Shuttles (31 MC, Green Card), *Increase your MC production 5 steps. 1 VP for every 3rd *
+*city in play.*
+[72]  Water Import From Europa (25 MC, Blue Card), *Top - Action: Pay 12 MC to place an ocean tile. *
+*Titanium may be used as if playing a Space card; Bottom - 1 VP for each Jovian tag you have.*
+[73]  Protected Habitats (5 MC, Blue Card), *Opponents may not remove your plant, animal or microbe *
+*resources.*
+[74]  B. C. Topsoil Contract (8 MC, *Top - Effect: When you gain a microbe to ANY CARD, also gain 1 MC.; *
+*Bottom - Gain 3 plants.*
+[75]  Optimal Aerobraking (7 MC, Blue Card), *Effect: When you play a Space Event, you gain 3 MC and 3 *
+*heat.*
+[76]  Robotic Workforce (9 MC, Green Card), *Duplicate only the production box of one of your building *
+*cards.*
+[77]  B. C. Meat Industries (5 MC, *Effect: When you gain an animal to ANY CARD, gain 2 MC.*
+[78]  Heat Trappers (6 MC, Green Card), *Decrease any heat production 2 steps and increase your energy *
+*production 1 step.*
+[79]  Medical Lab (13 MC, Green Card), *Increase your MC production 1 step for every 2 building tags you *
+*have, including this.*
+
+[80]  Corroder Suits (8 MC, Green Card), *Increase your MC production 2 steps. Add 1 resource to ANY *
+*VENUS CARD.*
+[81]  Maxwell Base (18 MC, Blue Card. 12% Venus Requirement), *Top - Action: Add 1 resource to *
+*ANOTHER VENUS CARD; Bottom - Requires Venus 12%. Decrease your energy production 1 step. Place a city tile ON THE RESERVED AREA.*
+[82]  Venus Waystation (9 MC, Blue Card), *Effect: When you play a Venus tag, you pay 2 MC less for it.*
