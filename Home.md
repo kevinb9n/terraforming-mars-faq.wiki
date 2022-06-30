@@ -6,7 +6,7 @@ Transferred to Markdown by Robert Konigsberg
 
 Source: https://boardgamegeek.com/filepage/199985/comprehensive-faq-and-card-clarification-reference
 
-## A Note About This Version
+## A Note About The Markdown Version
 
 **Any place where this FAQ differs from its source document, trust the source document, unless specifically noted.**
 
@@ -3076,7 +3076,7 @@ The contribution guide below serves two purposes: 1) to keep this version from d
 * Contributions will only be accepted in the form of GitHub pull requests.
 
   I will accept PRs that
-  * correct mistakes in ths document that make it vary meaningfully from the source.
+  * correct mistakes in this document if they don't make it vary meaningfully from the source.
   * make formatting changes that match the overall style, but not those that introduce a new style.
   * are due to a new release of the FAQ.
 
