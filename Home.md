@@ -500,7 +500,7 @@ The following card/action effects are **_optional (non-mandatory)_** – you can
   - A card that states that an Effect MAY be triggered is the exception here – no one can
     force you to invoke it (e.g., “Mars University” [7])
 
-[(Source 1](https://boardgamegeek.com/article/27901395#27901395), [Source 2](https://boardgamegeek.com/article/29279818#29279818), [Source 3](https://boardgamegeek.com/article/29972040#29972040), [Source 4](https://boardgamegeek.com/article/30197493#30197493)▪[Source 5]▪(https://boardgamegeek.com/thread/2374854/article/34114400#34114400)[Source 6)](https://boardgamegeek.com/thread/2374233/article/34114388#34114388)
+[Source 1](https://boardgamegeek.com/article/27901395#27901395), [Source 2](https://boardgamegeek.com/article/29279818#29279818), [Source 3](https://boardgamegeek.com/article/29972040#29972040), [Source 4](https://boardgamegeek.com/article/30197493#30197493), [Source 5](https://boardgamegeek.com/thread/2374854/article/34114400#34114400), [Source 6)](https://boardgamegeek.com/thread/2374233/article/34114388#34114388)
 
 ### Are Effects in Terraforming Mars cumulative?
 
