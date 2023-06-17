@@ -132,7 +132,7 @@ Below is an outline of the setup order, with various expansion steps delineated.
 
 **Choosing Starting Cards**
 
-6. Players select 1 of the 2 corporations dealt to them and 0-10 project cards to keep in their starting hand (each project card costs 3 MC to keep.)
+6 Players select 1 of the 2 corporations dealt to them and 0-10 project cards to keep in their starting hand (each project card costs 3 MC to keep.)
 
 - (Prelude) Along with their corporation and starting project cards, if playing the Prelude expansion each player selects 2 out of their 4 Preludes to play.
 - Note that everyone must make decisions on what corporation and Preludes they are playing, and what project cards they are keeping BEFORE corporations and Preludes are revealed by all players.
@@ -156,6 +156,8 @@ Below is an outline of the setup order, with various expansion steps delineated.
   those of other players.
 - The order that Preludes are played can matter in many cases (e.g.,
   money obtained from the first one can be used for the second, or cards obtained from the first Prelude can be played using the second.)
+- If you try to play a prelude card and it turns out to be unplayable for any reason, you must prove this to your opponents, discard it back to the box, and gain 15 MC. [NEW]
+
 
 8. The game begins with the Action phase of the Starting player.
 
@@ -163,7 +165,7 @@ NOTES: It is possible that early revealed corporation tags may not trigger later
 
 Tags revealed on Prelude cards will also trigger corporation effects. Note that the setup phase (Corporation and Prelude phase) is considered part of Generation 1 of the game.
 
-[(Source 1,](https://boardgamegeek.com/thread/1985937/revealing-corps/page/1) [Source 2)](https://boardgamegeek.com/article/28143580#28143580)
+[(Source 1,](https://boardgamegeek.com/thread/1985937/revealing-corps/page/1) [Source 2)](https://boardgamegeek.com/article/28143580#28143580) [Source 3](https://boardgamegeek.com/thread/2993276/article/41533232#41533232)
 
 ### When do you decide what Prelude cards, corporations, and cards you are going to keep and play?
 
@@ -180,6 +182,12 @@ No. For Arcadian Communities, Celestic, Inventrix, Morning Star Inc., Poseidon, 
 Yes. This applies to Arcadian Communities, Celestic, Inventrix, Morning Star Inc., Poseidon, Splice, Tharsis Republic, Valley Trust and Vitor. In this case, they would proceed with the research phase after the 1st generation, then as their first action of generation 2, they would perform their mandatory action.
 
 [(Source)](https://boardgamegeek.com/article/25942959#25942959)
+
+### How does a player with multiple first actions get resolved? [NEW]
+
+With the introduction of the Merger prelude, it's possible to have two corporations with a first action. (With Merger and Double Down, it's possible to have three first actions.) Your first action resolves both corporations' first action effects, after which you may take a second action.
+
+[(Source)](https://boardgamegeek.com/thread/2874012/article/40859020#40859020)
 
 ### What is the generation marker for?
 
@@ -500,7 +508,7 @@ The following card/action effects are **_optional (non-mandatory)_** – you can
   - A card that states that an Effect MAY be triggered is the exception here – no one can
     force you to invoke it (e.g., “Mars University” [7])
 
-[Source 1](https://boardgamegeek.com/article/27901395#27901395), [Source 2](https://boardgamegeek.com/article/29279818#29279818), [Source 3](https://boardgamegeek.com/article/29972040#29972040), [Source 4](https://boardgamegeek.com/article/30197493#30197493), [Source 5](https://boardgamegeek.com/thread/2374854/article/34114400#34114400), [Source 6)](https://boardgamegeek.com/thread/2374233/article/34114388#34114388)
+[(Source 1](https://boardgamegeek.com/article/27901395#27901395), [Source 2](https://boardgamegeek.com/article/29279818#29279818), [Source 3](https://boardgamegeek.com/article/29972040#29972040), [Source 4](https://boardgamegeek.com/article/30197493#30197493)▪[Source 5]▪(https://boardgamegeek.com/thread/2374854/article/34114400#34114400)[Source 6)](https://boardgamegeek.com/thread/2374233/article/34114388#34114388)
 
 ### Are Effects in Terraforming Mars cumulative?
 
@@ -1090,8 +1098,6 @@ You cannot place your tile on a “Land Claim” [49] played by another player.
 Note that placing Communities will NOT allow you ignore placement restrictions for a greenery (or “Mining Area” [42]) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own.
 
 [(Source 1, ](https://boardgamegeek.com/article/30006976#30006976)[Source 2, ](https://boardgamegeek.com/article/27635582#27635582)[Source 3)](https://boardgamegeek.com/article/31163534#31163534)
-
-## Corporation Card Clarifications
 
 ### Aridor (C)
 
@@ -2608,7 +2614,7 @@ If playing with the Venus Next expansion, this Award is added to the 5 existing 
 When played, this Prelude requires you to reveal cards (to all players) from the
 deck until you find two cards with a space tag; then, take those cards into hand and discard all other cards that were drawn. Both the cards that are drawn and discarded (if any) and the cards taken into hand should be visible to all players.
 
-### Ecology Experts
+## Ecology Experts
 
 When playing a card from hand, ONLY global requirements (temperature, ocean, oxygen, or Venus) can be ignored. Other requirements must be satisfied. Note that all 4 global parameters can be ignored (some translations of the card note only 3, which is an error.)
 
