@@ -1720,6 +1720,13 @@ While the text on early versions of this project state “Effect: When you play 
 
 [(Source)](https://boardgamegeek.com/thread/2559952/article/36521772#36521772)
 
+### Power Supply Consortium 160 (CE)
+
+While the production effects of the card are MANDATORY, they
+can be resolved in any order. As such, if no player has energy production, this card can still be played to raise your own energy production and then reduce it again (i.e., if you required the tag, etc..)
+
+[(Source)](https://boardgamegeek.com/thread/3143578/article/42862758#42862758)
+
 ### Eos Chasma National Park 026 (S)
 
 If you have no animal cards in play when you play Eos Chasma, you may ignore this effect and resolve the other effects (2 MC production, 3 plants.)
@@ -2060,6 +2067,8 @@ converted to MC (cannot be used on 0 resources.)
 
 While the production effects of the card are MANDATORY, they
 can be resolved in any order. As such, if no player has energy production, this card can still be played to raise your own energy production and then reduce it again (i.e., if you required the tag, etc..)
+
+[(Source)](https://boardgamegeek.com/thread/3143578/article/42862758#42862758)
 
 ### Predators [25] 024 (S)
 
