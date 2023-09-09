@@ -1516,6 +1516,12 @@ Note that if you choose to consume a cube on “Ants” and replace it with anot
 
 [(Source)](https://boardgamegeek.com/article/24387139#24387139)
 
+### Applied Science (?) (PRO)
+
+If Applied Science is your only card with at least 1 resource, and it has exactly 1 resource on it, you cannot use the second option of removing one resource to add 1 resource.
+
+[(Source)](https://boardgamegeek.com/article/42907957#42907957)
+
 ### Aquifer Pumping 187 (S)
 
 You can use steel towards the total cost for this action (8 MC); you may mix and match steel and MC to pay the 8 MC to lay down an ocean tile (you do not have pay all in MC or all in steel.) If you have “Advanced Alloys” [26] each steel you use is worth 3 MC towards paying for an ocean tile with this card, just like paying for building cards.
