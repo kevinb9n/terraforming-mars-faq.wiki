@@ -2,7 +2,7 @@
 
 ## Compiled by Jeffrey Anchan
 
-Transferred to Markdown by Robert Konigsberg
+Transferred to Markdown by [Robert Konigsberg](https://github.com/kberg)
 
 Source: https://boardgamegeek.com/filepage/199985/comprehensive-faq-and-card-clarification-reference
 
@@ -157,13 +157,13 @@ NOTES: It is possible that early revealed corporation tags may not trigger later
 
 Tags revealed on Prelude cards will also trigger corporation effects. Note that the setup phase (Corporation and Prelude phase) is considered part of Generation 1 of the game.
 
-[(Source 1,](https://boardgamegeek.com/thread/1985937/revealing-corps/page/1) [Source 2,](https://boardgamegeek.com/article/28143580#28143580) [Source 3)](https://boardgamegeek.com/thread/1930389/article/28143580#28143580)
+([Source 1](https://boardgamegeek.com/thread/1985937/revealing-corps/page/1), [Source 2](https://boardgamegeek.com/article/28143580#28143580), [Source 3](https://boardgamegeek.com/thread/1930389/article/28143580#28143580))
 
 ### When do you decide what Prelude cards, corporations, and cards you are going to keep and play?
 
 Simultaneously. You get to see all 16 cards (10 Project Cards, 4 Prelude Cards, 2 Corporations) to decide which of each to keep, then you discard all unchosen Project Cards (0-10), Prelude Cards (2) and Corporations (1) facedown BEFORE revealing corporations and playing Prelude cards in turn order. Note that the Prelude instructions state that you discard the unchosen Prelude cards later, but there is no reason you cannot discard them with everything else (project cards and corporations.) Note that if playing with Colonies, the appropriate number of colonies is selected and revealed during game setup, BEFORE selecting cards/Preludes/Corporations.
 
-[(Source ](https://boardgamegeek.com/article/30157182#30157182)1[, Source 2)](https://boardgamegeek.com/article/30399740#30399740)
+([Source 1](https://boardgamegeek.com/article/30157182#30157182), [Source 2](https://boardgamegeek.com/article/30399740#30399740))
 
 ### After a corporation performs their mandatory first action, do they get 2 more actions that turn?
 
@@ -259,7 +259,7 @@ Tags are symbols on the upper right corner of cards (including project, Prelude 
   - If an effect is triggered or a discount is applied for a specific tag, that is counted once for EACH tag on a card. Therefore, a card that has two of the same tag would trigger the effect twice, or would be discounted twice. For example, “Research” (2 Science tags) would be discounted by 4 M€ by the Valley Trust Corporation (Effect: When you play a science tag, you pay 2 M€ less for it), and “Luna Governor” (2 Earth tags) would trigger “Martian Zoo” twice (Effect: When you play an Earth tag, place an animal here)
 - When a card references “tags in play”, this means tags that are visible – on blue cards, green cards, Corporation cards or Prelude cards, _including_ the played card itself (even if it is an event card.) This does not include cards in players’ hands or event cards previously played.
 
-[(Source 1,](https://boardgamegeek.com/thread/3154781/article/42964845#42964845) [Source 2)](https://boardgamegeek.com/thread/2085683/article/30358641#30358641)
+([Source 1](https://boardgamegeek.com/thread/3154781/article/42964845#42964845), [Source 2](https://boardgamegeek.com/thread/2085683/article/30358641#30358641))
 
 ### What tags can trigger effects?
 
@@ -308,7 +308,7 @@ The Wild tag can only be chosen to represent another tag by the owner of the tag
 
 - When you play a card that takes into account your opponent's tags, you cannot count someone else’s Wild tag, nor can they count yours on their turn (E.g., “[Toll Station](#toll-station-099-ce)”, 1 M€ production for each space tag your opponents have.)
 
-[(Source 1,](https://boardgamegeek.com/thread/2030851/article/29611733#29611733) [Source 2,](https://boardgamegeek.com/thread/2031069/article/29614168#29614168) [Source 3,](https://boardgamegeek.com/thread/2334454/article/33717702#33717702) [Source 4)](https://boardgamegeek.com/thread/2030851/article/32893227#32893227)
+([Source 1](https://boardgamegeek.com/thread/2030851/article/29611733#29611733), [Source 2](https://boardgamegeek.com/thread/2031069/article/29614168#29614168), [Source 3](https://boardgamegeek.com/thread/2334454/article/33717702#33717702), [Source 4](https://boardgamegeek.com/thread/2030851/article/32893227#32893227))
 
 ### Do tags on event cards have any effects?
 
@@ -449,7 +449,7 @@ Yes. Specifically:
 
 - A slightly related note is that you can still place greeneries and obtain points at the end of the game (for the greenery tiles themselves and for your adjacent cities) after oxygen has been maxed out. You would not raise your Terraform Rating for greeneries placed after the oxygen is maxed, however.
 
-[(Source 1](https://boardgamegeek.com/article/30001005#30001005), [Source 2)](https://boardgamegeek.com/article/24387139#24387139)
+([Source 1](https://boardgamegeek.com/article/30001005#30001005), [Source 2](https://boardgamegeek.com/article/24387139#24387139))
 
 ### If playing a card that places resources onto a card (animals/floaters/microbes, etc.) can I split them between multiple cards?
 
@@ -548,7 +548,7 @@ The following card/action effects are **_optional (non-mandatory)_** – you can
   - A card that states that an Effect MAY be triggered is the exception here – no one can
     force you to invoke it (e.g., “[Mars University](#mars-university-073-ce)”)
 
-[(Source 1](https://boardgamegeek.com/article/27901395#27901395), [Source 2](https://boardgamegeek.com/article/29279818#29279818), [Source 3](https://boardgamegeek.com/article/29972040#29972040), [Source 4](https://boardgamegeek.com/article/30197493#30197493), [Source 5](https://boardgamegeek.com/thread/2374854/article/34114400#34114400), [Source 6)](https://boardgamegeek.com/thread/2374233/article/34114388#34114388)
+([Source 1](https://boardgamegeek.com/article/27901395#27901395), [Source 2](https://boardgamegeek.com/article/29279818#29279818), [Source 3](https://boardgamegeek.com/article/29972040#29972040), [Source 4](https://boardgamegeek.com/article/30197493#30197493), [Source 5](https://boardgamegeek.com/thread/2374854/article/34114400#34114400), [Source 6](https://boardgamegeek.com/thread/2374233/article/34114388#34114388))
 
 ### Are Effects in Terraforming Mars cumulative?
 
@@ -626,7 +626,7 @@ All mandatory effects of the card must be met, but they can be in any order. As 
 
 Remember – the only prerequisite for resolving the card’s effects is **paying for it first**! Even if you would receive a rebate on a card (money back), you must still be able to afford the initial cost of the card in order to trigger the rebate.
 
-[(Source 1, ](https://boardgamegeek.com/article/29327311#29327311)[Source 2, ](https://boardgamegeek.com/thread/1705209/article/28391249#28391249)[Source 3, ](https://boardgamegeek.com/article/24860984#24860984)[Source 4, ](https://boardgamegeek.com/thread/1655663/article/31621425#31621425)[Source 5)](https://boardgamegeek.com/thread/3144214/article/42871880#42871880)
+([Source 1](https://boardgamegeek.com/article/29327311#29327311), [Source 2](https://boardgamegeek.com/thread/1705209/article/28391249#28391249), [Source 3](https://boardgamegeek.com/article/24860984#24860984), [Source 4](https://boardgamegeek.com/thread/1655663/article/31621425#31621425), [Source 5](https://boardgamegeek.com/thread/3144214/article/42871880#42871880))
 
 ### Can multiple tags on a single card trigger effects you have in play?
 
@@ -643,7 +643,7 @@ Yes. Each tag is considered separately, and as such each tag will trigger any ef
 
 The shared discard pile is reshuffled and forms a new draw deck. When you will not have enough cards to deal in the research phase, be sure to deal 1 card per person beginning with the starting player until the deck is depleted, so that reshuffled cards (which may be less interesting) are evenly divided. In the exceedingly rare instance that you do not have enough cards for the research phase, and there are no remaining discards to reshuffle, deal cards such that every player has an even amount (e.g., with 18 cards left in a 5-player game, each player would get 3 cards.)
 
-[(Source 1,](https://boardgamegeek.com/article/27781521#27781521)[Source 2, ](https://boardgamegeek.com/article/23674440#23674440)[Source 3)](https://boardgamegeek.com/article/23674260#23674260)
+([Source 1](https://boardgamegeek.com/article/27781521#27781521), [Source 2](https://boardgamegeek.com/article/23674440#23674440), [Source 3](https://boardgamegeek.com/article/23674260#23674260))
 
 ## FAQ: Map
 
@@ -767,7 +767,7 @@ There are several general rules to follow when placing tiles on the board:
 - If a card grants a tile placement of any kind (other than water tiles) and the tile in question cannot be legally placed, then that card CANNOT be played.
 
 - All tiles other than water tiles are owned by the player that placed them and should be marked with a cube (for cases like the Landlord Award.)
-  [(Source 1,](https://boardgamegeek.com/article/23725477#23725477) [Source 2)](https://boardgamegeek.com/article/23595527#23595527)
+  ([Source 1](https://boardgamegeek.com/article/23725477#23725477), [Source 2](https://boardgamegeek.com/article/23595527#23595527))
 
 ### What tiles count as a city?
 
@@ -1061,7 +1061,7 @@ Note that any card that requires you to place delegates as part of the effect MU
 
 For supply purposes (i.e., if playing a card that requires you to place delegates, whether it mentions “from the reserve” or not) the Lobby is considered part of the reserve. As such, a delegate can be taken from the Lobby to resolve such a card if you choose.
 
-[(Source 1, ](https://boardgamegeek.com/thread/2518498/article/36002808#36002808)[Source 2)](https://boardgamegeek.com/thread/2570071/article/36719863#36719863)
+([Source 1](https://boardgamegeek.com/thread/2518498/article/36002808#36002808), [Source 2](https://boardgamegeek.com/thread/2570071/article/36719863#36719863))
 
 ### How are global events resolved?
 
@@ -1185,7 +1185,7 @@ You cannot place your tile on a “[Land Claim](#land-claim-066-ce)” played by
 
 Note that placing Communities will NOT allow you ignore placement restrictions for a greenery (or “[Mining Area](#mining-area-064-ce)”) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own.
 
-[(Source 1, ](https://boardgamegeek.com/article/30006976#30006976)[Source 2, ](https://boardgamegeek.com/article/27635582#27635582)[Source 3)](https://boardgamegeek.com/article/31163534#31163534)
+([Source 1](https://boardgamegeek.com/article/30006976#30006976), [Source 2](https://boardgamegeek.com/article/27635582#27635582), [Source 3](https://boardgamegeek.com/article/31163534#31163534))
 
 ### Aridor (C)
 
@@ -1231,7 +1231,7 @@ The second ability on this card allows you to spend 3 M€ to draw and reveal ca
 
 If you use the second ability to search for a building tag in the deck, and the deck no longer contains any cards with building tags (i.e., you go through the deck and no building tag is revealed), then the action is cancelled and no card is obtained. In this rare case, the action can be repeated indefinitely, revealing the entire deck to all players before reshuffling, but would be cancelled again each time once no building tag is revealed without the action every being exhausted (although this would be cumbersome, time consuming and excessively bothersome to other players.)
 
-[(Source 1, ](https://boardgamegeek.com/thread/2525032/article/36092950#36092950)[Source 2](https://boardgamegeek.com/thread/2351530/article/34083951#34083951)[, Source 3, ](https://boardgamegeek.com/thread/1705209/article/37732543#37732543)[Source 4)](https://boardgamegeek.com/thread/2840765/article/39779223#39779223)
+([Source 1](https://boardgamegeek.com/thread/2525032/article/36092950#36092950), [Source 2](https://boardgamegeek.com/thread/2351530/article/34083951#34083951), [Source 3](https://boardgamegeek.com/thread/1705209/article/37732543#37732543), [Source 4](https://boardgamegeek.com/thread/2840765/article/39779223#39779223))
 
 ### Helion (S)
 
@@ -1245,7 +1245,7 @@ If playing Helion merged with Stormcraft, Stormcraft’s floaters can be used as
 
 If playing Helion, Mons Insurance and Stormcraft together you may use Stormcraft’s floaters to make a payout for Mons Insurance but you would choose whether to pay that way (floaters would convert to M€) and the active player would decide when the payout would occur in the action. If you do not have enough M€ for a full payout with Mons Insurance you are not obligated to pay with floaters to resolve this.
 
-[(Source 1, ](https://boardgamegeek.com/article/23397638#23397638)[Source 2, ](https://boardgamegeek.com/thread/2573427/article/36673023#36673023)[Source 3)](https://boardgamegeek.com/thread/2877214/article/40195927#40195927)
+([Source 1](https://boardgamegeek.com/article/23397638#23397638), [Source 2](https://boardgamegeek.com/thread/2573427/article/36673023#36673023), [Source 3](https://boardgamegeek.com/thread/2877214/article/40195927#40195927))
 
 ### Interplanetary Cinematics (S)
 
@@ -1306,7 +1306,7 @@ The Effect of Mons Insurance is NOT triggered when Global Events are resolved, a
 
 If Helion is merged with Mons Insurance using the Merger Prelude, heat can be optionally used to pay for Mons Insurance payouts, but the recipient would get the equivalent amount in M€. The recipient cannot, however, force you to use heat even if you do not have enough M€ for a full payout as it is your optional ability to use heat as M€, not theirs. If playing Helion, Mons Insurance and Stormcraft together you may use Stormcraft’s floaters to make a payout for Mons Insurance but you would choose whether to pay that way (floaters would convert to M€) and the active player would decide when the payout would occur in the action. If you do not have enough M€ for a full payout with Mons Insurance you are not obligated to pay with floaters to resolve this.
 
-[(Source 1, ](https://boardgamegeek.com/article/33618871#33618871)[Source 2, ](https://boardgamegeek.com/article/32049249#32049249)[Source 3, ](https://boardgamegeek.com/thread/2331247/article/33592778#33592778)[Source 4, ](https://boardgamegeek.com/thread/2451066/article/35146956#35146956)[Source 5, ](https://boardgamegeek.com/thread/2695672/article/38137047#38137047)[Source 6)](https://boardgamegeek.com/thread/2877214/article/40195927#40195927)
+([Source 1](https://boardgamegeek.com/article/33618871#33618871), [Source 2](https://boardgamegeek.com/article/32049249#32049249), [Source 3](https://boardgamegeek.com/thread/2331247/article/33592778#33592778), [Source 4](https://boardgamegeek.com/thread/2451066/article/35146956#35146956), [Source 5](https://boardgamegeek.com/thread/2695672/article/38137047#38137047), [Source 6](https://boardgamegeek.com/thread/2877214/article/40195927#40195927))
 
 ### Morning Star Inc. (VN)
 
@@ -1350,7 +1350,7 @@ Note that the first two effects on Pharmacy Union (the first triggered by ANY mi
 
 2) You do not have 3 M€ (after paying for the card and triggering all appropriate effects) to pay for the Reds ruling policy for raising TR. If there are no disease resources on Pharmacy Union when the Reds are ruling, however, then science tags CAN be played and the 3rd effect (flipping over the corporation card and gaining 3 TR) can be ignored as it is an optional effect. In this situation no effects would be triggered by the science tag. You cannot perform just one of the effects and not the other (flip the card but not gain 3 TR or gain 3 TR and not flip the card.) If you choose to enact the 3rd effect, you MUST have at least 9 M€ to pay for the Reds ruling policy (as TR will be raised 3 steps after flipping the card.)
 
-[(Source ](https://boardgamegeek.com/thread/2451066/article/35146956#35146956)1[, Source 2, ](https://boardgamegeek.com/thread/2470876/article/35415932#35415932)[Source 3, ](https://boardgamegeek.com/thread/2451064/article/35824269#35824269)[Source 4, ](https://boardgamegeek.com/thread/2451064/article/35867765#35867765)[Source 5)](https://boardgamegeek.com/thread/2451064/article/35867789#35867789)
+([Source 1](https://boardgamegeek.com/thread/2451066/article/35146956#35146956), [Source 2](https://boardgamegeek.com/thread/2470876/article/35415932#35415932), [Source 3](https://boardgamegeek.com/thread/2451064/article/35824269#35824269), [Source 4](https://boardgamegeek.com/thread/2451064/article/35867765#35867765), [Source 5](https://boardgamegeek.com/thread/2451064/article/35867789#35867789))
 
 ### Philares (PRO)
 
@@ -1372,7 +1372,7 @@ A “new adjacency” refers to a border between your tile and another player’
   not on Mars (“Ganymede Colony,” “Phobos Space Haven”, “Luna Metropolis”, “Stratopolis”, “Maxwell Base”, “Dawn City”)
 - Regardless of where it is placed, “Stanford Torus” is considered a city that is not on Mars and cannot form any adjacencies.
 
-[(Source 1, ](https://boardgamegeek.com/thread/2337858/article/33675205#33675205)[Source 2)](https://boardgamegeek.com/thread/2372410/article/34083938#34083938)
+([Source 1](https://boardgamegeek.com/thread/2337858/article/33675205#33675205), [Source 2](https://boardgamegeek.com/thread/2372410/article/34083938#34083938))
 
 ### Phobolog (S)
 
@@ -1532,7 +1532,7 @@ Viron’s ability can only be used on your own cards, not that of another player
 
 If the card in question has two different actions on it, you are not required to do the same action twice with Viron; you can do one action on the card, and then with Viron use the card again to do the _other_ action on the card.
 
-[(Source ](https://boardgamegeek.com/thread/1878294/viron-venus-next-ability)1[, Source 2)](https://boardgamegeek.com/article/30209348#30209348)
+([Source 1](https://boardgamegeek.com/thread/1878294/viron-venus-next-ability), [Source 2](https://boardgamegeek.com/article/30209348#30209348))
 
 ### Vitor (P)
 
@@ -1544,7 +1544,7 @@ When playing this corporation, the “?” VP icon triggers its own Effect, thus
 
 In solo play, the “Fund an Award for Free” effect is not used.
 
-[(Source 1, ](https://boardgamegeek.com/thread/2993276/article/41548927#41548927)[Source 2](https://boardgamegeek.com/thread/2035514/vitor-question)[, Source 3)](https://boardgamegeek.com/thread/2033106/article/29639045#29639045)
+([Source 1](https://boardgamegeek.com/thread/2993276/article/41548927#41548927), [Source 2](https://boardgamegeek.com/thread/2035514/vitor-question), [Source 3](https://boardgamegeek.com/thread/2033106/article/29639045#29639045))
 
 ## Project Card Clarifications
 
@@ -1656,7 +1656,7 @@ If playing this card causes two or more players to have more delegates than the 
 
 This card cannot be used to remove yourself as chairman. However, it can be used to remove one of your own delegates from a party.
 
-[(Source 1, ](https://boardgamegeek.com/thread/2300815/article/33265930#33265930)[Source 2, ](https://boardgamegeek.com/thread/2372250/article/34081166#34081166)[Source 3)](https://boardgamegeek.com/thread/2300815/article/33265930#33265930)
+([Source 1](https://boardgamegeek.com/thread/2300815/article/33265930#33265930), [Source 2](https://boardgamegeek.com/thread/2372250/article/34081166#34081166), [Source 3](https://boardgamegeek.com/thread/2300815/article/33265930#33265930))
 
 ### Birds 072 (S)
 
@@ -1709,7 +1709,7 @@ The wild tag cards “[Research Coordination](#research-coordination-p40-p)”, 
 
 In addition to blue and green cards, “[Community Services](#community-services-c04-c)” includes both corporations and Prelude cards that do not have tags when resolving it.
 
-[(Source 1, ](https://boardgamegeek.com/article/29614168#29614168)[Source 2)](https://boardgamegeek.com/thread/2084527/some-rules-clarifications)
+([Source 1](https://boardgamegeek.com/article/29614168#29614168), [Source 2](https://boardgamegeek.com/thread/2084527/some-rules-clarifications))
 
 ### Conscription C05 (C)
 
@@ -1813,7 +1813,7 @@ Resources on “Self-Replicating Robots” DO NOT count towards “Diversity Sup
 
 If you use your last M€ on this card, M€ will still count as one of the 9 types required at the time that it was played (as 9 different resources is a REQUIREMENT to play the card which would be met before paying for and playing the card.)
 
-[(Source 1](https://boardgamegeek.com/thread/2456543/article/36334042#36334042)[, Source 2)](https://boardgamegeek.com/thread/2556691/article/36488290#36488290)
+([Source 1](https://boardgamegeek.com/thread/2456543/article/36334042#36334042), [Source 2](https://boardgamegeek.com/thread/2556691/article/36488290#36488290))
 
 ### Ecological Zone 128 (S)
 
@@ -1825,7 +1825,7 @@ The tile placed by this card is a special tile, and IS NOT considered a greenery
 
 If the Ecology Experts prelude is used to play this card, then the plant tag on the prelude WOULD trigger “[Ecological Zone](#ecological-zone-128-s)” to add 1 extra animal onto it, as playing “Ecological Zone” is an effect that is part of the action of playing the Ecology Experts prelude. This is of course assuming you have met the requirement for a greenery on the board already (e.g., from another prelude) as Ecology Experts would not allow you to ignore this requirement (it only allows you to ignore global requirements.)
 
-[(Source 1, ](https://boardgamegeek.com/thread/2713548/article/38324168#38324168)[Source 2)](https://boardgamegeek.com/thread/2096075/article/30501757#30501757)
+([Source 1](https://boardgamegeek.com/thread/2713548/article/38324168#38324168), [Source 2](https://boardgamegeek.com/thread/2096075/article/30501757#30501757))
 
 ### Earth Office 105 (CE)
 
@@ -2013,7 +2013,7 @@ Subsequently placing a tile on a “Land Claim” is optional – you may choose
 
 If you have no legal placements available for a greenery (or are placing your first greenery), you can place the greenery anywhere on the board, as normal. You are not forced to place the greenery on a previously played “Land Claim”.
 
-[(Source 1, ](https://boardgamegeek.com/article/27635582#27635582)[Source 2)](https://boardgamegeek.com/article/31163534#31163534)
+([Source 1](https://boardgamegeek.com/article/27635582#27635582), [Source 2](https://boardgamegeek.com/article/31163534#31163534))
 
 ### Lava Flows 140 (S)
 
@@ -2066,7 +2066,7 @@ The starting condition of the Mons Insurance corporation (All opponents decrease
 
 This card cannot be played against yourself, as it is unplayable in the solo game.
 
-[(Source 1, ](https://boardgamegeek.com/thread/2300815/article/36488491#36488491)[Source 2, ](https://boardgamegeek.com/thread/2695672/article/38137047#38137047)[Source 3)](https://boardgamegeek.com/thread/2191701/article/32049252#32049252)
+([Source 1](https://boardgamegeek.com/thread/2300815/article/36488491#36488491), [Source 2](https://boardgamegeek.com/thread/2695672/article/38137047#38137047), [Source 3](https://boardgamegeek.com/thread/2191701/article/32049252#32049252))
 
 ### Local Heat Trapping 190 (S)
 
@@ -2312,7 +2312,7 @@ This card cannot be played if you have no delegates in the reserve (The Lobby is
 
 The “exchange” of a neutral delegate with one of your own is an instantaneous action, rather than two separate steps (e.g., remove a neutral delegate, then add one of your own.) As such, the Dominant party will not change while is card is being played.
 
-[(Source 1, ](https://boardgamegeek.com/thread/2300815/article/33265930#33265930)[Source 2)](https://boardgamegeek.com/thread/2300815/article/36488491#36488491)
+([Source 1](https://boardgamegeek.com/thread/2300815/article/33265930#33265930), [Source 2](https://boardgamegeek.com/thread/2300815/article/36488491#36488491))
 
 ### Red Tourism Wave T12 (T)
 
@@ -2335,7 +2335,7 @@ adjacent to your tiles and grants 1 M€ per area.
 
 - Areas with only a “[Land Claim](#land-claim-066-ce)” token or a   community placed by the Arcadian Communities corporation are still considered “empty” for the purposes of this card, as they do not have tiles on them.
 
-[(Source 1,](https://boardgamegeek.com/thread/2334454/article/33634574#33634574)[ Source 2)](https://boardgamegeek.com/thread/2324045/article/33502759#33502759)
+([Source 1](https://boardgamegeek.com/thread/2334454/article/33634574#33634574), [Source 2](https://boardgamegeek.com/thread/2324045/article/33502759#33502759))
 
 ### Rego Plastics X10 (T/PRO)
 
@@ -2355,7 +2355,7 @@ Although this card states that it “counts as playing 2 Science cards”, you a
 
 Once played, this card only counts as a single card; as such it would not count as 2 cards towards the Tycoon milestone or the Magnate award.
 
-[(Source 1, ](https://boardgamegeek.com/thread/1655268/article/23975719#23975719)[Source 2)](https://boardgamegeek.com/thread/1801879/article/26218983#26218983)
+([Source 1](https://boardgamegeek.com/thread/1655268/article/23975719#23975719), [Source 2](https://boardgamegeek.com/thread/1801879/article/26218983#26218983))
 
 ### Research Colony C34 (C)
 
@@ -2407,7 +2407,7 @@ The Effect stacks with that of “Cryo-Sleep”; having both cards would make th
 - When copying “[Medical Lab](#medical-lab-207-ce)”, you recount your
   current number of building tags when you play “Robotic Workforce” and increase your M€ production accordingly (in which case you may gain more production than when you originally played “[Medical Lab](#medical-lab-207-ce)”.)
 
-[(Source 1, ](https://boardgamegeek.com/article/29600749#29600749)[Source 2, ](https://boardgamegeek.com/article/29424267#29424267)[Source 3)](https://boardgamegeek.com/thread/1631060/can-someone-please-explain-how-robotic-workforce-c/page/2)
+([Source 1](https://boardgamegeek.com/article/29600749#29600749), [Source 2](https://boardgamegeek.com/article/29424267#29424267), [Source 3](https://boardgamegeek.com/thread/1631060/can-someone-please-explain-how-robotic-workforce-c/page/2))
 
 ### Rotator Impacts 243 (VN)
 
@@ -2479,7 +2479,7 @@ If you draw “[Research Coordination](#research-coordination-p40-p)” with the
 
 - The resources on SRR do not have a type, and therefore do not count towards the requirement for the “Diversity Support” project card, for the “Trader“ milestone or the “Collector” award.
 
-[(Source 1, ](https://boardgamegeek.com/thread/1861808/article/28914878#28914878)[Source 2, ](https://boardgamegeek.com/article/29629881#29629881)[Source 3)](https://boardgamegeek.com/thread/2556691/article/36488290#36488290)
+([Source 1](https://boardgamegeek.com/thread/1861808/article/28914878#28914878), [Source 2](https://boardgamegeek.com/article/29629881#29629881), [Source 3](https://boardgamegeek.com/thread/2556691/article/36488290#36488290))
 
 ### Space Elevator 013 (CE)
 
@@ -2548,7 +2548,7 @@ Regardless of where it is placed, this city CANNOT be counted toward the “Subu
 
 This city cannot make any adjacencies, even with off-planet cities like “Phobos Space Haven” or “Ganymede Colony”, and therefore it CANNOT trigger the Philares corporation ability. This city counts towards the Landlord Award, and also counts towards scoring “[Immigration Shuttles](#immigration-shuttles-198-s)”.
 
-[(Source 1, ](https://boardgamegeek.com/thread/2372410/article/34083938#34083938)[Source 2)](https://boardgamegeek.com/thread/1705209/article/33881124#33881124)
+([Source 1](https://boardgamegeek.com/thread/2372410/article/34083938#34083938), [Source 2](https://boardgamegeek.com/thread/1705209/article/33881124#33881124))
 
 ### Steelworks 103 (S)
 
@@ -2867,7 +2867,7 @@ Note that any type of resource counts towards this Award, and both resources on 
 
 Resources that are on an unplayed card placed on “Self Replicating Robots”, however, are NOT counted towards Excentric.
 
-[(Source 1,](https://boardgamegeek.com/article/27647699#27647699) [Source 2)](https://boardgamegeek.com/article/26880799#26880799)
+([Source 1](https://boardgamegeek.com/article/27647699#27647699), [Source 2](https://boardgamegeek.com/article/26880799#26880799))
 
 ### Farmer V/X:M
 
@@ -2921,7 +2921,7 @@ This requires at least 2 production in all 6 standard resources in the Standard 
 
 Production gained from Prelude cards, corporations and project cards all count toward this Milestone.
 
-[(Source 1](https://boardgamegeek.com/article/26760872#26760872)[, Source 2)](https://boardgamegeek.com/article/29432153#29432153)
+([Source 1](https://boardgamegeek.com/article/26760872#26760872), [Source 2](https://boardgamegeek.com/article/29432153#29432153))
 
 ### Geologist V/X:M
 
@@ -3397,7 +3397,7 @@ Conversely, the Greens are the ruling party during the Prelude phase (even thoug
 
 If the Ecology Experts prelude is used to play ”Viral Enhancers”, “GMO Contract”, “Ecological Zone” or “Decomposers” then the tags on the prelude WOULD trigger the respective card (to grant 2 plants, 4 M€, 1 animal or 2 microbes respectively), as playing the card is an effect that is part of the action of playing the Ecology Experts prelude.
 
-[(Source 1, ](https://boardgamegeek.com/article/29779398#29779398)[Source 2, ](https://boardgamegeek.com/thread/2325619/article/33526434#33526434)[Source 3)](https://boardgamegeek.com/article/23907366#23907366)
+([Source 1](https://boardgamegeek.com/article/29779398#29779398), [Source 2](https://boardgamegeek.com/thread/2325619/article/33526434#33526434), [Source 3](https://boardgamegeek.com/article/23907366#23907366))
 
 ### Excentric Sponsor
 
@@ -3416,7 +3416,7 @@ If playing with Turmoil, any card that requires a specific ruling party to be in
 
 Conversely, the Greens are the ruling party during the Prelude phase (even though their ruling policy is not active); therefore, “GMO Contract” and “Wildlife Dome”, both of which require the Greens to be ruling, CAN be played with Excentric Sponsor.
 
-[(Source 1, ](https://boardgamegeek.com/article/29779398#29779398)[Source 2)](https://boardgamegeek.com/thread/2325619/article/33526434#33526434)
+([Source 1](https://boardgamegeek.com/article/29779398#29779398), [Source 2](https://boardgamegeek.com/thread/2325619/article/33526434#33526434))
 
 ### Experimental Forest
 
@@ -3442,7 +3442,7 @@ The actions granted by this Prelude include any action allowable during normal g
 
 Performing two actions is a mandatory effect of the Prelude; if you are unable to perform any other actions (i.e. cannot afford to) you would be required to Sell Patents as both first actions.
 
-[(Source 1, ](https://boardgamegeek.com/thread/3055761/article/41996773#41996773)[Source 2)](https://boardgamegeek.com/thread/2993276/article/41548927#41548927)
+([Source 1](https://boardgamegeek.com/thread/3055761/article/41996773#41996773), [Source 2](https://boardgamegeek.com/thread/2993276/article/41548927#41548927))
 
 ### Merger
 
@@ -3464,7 +3464,7 @@ Specific Merger situations are listed below:
 - If playing both Helion and Stormcraft together, Stormcraft’s floaters can be used as 2 M€ each.
 - If playing Helion, Mons Insurance and Stormcraft together you may use Stormcraft’s floaters to make a payout for Mons Insurance but you would choose whether to pay that way (floaters would convert to M€) and the active player would decide when the payout would occur in the action. If you do not have enough M€ for a full payout with Mons Insurance you are not obligated to pay with floaters to resolve this.
 
-[(Source 1, ](https://boardgamegeek.com/thread/2874012/article/40859020#40859020)[Source 2, ](https://boardgamegeek.com/thread/2876249/article/40182737#40182737)[Source 3, ](https://boardgamegeek.com/thread/2895180/article/40392374#40392374)[Source 4, ](https://boardgamegeek.com/thread/2993276/article/41533232#41533232)[Source 5, ](https://boardgamegeek.com/thread/2877214/article/40195927#40195927)[Source 6)](https://boardgamegeek.com/thread/2886401/article/40299169#40299169)
+([Source 1](https://boardgamegeek.com/thread/2874012/article/40859020#40859020), [Source 2](https://boardgamegeek.com/thread/2876249/article/40182737#40182737), [Source 3](https://boardgamegeek.com/thread/2895180/article/40392374#40392374), [Source 4](https://boardgamegeek.com/thread/2993276/article/41533232#41533232), [Source 5](https://boardgamegeek.com/thread/2877214/article/40195927#40195927), [Source 6](https://boardgamegeek.com/thread/2886401/article/40299169#40299169))
 
 ### Research Network
 
@@ -3560,7 +3560,7 @@ If playing with the Milestones and Awards expansion and the Hydrologist Mileston
 
 Standard resources gained by the event include each of the 6 resources printed on player mats (M€, steel, titanium, plants, energy, or heat.) If you obtain multiple standard resources from this event, they can all be the same or different resources – each player chooses specifically what resources they want for each gained.
 
-[(Source ](https://boardgamegeek.com/article/31756714#31756714)1[, Source 2, ](https://boardgamegeek.com/article/33634574#33634574)[Source 3, ](https://boardgamegeek.com/thread/2186983/article/31756714#31756714)[Source 4)](https://boardgamegeek.com/thread/2652207/article/37621758#37621758)
+([Source 1](https://boardgamegeek.com/article/31756714#31756714), [Source 2](https://boardgamegeek.com/article/33634574#33634574), [Source 3](https://boardgamegeek.com/thread/2186983/article/31756714#31756714), [Source 4](https://boardgamegeek.com/thread/2652207/article/37621758#37621758))
 
 ### Election (Self-sufficiency Program)
 
@@ -3635,7 +3635,7 @@ A player must have at least 1 Earth tag OR influence to be considered 1st or 2nd
 
 The neutral player is NOT ignored when determining 1st and 2nd place for this Global Event; if the neutral player is either 1st or 2nd it would lose Terraform Rating (although the neutral player losing or gaining anything does not technically change the game state).
 
-[(Source 1, ](https://boardgamegeek.com/article/33297099#33297099)[Source 2, ](https://boardgamegeek.com/thread/2664688/article/37773806#37773806)[Source 3)](https://boardgamegeek.com/thread/2625639/article/37308482#37308482)
+([Source 1](https://boardgamegeek.com/article/33297099#33297099), [Source 2](https://boardgamegeek.com/thread/2664688/article/37773806#37773806), [Source 3](https://boardgamegeek.com/thread/2625639/article/37308482#37308482))
 
 ### Riots (Independence Movement)
 
@@ -3671,7 +3671,7 @@ Unplayed cards on “Self Replicating Robots” would not count as blue cards yo
 This Global Event card adds resources to ALL cards, including corporations
 that collect resources (e.g., Celestic, Pristar, Arklight) and to the “Self Replicating Robots” PROMO card.
 
-[(Source ](https://boardgamegeek.com/article/33633309#33633309)1[, Source 2)](https://boardgamegeek.com/article/33634574#33634574)
+([Source 1](https://boardgamegeek.com/article/33633309#33633309), [Source 2](https://boardgamegeek.com/article/33634574#33634574))
 
 ### Strong Society (Moral Movement)
 
@@ -3700,7 +3700,7 @@ To gain the Ruling Bonus, you do not have to have all 3 types of tags (animal, p
 
 Wild tags cannot be used to obtain the Ruling Bonus as these tags are not considered any tag unless used during an action (and Ruling Bonuses are resolved during the Solar Phase NOT the Action Phase).
 
-[(Source 1, ](https://boardgamegeek.com/thread/2957221/article/41025025#41025025)[Source 2)](https://boardgamegeek.com/thread/2701800/article/38190191#38190191)
+([Source 1](https://boardgamegeek.com/thread/2957221/article/41025025#41025025), [Source 2](https://boardgamegeek.com/thread/2701800/article/38190191#38190191))
 
 ### Kelvinists
 
@@ -3736,7 +3736,7 @@ When the Reds take power and the Leader of the Dominant Party becomes Chairman a
 
 In the solo game, for the Reds’ Ruling Bonus, you receive 1 TR if you have 20 TR or below.
 
-[(Source 1, ](https://boardgamegeek.com/article/33274228#33274228)[Source 2)](https://boardgamegeek.com/thread/2196388/article/31885882#31885882)
+([Source 1](https://boardgamegeek.com/article/33274228#33274228), [Source 2](https://boardgamegeek.com/thread/2196388/article/31885882#31885882))
 
 ### Scientists
 
