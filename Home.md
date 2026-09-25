@@ -442,8 +442,8 @@ Yes. Specifically:
 - Any action on a blue card that raises a global parameter can still be performed after that
   parameter has been maxed.
 
-- Certain cards that convert energy to oxygen + titanium/steel (Steelworks, Ironworks, Ore
-  Processor) can still be used after oxygen has been maxed to obtain the titanium or steel
+- Certain cards that convert energy to oxygen + titanium/steel (“Steelworks”, “Ironworks”, “Ore
+  Processor”) can still be used after oxygen has been maxed to obtain the titanium or steel
 
 - You can pay for the Aquifer standard project (18 M€) if there are no oceans left, the Asteroid standard project (14 M€) if temperature is maxed, or the Air Scrapping standard project (15 M€) if Venus is maxed. Doing any of these actions get you nothing, however.
 
@@ -508,7 +508,7 @@ The following card/action effects are mandatory (must be satisfied in order to p
 
 - If a standard project is performed, you must be able to do the complete action (e.g., you cannot pay for the City standard project to get the M€ production without successfully placing a city as well.) For this reason, if there are no valid City placement locations on the board, for example, you cannot use the City standard project, even if just to get 1 M€ production.
 
-- If a tile is placed by a card, you must be able to place the tile based on the requirements outlined, or you cannot play the card. For example, you cannot play Research Outpost (play next to no other tile) if there are no longer spots on the board that are free of surrounding tiles. The only exception is a card that places an ocean tile when all oceans are gone – these cards can still be played even if there are no oceans left.
+- If a tile is placed by a card, you must be able to place the tile based on the requirements outlined, or you cannot play the card. For example, you cannot play “Research Outpost” (play next to no other tile) if there are no longer spots on the board that are free of surrounding tiles. The only exception is a card that places an ocean tile when all oceans are gone – these cards can still be played even if there are no oceans left.
 
 - If a colony is placed by a card, you must be able to place the colony in a valid position, or else you cannot play the card.
 
@@ -564,7 +564,7 @@ Yes. Many cards and/or corporations will have similar/synergistic effects, and w
 - Event dependent triggers (e.g., when someone plays the Mining Guild Corporation and plays
   either “[Mining Rights](#mining-rights-067-s)” or “[Mining Area](#mining-area-064-ce)”, they would receive 2 production - 1 titanium or steel production for the card effect, based on where the tile was placed, and 1 steel production for the Mining Guild Effect)
 
-- Combinations of abilities (e.g., the Effect of “[Rover Construction](#rover-construction-038-s)” along with [Standard Technology](#standard-technology-156-ce) and the Credicor corporation to get 9 M€ [2 M€ + 3 M€ + 4 M€] back after placing a standard project city for 25 M€.)
+- Combinations of abilities (e.g., the Effect of “[Rover Construction](#rover-construction-038-s)” along with “[Standard Technology](#standard-technology-156-ce)” and the Credicor corporation to get 9 M€ [2 M€ + 3 M€ + 4 M€] back after placing a standard project city for 25 M€.)
 
 ([Source](https://boardgamegeek.com/article/23807705#23807705))
 
@@ -732,7 +732,7 @@ Some placement bonuses grant delegates (if playing with the Turmoil expansion).
 There are several general rules to follow when placing tiles on the board:
 
 - Tiles may not be stacked on top of other tiles. A spot that is already occupied by a tile is off limits for tile placement.
-- Placing a tile next to water tiles grants 2 M€ per adjacent water tile to the player placing the tile – adjacent meaning sharing one border with the tile. This applies to ANY tile - cities, greeneries, special tiles, and other water tiles. For example, placing [Ecological Zone](#ecological-zone-128-s) next to 3 water tiles would grant 6 M€ total to the player.
+- Placing a tile next to water tiles grants 2 M€ per adjacent water tile to the player placing the tile – adjacent meaning sharing one border with the tile. This applies to ANY tile - cities, greeneries, special tiles, and other water tiles. For example, placing “[Ecological Zone](#ecological-zone-128-s)” next to 3 water tiles would grant 6 M€ total to the player.
 
   - The only exception to this rule is during the World Government Phase, when the 2 M€
     bonus per water tile would not go to any player, but rather to the World Government.
@@ -1098,7 +1098,7 @@ Examples:
 
 ### Why are my Dice Tower promo cards also included in the Colonies expansion?
 
-There are 3 promo cards provided by the Dice Tower 2018 Kickstarter (Jovian Lanterns, Atmo Collectors, Lunar Exports) that were already planned to be released with the Colonies expansion. They were provided as an early exclusive to backers of Dice Tower but would be redundant once the new expansion was released.
+There are 3 promo cards provided by the Dice Tower 2018 Kickstarter (“Jovian Lanterns”, “Atmo Collectors”, “Lunar Exports”) that were already planned to be released with the Colonies expansion. They were provided as an early exclusive to backers of Dice Tower but would be redundant once the new expansion was released.
 
 Note that the versions of these cards in Colonies are slightly revised from their promo versions (for balance reasons.) Hence the versions of the cards in Colonies would supersede the promo versions.
 
@@ -1603,7 +1603,7 @@ Note that if you choose to consume a cube on “Ants” and replace it with anot
 
 ### Applied Science P43 (PRO)
 
-[NEW] If Applied Science is your only card with at least 1 resource, and it has exactly 1 resource on it, you cannot use the second option of removing one resource to add 1 resource.
+[NEW] If “Applied Science” is your only card with at least 1 resource, and it has exactly 1 resource on it, you cannot use the second option of removing one resource to add 1 resource.
 
 ([Source](https://boardgamegeek.com/article/42907957#42907957))
 
@@ -1868,7 +1868,7 @@ The influence granted by this card counts toward the Politician Award in the Mil
 
 ### Freyja Biodomes 227 (VN)
 
-When playing this card, you can choose to obtain _either_ option for resources, no matter what other cards you may have. For example, if you also have “[Stratospheric Birds](#stratospheric-birds-249-vn)” (a Venus animal), but no Venus microbes, you can still choose to take microbes when playing Freyja Biodomes and simple discard them.
+When playing this card, you can choose to obtain _either_ option for resources, no matter what other cards you may have. For example, if you also have “[Stratospheric Birds](#stratospheric-birds-249-vn)” (a Venus animal), but no Venus microbes, you can still choose to take microbes when playing “Freyja Biodomes” and simple discard them.
 
 ([Source](https://boardgamegeek.com/thread/2561134/article/36532024#36532024))
 
@@ -2002,12 +2002,12 @@ This card cannot be used to claim a spot reserved for an ocean, or one reserved 
 
 When playing this card as Arcadian Communities (Promo Corporation), the following should be noted:
 
-- The Land Claim cube acts as a community, without the
+- The “Land Claim” cube acts as a community, without the
   placement restriction of placing next to another community/tile you own
 - You receive 3 M€ when you place a tile on the Land
   Claim area, similar to any other community
 
-Note that placing a Land Claim will NOT allow you to ignore placement restrictions for a greenery (or “[Mining Area](#mining-area-064-ce)”) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own.
+Note that placing a “Land Claim” will NOT allow you to ignore placement restrictions for a greenery (or “[Mining Area](#mining-area-064-ce)”) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own.
 
 Subsequently placing a tile on a “Land Claim” is optional – you may choose to leave the marker there for the remainder of the game without ever placing a tile there.
 
@@ -2255,7 +2255,7 @@ You cannot use the action on this card if there are no animals in play that can 
 - You have another project card or corporation card
   containing animals that you are willing to remove
 
-- Predators has cubes on it already and you choose to
+- “Predators” has cubes on it already and you choose to
   consume a predator to produce a predator (in which case the number of animal resources on this card would remain unchanged)
 
 Note that if you choose to consume a cube on “[Predators](#predators-024-s)” and replace it with another, it would still trigger “[Meat Industries](#meat-industries-x30-bpro)”.
@@ -2464,9 +2464,9 @@ If you draw “[Research Coordination](#research-coordination-p40-p)” with the
 
 - You CAN play cards onto SRR that have requirements that have not been met yet, as the restrictions apply only when the card is played (i.e., paid for.)
 
-- Any triggers from cards played onto SRR (e.g., [Immigrant City](#immigrant-city-200-s) – 1 M€ Production for each city played) will only activate when the card is PLAYED, not when it is placed on SRR.
+- Any triggers from cards played onto SRR (e.g., “[Immigrant City](#immigrant-city-200-s)” – 1 M€ Production for each city played) will only activate when the card is PLAYED, not when it is placed on SRR.
 
-- CEO's Favorite Project can be played to add one resource to a card on SRR, because it does not specify that the card must be in play, only that it has resources on it.
+- “CEO's Favorite Project” can be played to add one resource to a card on SRR, because it does not specify that the card must be in play, only that it has resources on it.
 
 - When playing a card from SRR (as if from hand), the cost is reduced by the number of resources. The cost cannot be below zero.
 
@@ -2681,7 +2681,7 @@ Description: Most cards with no tags.
 
 Corporation and Prelude cards without tags are counted for this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) WILL count toward this Award as they are considered no tag when not being used in an action.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) WILL count toward this Award as they are considered no tag when not being used in an action.
 
 ([Source](https://boardgamegeek.com/thread/2030851/article/32893227#32893227))
 
@@ -2693,7 +2693,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count toward this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count toward this Milestone.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -2705,7 +2705,7 @@ This award is like Mayor but counts tags rather than actual cities. Tags on blue
 
 Tags on event cards DO NOT count towards this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count towards this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count towards this Milestone.
 
 ### Banker T/X:A
 
@@ -2725,7 +2725,7 @@ Description: Most Bio tags combined (plant, microbe, and animal). Tags on blue c
 
 Tags on event cards DO NOT count toward this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) DO NOT count toward this Award.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) DO NOT count toward this Award.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -2751,7 +2751,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count towards this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count towards this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count towards this Milestone.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -2793,7 +2793,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) DO NOT count toward this Award.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) DO NOT count toward this Award.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -2813,7 +2813,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count towards this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count towards this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count towards this Milestone.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -2827,7 +2827,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count towards this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count towards this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count towards this Milestone.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -2839,7 +2839,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) DO NOT count toward this Award.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) DO NOT count toward this Award.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -2979,7 +2979,7 @@ Investor is an Award when using the Milestones and Awards expansion but is also 
 
 Tags on event cards DO NOT count toward this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) DO NOT count toward this Award.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) DO NOT count toward this Award.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3108,7 +3108,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) DO NOT count toward this Award.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) DO NOT count toward this Award.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3130,7 +3130,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count towards this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count towards this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count towards this Milestone.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3174,7 +3174,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count towards this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count towards this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count towards this Milestone.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3186,7 +3186,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count toward this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count toward this Milestone.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3198,7 +3198,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) DO NOT count toward this Award.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) DO NOT count toward this Award.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3210,7 +3210,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) DO NOT count toward this Award.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) DO NOT count toward this Award.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3222,7 +3222,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count toward this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count toward this Milestone.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3280,7 +3280,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Milestone.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) count toward this Milestone.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) count toward this Milestone.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3322,7 +3322,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count toward this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) DO NOT count toward this Award.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) DO NOT count toward this Award.
 
 ([Source](https://boardgamegeek.com/article/26761449#26761449))
 
@@ -3346,7 +3346,7 @@ Tags on blue cards, green cards, corporations, and Prelude cards all count towar
 
 Tags on event cards DO NOT count towards this Award.
 
-Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card “Research Network”, etc.) do NOT count towards any Awards.
+Wild tags (from the project card “[Research Coordination](#research-coordination-p40-p)”, Septem Tribus corporation, Prelude card Research Network, etc.) do NOT count towards any Awards.
 
 If playing with the Venus Next expansion, this Award is added to the 5 existing Awards on the board you are playing with. Only 3 of the 6 Awards can still be funded.
 
