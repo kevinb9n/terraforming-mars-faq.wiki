@@ -22,9 +22,9 @@ See [the bottom of this document](#how-to-contribute) to see how to contribute.
 
 This FAQ is a labour of love that stems from my passion for Terraforming Mars. As of this iteration I am up to 661 multiplayer plays of this game, and it continues to excite and thrill me! Every game is so different, and a new adventure that is waiting to be explored.
 
-This document is meant to serve as a reference, to resolve any tabletop disagreements, or answer questions you may have about a particular aspect of the game (project cards, corporations, preludes, etc..)
+This document is meant to serve as a reference, to resolve any tabletop disagreements, or answer questions you may have about a particular aspect of the game (project cards, corporations, preludes, etc.)
 
-Whenever possible, I have included links to the official Board Game Geek forum posts by one of the Fryxelius brothers for official rulings on certain issues. In some cases, the link directs you to a post by another user; in these instances, Jacob Fryxelius (BGG username “Fryxen”) will “thumbs up” the post (as shown below.) Clicking on the number beside the “thumbs up” symbol will show who has noted their approval (and that is sometimes the way that an “official” ruling is identified.
+Whenever possible, I have included links to the official Board Game Geek forum posts by one of the Fryxelius brothers for official rulings on certain issues. In some cases, the link directs you to a post by another user; in these instances, Jacob Fryxelius (BGG username “Fryxen”) will “thumbs up” the post (as shown below.) Clicking on the number beside the “thumbs up” symbol will show who has noted their approval (and that is sometimes the way that an “official” ruling is identified).
 
 ![Thumbs up from Fryxen](./fryx_thumb.jpg)
 
@@ -36,7 +36,7 @@ Without further ado, please enjoy. Happy Terraforming!
 
 ## Errata
 
-- Page 10 in the **1st print run rulebook** states that you do not need to place a tile stated on a card to play it; this is **wrong**. A tile placed by a card _must_ be placed, or else the card cannot be played (except for ocean tiles if there are none left.) See “ What card/action effects or requirements are mandatory and which are not?” for further details.
+- Page 10 in the **1st print run rulebook** states that you do not need to place a tile stated on a card to play it; this is **wrong**. A tile placed by a card _must_ be placed, or else the card cannot be played (except for ocean tiles if there are none left.) See “What card/action effects or requirements are mandatory and which are not?” for further details.
 - The “[Search for Life](#search-for-life-005-s)” card in the **1st print run** should read “Reveal and discard…”
 - The **1st print run** of the promo card “Small Asteroid” should have a ‘-‘ in front of the plant icons on the card, indicating that you remove them.
 - Initial versions of the “Jovian Tax Rights” Global Event (from the Jovian Colony Boom PROMO
@@ -100,7 +100,7 @@ Below is an outline of the setup order, with various expansion steps delineated.
 - **2g.** (C) Place the white colony markers on the highlighted second step of each Colony tile track.
   - The Titan, Enceladus and Miranda tiles start with their colony markers on the picture of the moon itself. As soon as any card is put into play that holds floaters, microbes, or animals (either a Project card or Corporation card), the marker is moved to the highlighted second step of the Colony track of the appropriate Colony tile on Titan, Enceladus, or Miranda, respectively.
 - **2h.** (T) Place the Terraforming Committee board and the Global Event board next to the main game board.
-  - If playing with the Standard game board, replace the Terraformer milestone with 26 TR tile.
+  - If playing with the Standard game board, replace the Terraformer milestone with the 26 TR tile.
 
 **Deck Preparation**
 
@@ -116,7 +116,7 @@ Below is an outline of the setup order, with various expansion steps delineated.
 - **4e.** (Standard) In the Standard (non-Corporate Era) game, each player starts with 1 production of each resource. Every player places a player marker on the ‘1’ position on each of the six resource tracks on their player boards.
 - **4f.** (Corporate Era) If playing the Corporate Era game (with or without any expansions), each player starts with 0 production of every resource. Every player places a player marker on the ‘0’ position on each of the six resource tracks on their player boards.
 - **4g.** (Colonies) Take 1 trade fleet per player and put it on the Trade Fleets Tile, placing each player’s coloured cube in the trade fleet.
-- **4h.** (Turmoil) Each player takes their 7 delegate markers and places 1 in one of slots in the Lobby of the Terraforming Committee board and the remaining 6 in the Delegate Reserve.
+- **4h.** (Turmoil) Each player takes their 7 delegate markers and places 1 in one of the slots in the Lobby of the Terraforming Committee board and the remaining 6 in the Delegate Reserve.
 - **4i.** (Turmoil) Place 1 neutral grey delegate in the Chairman position, and the remaining neutral grey delegates in the Neutral Reserve.
 - **4j.** (Turmoil) Shuffle the Global Events deck and place it facedown in the reserved spot (“Distant Global Event”.)
 - **4k.** (Turmoil) Draw an event card from the Global Event deck and place it in the “Coming Global Event” spot of the Global Event Board. Place 1 neutral delegate as the Party Leader in the party indicated in the top left of the card. Place the white Dominance Marker in the delegate area for that party.
@@ -187,7 +187,7 @@ For other variants of the game, the generation marker serves mostly a thematic p
 
 ### What information is open information in Terraforming Mars?
 
-All information in the game is open information, apart from (1) the identity of cards in players hands that have not yet been played, (2) cards in the research phase that are being considered before being purchased or discarded or (3) cards that remain in the deck and have not yet been drawn. Examples of open information (that should be provided if a player asks) include but are not limited to:
+All information in the game is open information, apart from (1) the identity of cards in players’ hands that have not yet been played, (2) cards in the research phase that are being considered before being purchased or discarded or (3) cards that remain in the deck and have not yet been drawn. Examples of open information (that should be provided if a player asks) include but are not limited to:
 
 - The number of events that a player has played, as well as what events specifically they have played.
 - The number of cards in a player’s hand.
@@ -343,7 +343,7 @@ Note that blue cards/corporations with red action arrows can only be used once p
 
 ### What are Standard Projects?
 
-Standard Projects include the 6 printed on the player boards (Sell Patents, Power Plant, Asteroid, Aquifer, Greenery, City), 1 on the Venus board (Air Scrapping), 1 with Colonies (Build Colony) and 1 with the TR solo variant (Buffer Gas.)
+Standard Projects include the 6 printed on the game board (Sell Patents, Power Plant, Asteroid, Aquifer, Greenery, City), 1 on the Venus board (Air Scrapping), 1 with Colonies (Build Colony) and 1 with the TR solo variant (Buffer Gas.)
 
 - Each Standard Project is available to and can be performed by **any player** as one of the two actions on their turn.
 - Standard Projects can be performed an unlimited number of times.
@@ -356,7 +356,7 @@ Standard Projects include the 6 printed on the player boards (Sell Patents, Powe
     corresponding M€. You can sell any number of cards as a single action (e.g., sell 12 cards for 12 M€, then perform a second action on the same turn.) \* Sell Patents can be used as a stalling tactic; you may sell a single card and then
     end your turn to see what other people will do or to allow yourself some time to think/plan.
     - When Selling Patents, you must sell at least 1 card; you cannot sell 0 cards for 0 M€ and consider this an action.
-  - Note that the City Standard Project grants 1 M€ production in addition allowing you to
+  - Note that the City Standard Project grants 1 M€ production in addition to allowing you to
     place a city tile.
   - You can place a colony as a Standard Project (Colonies expansion); however, note that trading with a colony is NOT considered a standard project.
   - Lobbying (Turmoil expansion) is not considered a Standard Project.
@@ -399,7 +399,7 @@ When removing resources from an opponent, you must choose 1 opponent and 1 card 
 
 When removing production from an opponent, you must choose 1 opponent to remove the production from. You cannot remove production from multiple opponents using one card. Removing production is mandatory – if the production cannot be fully reduced from a single opponent, you must reduce your own production or you cannot play the card.
 
-[[Source]](https://boardgamegeek.com/article/27003500#27003500)
+([Source](https://boardgamegeek.com/article/27003500#27003500))
 
 ### How are steel/titanium resources used?
 
@@ -495,13 +495,13 @@ For example, if you raised the temperature 3 steps with “[Deimos Down](#deimos
 
 ### How do floaters work?
 
-Floaters are a specific type of resource, associated with certain cards. They work are stored on cards to obtain points, or can be consumed for various effects, depending on the card text. See “**What are resources?**” above for more details.
+Floaters are a specific type of resource, associated with certain cards. They are stored on cards to obtain points, or can be consumed for various effects, depending on the card text. See “**What are resources?**” above for more details.
 
 ### What card/action effects or requirements are mandatory, and which are not?
 
 The following card/action effects are mandatory (must be satisfied in order to play the card or perform the action):
 
-- Any requirements for a card must be met in order for the card to be played (e.g., 2% oxygen, maximum 3 ocean tiles, 5 science tags, colony requirement, etc..)
+- Any requirements for a card must be met in order for the card to be played (e.g., 2% oxygen, maximum 3 ocean tiles, 5 science tags, colony requirement, etc.)
 
 - Any production boxes at the bottom of the card (one-time effects when the card is played) must be satisfied. If the production is red bordered, you can reduce any player’s production; if no other player has the production required, you must reduce your own or you cannot play the card. Production for steel, titanium, plants, energy, and heat cannot go below 0. Production for M€ cannot go below -5.
   - This rule does not apply to Global Event cards during the Turmoil step of the Solar Phase. If you do not have a specific that the Global Event is reducing, you would not be affected by this event.
@@ -963,7 +963,7 @@ Yes, but only if you have multiple trade fleets!
 
 At the beginning of each generation, your Trade Fleet(s) starts on the Trade Fleets Tile. Each Trade Fleet can be sent to **a single colony tile**; once it is there, it CANNOT be moved until the following generation (i.e., you cannot move a Trade Fleet from one colony to another.)
 
-There are project cards (e.g., “[Space Port](#space-port-c39-c)”) that will give you an additional Trade Fleet to use (in addition to the one that everyone starts with.) In these cases, you can perform the trade action more than once per generation – _once for each Trade Fleet you own_. Note that each colony tile can only hold ONE TRADE FLEET. Each trade action must be paid for separately (e.g., 6 energy for 2 trades, or 3 energy and 3 titanium, etc..)
+There are project cards (e.g., “[Space Port](#space-port-c39-c)”) that will give you an additional Trade Fleet to use (in addition to the one that everyone starts with.) In these cases, you can perform the trade action more than once per generation – _once for each Trade Fleet you own_. Note that each colony tile can only hold ONE TRADE FLEET. Each trade action must be paid for separately (e.g., 6 energy for 2 trades, or 3 energy and 3 titanium, etc.)
 
 ### If a card states that I must build a colony, but there are no valid positions, can I still play the card?
 
@@ -1011,7 +1011,7 @@ The active player decides the order of these effects. In practice, this does not
 
 ### What is the purpose of the white outlined space on each colony track?
 
-This space simple indicates the starting spot on which all colony markers are placed during setup (at the start of the game.) Thereafter, after trading with a colony, the colony markers are moved as far left on the track as possible (even beyond the white space to the first spot if there are no colonies on that tile.) When Titan, Enceladus and Miranda are activated and put into play (when cards that hold floaters, microbes or animals are played) then the colony marker would start on the outlined white spot, just like at the beginning of the game with other colonies.
+This space simply indicates the starting spot on which all colony markers are placed during setup (at the start of the game.) Thereafter, after trading with a colony, the colony markers are moved as far left on the track as possible (even beyond the white space to the first spot if there are no colonies on that tile.) When Titan, Enceladus and Miranda are activated and put into play (when cards that hold floaters, microbes or animals are played) then the colony marker would start on the outlined white spot, just like at the beginning of the game with other colonies.
 
 ## FAQ: Turmoil
 
@@ -1077,12 +1077,12 @@ When the effect of a global event is calculated, the appropriate variable is cou
 
 Examples:
 
-1. Solarnet Shutdown Global Event: Lose 3 M€ for each blue card (max 5, then reduced by  influence.)
+1. Solarnet Shutdown Global Event: Lose 3 M€ for each blue card (max 5, then reduced by influence.)
 
 - First count the number of blue cards you have (ignoring any beyond 5.) For the
   example, let us say you have 4.
 
-- Next, subtract your influence (e.g., 1 influence for having a delegate in the Dominant  Party.) In this example, you would have a “final count” of 4 blue cards – 1 influence = 3
+- Next, subtract your influence (e.g., 1 influence for having a delegate in the Dominant Party.) In this example, you would have a “final count” of 4 blue cards – 1 influence = 3
 
 - Finally, you would resolve the event using this “final count”, losing 3 M€ for each (a total of 9 M€ lost.)
 
@@ -1167,7 +1167,7 @@ Card types: S = Standard, CE = Corporate Era, VN = Venus Next, P = Prelude, P2 =
 
 ### Aphrodite (VN)
 
-The “Effect” of this card is triggered whenever ANY player terraforms Venus. Any cards that/actions that would raise Venus after it is maxed out would not trigger the ability, however.
+The “Effect” of this card is triggered whenever ANY player terraforms Venus. Any cards/actions that would raise Venus after it is maxed out would not trigger the ability, however.
 
 This effect is triggered even if Venus is raised during the World Government phase.
 
@@ -1183,7 +1183,7 @@ Note that “[Land Claim](#land-claim-066-ce)” acts as a community if played b
 
 You cannot place your tile on a “[Land Claim](#land-claim-066-ce)” played by another player.
 
-Note that placing Communities will NOT allow you ignore placement restrictions for a greenery (or “[Mining Area](#mining-area-064-ce)”) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own.
+Note that placing Communities will NOT allow you to ignore placement restrictions for a greenery (or “[Mining Area](#mining-area-064-ce)”) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own.
 
 ([Source 1](https://boardgamegeek.com/article/30006976#30006976), [Source 2](https://boardgamegeek.com/article/27635582#27635582), [Source 3](https://boardgamegeek.com/article/31163534#31163534))
 
@@ -1586,7 +1586,7 @@ In order to play this card, you MUST forfeit 1 floater from a card you own, even
 
 ### Ants 035 (S)
 
-You cannot use the action on this card to if there are **no microbes in play** that can be taken, as a microbe is the cost for this action. You CAN perform this action if:
+You cannot use the action on this card if there are **no microbes in play** that can be taken, as a microbe is the cost for this action. You CAN perform this action if:
 
 - Another player has microbes on a project card or
   corporation that are not protected (by “[Protected Habitats](#protected-habitats-173-ce)”)
@@ -1603,13 +1603,13 @@ Note that if you choose to consume a cube on “Ants” and replace it with anot
 
 ### Applied Science P43 (PRO)
 
-If Applied Science is your only card with at least 1 resource, and it has exactly 1 resource on it, you cannot use the second option of removing one resource to add 1 resource.
+[NEW] If Applied Science is your only card with at least 1 resource, and it has exactly 1 resource on it, you cannot use the second option of removing one resource to add 1 resource.
 
 ([Source](https://boardgamegeek.com/article/42907957#42907957))
 
 ### Aquifer Pumping 187 (S)
 
-You can use steel towards the total cost for this action (8 M€); you may mix and match steel and M€ to pay the 8 M€ to lay down an ocean tile (you do not have pay all in M€ or all in steel.) If you have “[Advanced Alloys](#advanced-alloys-071-ce)”, “[Rego Plastics](#rego-plastics-x10-tpro)” or both each steel you use is worth 3 M€ (or 4 M€) towards paying for an ocean tile with this card, just like paying for building cards.
+You can use steel towards the total cost for this action (8 M€); you may mix and match steel and M€ to pay the 8 M€ to lay down an ocean tile (you do not have to pay all in M€ or all in steel.) If you have “[Advanced Alloys](#advanced-alloys-071-ce)”, “[Rego Plastics](#rego-plastics-x10-tpro)” or both each steel you use is worth 3 M€ (or 4 M€) towards paying for an ocean tile with this card, just like paying for building cards.
 
 Discounts on building tags (Cheung Shing Mars Corporation) DO NOT change the cost of this action.
 
@@ -1672,7 +1672,7 @@ If you choose to buy the drawn card as Polyphemos (or Terralabs), you must pay 5
 
 ### Capital 008 (S)
 
-This tile is considered a city; therefore, it activates all city triggers (“[Immigrant City](#immigrant-city-200-s)” – 1 M€ Production, “Pets” – 1 Animal, etc.), will benefit from greeneries placed around it (in addition the ocean tiles), and follows all city placement restrictions (not adjacent to another city.) It counts as a city for other cards, as well as for the Mayor milestone.
+This tile is considered a city; therefore, it activates all city triggers (“[Immigrant City](#immigrant-city-200-s)” – 1 M€ Production, “Pets” – 1 Animal, etc.), will benefit from greeneries placed around it (in addition to the ocean tiles), and follows all city placement restrictions (not adjacent to another city.) It counts as a city for other cards, as well as for the Mayor milestone.
 
 The white city tile is used when this card is played to indicate that it counts points for adjacent water tiles in addition to greeneries. Note that this tile, although unique is NOT considered a special tile.
 
@@ -1770,7 +1770,7 @@ including Prelude, Corporation, and Project Cards. The tag on this card counts t
 
 ### Directed Impactors X19 (B/PRO)
 
-You can use titanium towards the total cost for this action (6 M€); you may mix and match titanium and M€ to pay the 6 M€ cost to place an asteroid (you do not have pay all in M€ or all in titanium.)
+You can use titanium towards the total cost for this action (6 M€); you may mix and match titanium and M€ to pay the 6 M€ cost to place an asteroid (you do not have to pay all in M€ or all in titanium.)
 
 If you are playing Phobolog, have “[Advanced Alloys](#advanced-alloys-071-ce)” or “[Mercurian Alloys](#mercurian-alloys-x07-tpro)” (or multiple of these) your titanium is worth more towards paying for a resource on this card, just like paying for space cards.
 
@@ -1782,7 +1782,7 @@ Discounts on space tags DO NOT change the cost of this action.
 
 Floaters on this card can be used to pay for a Venus tag card without using an extra action – the floaters themselves can be spent like titanium or steel and do not need to be converted to M€ first. The action portion is to place a floater on the card.
 
-### Diversity Support X23 B/PRO
+### Diversity Support X23 (B/PRO)
 
 This event requires that the player using the card possesses 9 different types of resource cubes _at the time that it is played_. The 9 types can be any combination of the following:
 
@@ -2007,7 +2007,7 @@ When playing this card as Arcadian Communities (Promo Corporation), the followin
 - You receive 3 M€ when you place a tile on the Land
   Claim area, similar to any other community
 
-Note that placing a Land Claim will NOT allow you ignore placement restrictions for a greenery (or “[Mining Area](#mining-area-064-ce)”) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own.
+Note that placing a Land Claim will NOT allow you to ignore placement restrictions for a greenery (or “[Mining Area](#mining-area-064-ce)”) – these must still be placed next to a TILE you own, not just adjacent to or on a marker you own.
 
 Subsequently placing a tile on a “Land Claim” is optional – you may choose to leave the marker there for the remainder of the game without ever placing a tile there.
 
@@ -2121,7 +2121,7 @@ Animals can be added to this card by other cards or by trading/building a colony
 
 This card can be used to place a resource to any other Venus card that holds resources (including animals, microbes, or floaters.) This card can be used to add a resource to a card attached to “Self Replicating Robots”, as long as the card has a Venus tag.
 
-### Meat Industries X30 B/PRO
+### Meat Industries X30 (B/PRO)
 
 If you gain an animal but have no card to place it onto, it will NOT trigger “Meat Industries”.
 
@@ -2174,7 +2174,7 @@ OR 1 (or more) titanium.
 
 If this card is copied by “[Robotic Workforce](#robotic-workforce-086-ce)”, you must copy the exact production that was obtained when the tile was first placed. If this tile is placed by the Mining Guild Corporation, you obtain 1 steel production (for the corporation) PLUS 1 steel or titanium production (based on where you placed the tile.)
 
-### Minority Refuge   C26 (C)
+### Minority Refuge C26 (C)
 
 This card cannot be played if your M€ production is -4 or -5 unless you can legally place a colony on Luna.
 
@@ -2182,9 +2182,9 @@ This card cannot be played if your M€ production is -4 or -5 unless you can le
 
 This tile can only be placed in a spot free of adjacent tiles, INCLUDING ocean tiles. If there is no such spot remaining on the board, this card cannot be played.
 
-### Nitrogen-Rich 037 (S)
+### Nitrogen-Rich Asteroid 037 (S)
 
-This card raises your terraform rating by a total of 3 steps – 2 Asteroid extra terraform rating in addition to the 1 for raising temperature.
+This card raises your Terraform Rating by a total of 3 steps – 2 extra Terraform Rating in addition to the 1 for raising temperature.
 
 If this card is played after the temperature has been maxed out, then it still grants 2 TR.
 
@@ -2239,7 +2239,7 @@ converted to M€ (cannot be used on 0 resources.)
 ### Power Supply Consortium 160 (CE)
 
 While the production effects of the card are MANDATORY, they
-can be resolved in any order. As such, if no player has energy production, this card can still be played to raise your own energy production and then reduce it again (i.e., if you required the tag, etc..)
+can be resolved in any order. As such, if no player has energy production, this card can still be played to raise your own energy production and then reduce it again (i.e., if you required the tag, etc.)
 
 If playing this card as the Manutech corporation, raising your energy would provide 1 energy resource (even if you later reduced your own energy production.)
 
@@ -2247,7 +2247,7 @@ If playing this card as the Manutech corporation, raising your energy would prov
 
 ### Predators 024 (S)
 
-You cannot use the action on this card to if there are no animals in play that can be taken, as an animal is the cost for this action. You CAN perform this action if:
+You cannot use the action on this card if there are no animals in play that can be taken, as an animal is the cost for this action. You CAN perform this action if:
 
 - Another player has animals on a project card or
   corporation that are not protected (by “[Protected Habitats](#protected-habitats-173-ce)”)
@@ -2258,7 +2258,7 @@ You cannot use the action on this card to if there are no animals in play that c
 - Predators has cubes on it already and you choose to
   consume a predator to produce a predator (in which case the number of animal resources on this card would remain unchanged)
 
-Note that if you choose to consume a cube on “[Predators](#predators-024-s)” and replace it with another, it would still trigger “[Meat Industry](#meat-industries-x30-bpro)”.
+Note that if you choose to consume a cube on “[Predators](#predators-024-s)” and replace it with another, it would still trigger “[Meat Industries](#meat-industries-x30-bpro)”.
 
 If playing the solo game, you can remove animals from the “imaginary neutral opponent” to add to “[Predators](#predators-024-s)”.
 
@@ -2320,7 +2320,7 @@ This card counts empty areas as hexes lacking a tile that are
 adjacent to your tiles and grants 1 M€ per area.
 
 - Since it counts “areas”, not adjacencies, an empty hex
-  bordering 2 or more of your tiles counts only as 1 empty area. Each unique empty hex that borders your tiles count as a single empty area.
+  bordering 2 or more of your tiles counts only as 1 empty area. Each unique empty hex that borders your tiles counts as a single empty area.
 
 - Areas around ALL of your tiles are counted, not just one.
 
@@ -2333,7 +2333,7 @@ adjacent to your tiles and grants 1 M€ per area.
 - Tiles in space (i.e., not on Mars) are considered to have
   zero empty areas adjacent to them.
 
-- Areas with only a “[Land Claim](#land-claim-066-ce)” token or a   community placed by the Arcadian Communities corporation are still considered “empty” for the purposes of this card, as they do not have tiles on them.
+- Areas with only a “[Land Claim](#land-claim-066-ce)” token or a community placed by the Arcadian Communities corporation are still considered “empty” for the purposes of this card, as they do not have tiles on them.
 
 ([Source 1](https://boardgamegeek.com/thread/2334454/article/33634574#33634574), [Source 2](https://boardgamegeek.com/thread/2324045/article/33502759#33502759))
 
@@ -2411,7 +2411,7 @@ The Effect stacks with that of “Cryo-Sleep”; having both cards would make th
 
 ### Rotator Impacts 243 (VN)
 
-You can use titanium towards the total cost for this action (6 M€); you may mix and match titanium and M€ to pay the 6 M€ cost to place an asteroid on this card (you do not have pay all in M€ or all in titanium.)
+You can use titanium towards the total cost for this action (6 M€); you may mix and match titanium and M€ to pay the 6 M€ cost to place an asteroid on this card (you do not have to pay all in M€ or all in titanium.)
 
 If you are playing Phobolog, have “[Advanced Alloys](#advanced-alloys-071-ce)” or “[Mercurian Alloys](#mercurian-alloys-x07-tpro)” (or multiple of these) your titanium is worth more towards paying for a resource on this card, just like paying for space cards.
 
@@ -2477,7 +2477,7 @@ If you draw “[Research Coordination](#research-coordination-p40-p)” with the
 
 - The resources placed onto a card on SRR come from the general supply.
 
-- The resources on SRR do not have a type, and therefore do not count towards the requirement for the “Diversity Support” project card, for the “Trader“ milestone or the “Collector” award.
+- The resources on SRR do not have a type, and therefore do not count towards the requirement for the “Diversity Support” project card, for the “Trader” milestone or the “Collector” award.
 
 ([Source 1](https://boardgamegeek.com/thread/1861808/article/28914878#28914878), [Source 2](https://boardgamegeek.com/article/29629881#29629881), [Source 3](https://boardgamegeek.com/thread/2556691/article/36488290#36488290))
 
@@ -2540,7 +2540,7 @@ Patents); this includes all 5 listed on the game board, the Air Scrapping standa
 
 Converting 8 heat to 1 Temperature step or 8 plants to 1 greenery tile are NOT considered Standard Projects.
 
-### Stanford Torus X12 T/PRO
+### Stanford Torus X12 (T/PRO)
 
 This city tile is placed on the board in space and not on the planet; as such it does not count as a city ON MARS. There is no defined space for this city on the map (except for on newer neoprene versions of the maps), and it can be placed anywhere in the outer space (black) area of the board that is not assigned to something else.
 
@@ -2600,7 +2600,7 @@ This card increases production for EVERY opponent’s space tags, not just for o
 
 ([Source](https://boardgamegeek.com/thread/1643577/toll-station))
 
-### Topsoil Contract X25 B/PRO
+### Topsoil Contract X25 (B/PRO)
 
 If you gain a microbe but have no card to place it onto, it will
 NOT trigger “Topsoil Contract”.
@@ -2654,7 +2654,7 @@ reserve (The Lobby is considered part of the reserve for supply purposes, and a 
 
 You can use titanium towards the total cost for this action (12
 M€); you may mix and match titanium and M€ to pay the 12 M€
-to lay down an ocean tile (you do not have pay all in M€ or all in titanium.)
+to lay down an ocean tile (you do not have to pay all in M€ or all in titanium.)
 
 If you are playing Phobolog, have “[Advanced Alloys](#advanced-alloys-071-ce)” or “[Mercurian Alloys](#mercurian-alloys-x07-tpro)” (or multiple of these) your titanium is worth more towards paying for an ocean tile with this card, just like paying for space cards.
 
@@ -3395,7 +3395,7 @@ If playing with Turmoil, any card that requires a specific ruling party to be in
 
 Conversely, the Greens are the ruling party during the Prelude phase (even though their ruling policy is not active); therefore, “GMO Contract” and “Wildlife Dome”, both of which require the Greens to be ruling, CAN be played with Ecology Experts.
 
-If the Ecology Experts prelude is used to play ”Viral Enhancers”, “GMO Contract”, “Ecological Zone” or “Decomposers” then the tags on the prelude WOULD trigger the respective card (to grant 2 plants, 4 M€, 1 animal or 2 microbes respectively), as playing the card is an effect that is part of the action of playing the Ecology Experts prelude.
+If the Ecology Experts prelude is used to play “Viral Enhancers”, “GMO Contract”, “Ecological Zone” or “Decomposers” then the tags on the prelude WOULD trigger the respective card (to grant 2 plants, 4 M€, 1 animal or 2 microbes respectively), as playing the card is an effect that is part of the action of playing the Ecology Experts prelude.
 
 ([Source 1](https://boardgamegeek.com/article/29779398#29779398), [Source 2](https://boardgamegeek.com/thread/2325619/article/33526434#33526434), [Source 3](https://boardgamegeek.com/article/23907366#23907366))
 
@@ -3775,10 +3775,10 @@ Wild tags cannot be used to obtain the Ruling Bonus as these tags are not consid
 | 24 | S | [Predators](#predators-024-s) |
 | 26 | S | [Eos Chasma National Park](#eos-chasma-national-park-026-s) |
 | 31 | S | [Optimal Aerobraking](#optimal-aerobraking-031-s) |
-| 33 | S | [GHG Producing Bacteria](#ghg-producing-bacteria-034-s) |
 | 33 | S | [Regolith Eaters](#regolith-eaters-033-s) |
+| 34 | S | [GHG Producing Bacteria](#ghg-producing-bacteria-034-s) |
 | 35 | S | [Ants](#ants-035-s) |
-| 37 | S | [Nitrogen-Rich Asteroid](#nitrogen-rich-037-s) |
+| 37 | S | [Nitrogen-Rich Asteroid](#nitrogen-rich-asteroid-037-s) |
 | 38 | S | [Rover Construction](#rover-construction-038-s) |
 | 44 | S | [Natural Preserve](#natural-preserve-044-s) |
 | 50 | CE | [Virus](#virus-050-ce) |
@@ -3854,7 +3854,7 @@ Wild tags cannot be used to obtain the Ruling Bonus as these tags are not consid
 | C20 | C | [Luna Governor](#luna-governor-c20-c) |
 | C23 | C | [Market Manipulation](#market-manipulation-c23-c) |
 | C24 | C | [Martian Zoo](#martian-zoo-c24-c) |
-| C26 | C | [Minority Refuge](#minority-refuge---c26-c) |
+| C26 | C | [Minority Refuge](#minority-refuge-c26-c) |
 | C29 | C | [Pioneer Settlement](#pioneer-settlement-c29-c) |
 | C30 | C | [Productive Outpost](#productive-outpost-c30-c) |
 | C34 | C | [Research Colony](#research-colony-c34-c) |
@@ -3991,7 +3991,7 @@ Lava Tube Settlement (15 M€, Green Card), _Decrease your energy production 1 s
 
 Law Suit (2 M€, Event), _Steal 3 M€ from a player that removed your resources or decreased your production this generation. Place this card face down in that player's event pile._
 
-Local Heat Trapping (1 M€, Event), _Spend 5 heat to gain either 4 plants, or to add 2 animals to ANOTHER card.._
+Local Heat Trapping (1 M€, Event), _Spend 5 heat to gain either 4 plants, or to add 2 animals to ANOTHER card._
 
 Mars University (8 M€, Blue Card), _Effect: When you play a science tag, including this, you may discard a card from hand to draw a card._
 
@@ -4035,7 +4035,7 @@ Robotic Workforce (9 M€, Green Card), _Duplicate only the production box of on
 
 Rotator Impacts (6 M€, Blue Card, Maximum 14% Venus Requirement), _Top – Action: Spend 6 M€ to add an asteroid resource to this card (Titanium may be used), or spend a resource from this card to increase Venus 1 step.; Bottom – Venus must be 14% or lower._
 
-Rover Construction (8 M€, Blue Card), _Effect: When any city tile is placed, gain 2 M€.._
+Rover Construction (8 M€, Blue Card), _Effect: When any city tile is placed, gain 2 M€._
 
 Satellites (10 M€, Green Card), _Increase your M€ production 1 step for each space tag you have, including this._
 
