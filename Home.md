@@ -16,7 +16,7 @@ Thank you Jeffrey for this amazing resource, which I have taken to reading a lit
 
 This version of the FAQ was hand-transferred to Markdown after extracting it to an HTML format. The majority of work was only to restore formatting, and to correct a few grammatical errors here and there, though I will probably put some effort to make formatting and access easier. (e.g. link to Simon's card database, split this single document into many pages.)
 
-See the bottom of this document to see how to contribute.
+See [the bottom of this document](#how-to-contribute) to see how to contribute.
 
 ## Foreword
 
