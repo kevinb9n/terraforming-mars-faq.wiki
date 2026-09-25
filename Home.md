@@ -4073,15 +4073,10 @@ Water Import From Europa (25 M€, Blue Card), _Top - Action: Pay 12 M€ to pla
 
 ## How to Contribute
 
-The contribution guide below serves two purposes: 1) to keep this version from diverging too far from the source and 2) to manage my well-being. I apologize for making this a little difficult.
+The contribution guide below serves two purposes: 1) to keep this version from diverging too far from the source and 2) to manage my well-being.
 
 * Contributions will only be accepted in the form of GitHub pull requests.
 
-  I will accept PRs that
-  * correct mistakes in this document if they don't make it vary meaningfully from the source.
-  * make formatting changes that match the overall style, but not those that introduce a new style.
-  * are due to a new release of the FAQ.
-
-  That said if Jacob Fryxelius confirms a new rule that belongs in this FAQ, please don't add it here. Please start with the source.
-
-  * That said, I may add one or two new rulings myself (these will be very clearly called out, and may be subject to correction.)
+* If the contribution represents a new ruling, add [NEW] at or near the start of your addition.
+* If the contribution represents a correction, add [EDIT] at or near the start of your correction.
+* Formatting and spelling corrections are welcome.
