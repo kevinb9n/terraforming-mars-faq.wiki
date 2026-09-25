@@ -6,6 +6,8 @@ Transferred to Markdown by Robert Konigsberg
 
 Source: https://boardgamegeek.com/filepage/199985/comprehensive-faq-and-card-clarification-reference
 
+A copy of the source document is available here: [FAQ v1.7 (PDF)](./FAQ_v1.7.pdf)
+
 ## A Note About The Markdown Version
 
 **Any place where this FAQ differs from its source document, trust the source document, unless specifically noted.**
@@ -24,7 +26,7 @@ This document is meant to serve as a reference, to resolve any tabletop disagree
 
 Whenever possible, I have included links to the official Board Game Geek forum posts by one of the Fryxelius brothers for official rulings on certain issues. In some cases, the link directs you to a post by another user; in these instances, Jacob Fryxelius (BGG username “Fryxen”) will “thumbs up” the post (as shown below.) Clicking on the number beside the “thumbs up” symbol will show who has noted their approval (and that is sometimes the way that an “official” ruling is identified.
 
-![Thumbs up from Fryxen](./FAQ_v1.7-6_1.jpg)
+![Thumbs up from Fryxen](./fryx_thumb.jpg)
 
 In these ways, I have tried to make this “unofficial” FAQ as official as I can! Keep in mind that this is simply a compilation, and many others (in particular Jacob Fryxelius and his brothers) have poured lots of time and effort into answering these questions. In light of the fact that I have gleaned this information from numerous posts and forum discussions, take this guide with a grain of salt – I stand by its accuracy, but being human I am not perfect and may occasionally make slight errors. I try and make this a living document and update it periodically to add in current information and make any corrections that are pointed out to me.
 
