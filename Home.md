@@ -10,7 +10,7 @@ A copy of the source document is available here: [FAQ v1.8 (PDF)](./FAQ_v1.8.pdf
 
 ## A Note About The Markdown Version
 
-**Any place where this FAQ differs from its source document, trust the source document, unless specifically noted.**
+**Any place where this FAQ differs from its source document, trust the source document, unless specifically noted. Look for [NEW] and [EDIT] tags through the document for local contributions.**
 
 Thank you Jeffrey for this amazing resource, which I have taken to reading a little more every week. It hasn't made me better at the game yet, though.
 
