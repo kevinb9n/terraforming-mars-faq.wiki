@@ -66,7 +66,10 @@ If playing with 3 players or less, you can avoid using red and green player cube
 
 Note that when playing with Venus Next, NOT playing with the World Government phase is a valid variant if a longer game is desired.
 
-**Colonies Solo** – use all solo rules for the solo variant you are playing, but in addition reduce your MC production by 2 steps, and then draw 4 colony tiles and choose 3 of these to put into play. When can I decide to use a Beginner corporation?
+**Colonies Solo** – use all solo rules for the solo variant you are playing, but in addition reduce your MC production by 2 steps, and then draw 4 colony tiles and choose 3 of these to put into play.
+
+### When can I decide to use a Beginner corporation?
+
 Instead of choosing one of the unique corporations, you can choose to play with a Beginner corporation (starts with 42 MC, and can keep all 10 cards.) The decision to use a Beginner corporation must be made, however, BEFORE seeing your starting project cards, two corporation choices, or Prelude cards. It is typically used for players new to the game, as it can arguably start with a slight advantage. Note that the Beginner corporations are designed to be used by true beginners not used to gameplay; if you are not teaching someone the game, then these should not be used.
 
 [(Source)](https://boardgamegeek.com/thread/2618102/article/37216366#37216366)
@@ -77,89 +80,71 @@ Below is an outline of the setup order, with various expansion steps delineated.
 
 **Board setup**
 
-1. Place the game board centrally on the table.
-
-- The Hellas or Elysium board can be used instead of the Standard board.
-- Place the 9 ocean tiles on the designated space at the top right of the board.
-- Place white markers at the starting positions on the temperature track (-30°C) and the oxygen track.
-- Place a white marker at the ‘1’ position on the TR track (generation marker.)
-
-2. Place the resource cubes and other tiles by the board so they can be easily accessed by all players.
-
-- (V) Place the Venus board next to the game board, and position a white marker on the 0% at the start of the scale.
-- (V) Place the “Hoverlord” Milestone tile and “Venuphile” Award tile over corresponding Milestones and Awards headlines on the board, covering them.
-- (C) Place the trade fleets next to the game board.
-- (C) Place the Trade Fleets Tile next to the game board.
-- (C) Shuffle the Colony tiles and randomly draw the number of players plus two tiles and place them next to the board, face up (the exception is 2-player, where 5 tiles are drawn instead of 4.)
-- (C) Place the white colony markers on the highlighted second step of each Colony tile track. \* The Titan, Enceladus and Miranda tiles start with their colony markers
-  on the picture of the moon itself. As soon as any card is put into play that holds floaters, microbes, or animals (either a Project card or Corporation card), the marker is moved to the highlighted second step of the Colony track of the appropriate Colony tile on Titan, Enceladus, or Miranda, respectively.
-- (T) Place the Terraforming Committee board and the Global Event board next to the main game board.
+- **1.** Place the game board centrally on the table.
+- **1b.** The Hellas or Elysium board can be used instead of the Standard board.
+- **1c.** Place the 9 ocean tiles on the designated space at the top right of the board.
+- **1d.** Place white markers at the starting positions on the temperature track (-30°C) and the oxygen track.
+- **1e.** Place a white marker at the ‘1’ position on the TR track (generation marker.)
+- **2.** Place the resource cubes and other tiles by the board so they can be easily accessed by all players.
+- **2b.** (V) Place the Venus board next to the game board, and position a white marker on the 0% at the start of the scale.
+- **2c.** (V) Place the “Hoverlord” Milestone tile and “Venuphile” Award tile over corresponding Milestones and Awards headlines on the board, covering them.
+- **2d.** (C) Place the trade fleets next to the game board.
+- **2e.** (C) Place the Trade Fleets Tile next to the game board.
+- **2f.** (C) Shuffle the Colony tiles and randomly draw the number of players plus two tiles and place them next to the board, face up (the exception is 2-player, where 5 tiles are drawn instead of 4.)
+- **2g.** (C) Place the white colony markers on the highlighted second step of each Colony tile track.
+  - The Titan, Enceladus and Miranda tiles start with their colony markers on the picture of the moon itself. As soon as any card is put into play that holds floaters, microbes, or animals (either a Project card or Corporation card), the marker is moved to the highlighted second step of the Colony track of the appropriate Colony tile on Titan, Enceladus, or Miranda, respectively.
+- **2h.** (T) Place the Terraforming Committee board and the Global Event board next to the main game board.
   - If playing with the Standard game board, replace the Terraformer milestone with 26 TR tile.
 
 **Deck Preparation**
 
-3. Shuffle the project card deck, adding Corporate Era, Prelude, Venus Next, Colonies, Turmoil and Promo cards to the Standard deck based on what expansions are being used in the game.
-
-- Place the deck next to the board, facedown. Leave space next to it for a discard pile.
+- **3a.** Shuffle the project card deck, adding Corporate Era, Prelude, Venus Next, Colonies, Turmoil and Promo cards to the Standard deck based on what expansions are being used in the game.
+- **3b.** Place the deck next to the board, facedown. Leave space next to it for a discard pile.
 
 **Player setup**
 
-4. Select a starting player using any method you desire and give that player the starting player marker (the base rules suggest having the player who most recently won Terraforming Mars be the starting player.)
-
-- Each player chooses a colour and takes the corresponding player markers.
-- Each player takes a player board.
-- Each player places a coloured player marker at the starting position (20) of the TR track.
-- (Standard) In the Standard (non-Corporate Era) game, each player starts with 1 production of each resource. Every player places a player marker on the ‘1’ position on each of the six resource tracks on their player boards.
-- (Corporate Era) If playing the Corporate Era game (with or without any expansions), each player starts with 0 production of every resource. Every player places a player marker on the ‘0’ position on each of the six resource tracks on their player boards.
-- (Colonies) Take 1 trade fleet per player and put it on the Trade Fleets Tile, placing each player’s coloured cube in the trade fleet.
-- (Turmoil) Each player takes their 7 delegate markers and places 1 in one of slots in the Lobby of the Terraforming Committee board and the remaining 6 in the Delegate Reserve.
-- (Turmoil) Place 1 neutral grey delegate in the Chairman position, and the remaining neutral grey delegates in the Neutral Reserve.
-- Shuffle the Global Events deck and place it facedown in the reserved spot (“Distant Global Event”.)
-- (Turmoil) Draw an event card from the Global Event deck and place it in the “Coming Global Event” spot of the Global Event Board. Place 1 neutral delegate as the Party Leader in the party indicated in the top left of the card. Place the white Dominance Marker in the delegate area for that party.
-- (Turmoil) Turn the top event card from Global Event deck face up, making it the “Distant Global Event”. Place 1 neutral delegate as the Party Leader in the party indicated at the top left of the card. If it is the same party as the first neutral delegate placed (from step 4k above) then place it in the delegates area of that party. The “Current Global Event” spot should be empty.
-- (Turmoil) Place all six Party Policy tiles in the appropriate marked area on the Terraforming Committee Board with the GREENS tile on top.
+- **4a.** Select a starting player using any method you desire and give that player the starting player marker (the base rules suggest having the player who most recently won Terraforming Mars be the starting player.)
+- **4b.** Each player chooses a colour and takes the corresponding player markers.
+- **4c.** Each player takes a player board.
+- **4d.** Each player places a coloured player marker at the starting position (20) of the TR track.
+- **4e.** (Standard) In the Standard (non-Corporate Era) game, each player starts with 1 production of each resource. Every player places a player marker on the ‘1’ position on each of the six resource tracks on their player boards.
+- **4f.** (Corporate Era) If playing the Corporate Era game (with or without any expansions), each player starts with 0 production of every resource. Every player places a player marker on the ‘0’ position on each of the six resource tracks on their player boards.
+- **4g.** (Colonies) Take 1 trade fleet per player and put it on the Trade Fleets Tile, placing each player’s coloured cube in the trade fleet.
+- **4h.** (Turmoil) Each player takes their 7 delegate markers and places 1 in one of slots in the Lobby of the Terraforming Committee board and the remaining 6 in the Delegate Reserve.
+- **4i.** (Turmoil) Place 1 neutral grey delegate in the Chairman position, and the remaining neutral grey delegates in the Neutral Reserve.
+- **4j.** (Turmoil) Shuffle the Global Events deck and place it facedown in the reserved spot (“Distant Global Event”.)
+- **4k.** (Turmoil) Draw an event card from the Global Event deck and place it in the “Coming Global Event” spot of the Global Event Board. Place 1 neutral delegate as the Party Leader in the party indicated in the top left of the card. Place the white Dominance Marker in the delegate area for that party.
+- **4l.** (Turmoil) Turn the top event card from Global Event deck face up, making it the “Distant Global Event”. Place 1 neutral delegate as the Party Leader in the party indicated at the top left of the card. If it is the same party as the first neutral delegate placed (from step 4k above) then place it in the delegates area of that party. The “Current Global Event” spot should be empty.
+- **4m.** (Turmoil) Place all six Party Policy tiles in the appropriate marked area on the Terraforming Committee Board with the GREENS tile on top.
 
 **Dealing Starting Cards**
 
-5. Shuffle the corporations deck, adding in Corporate Era, Prelude, Venus Next, Colonies, Turmoil and Promo corporations based on what expansions are being used in the game.
-
-- Deal each player 2 corporations.
-- If any player(s) are new to Terraforming Mars, they can be dealt a Beginner corporation instead of 2 normal corporations from the deck.
-- If playing with the optional Prelude, Venus Next, or Colonies corporation variants, deal 1 corporation from the appropriate expansion, and 1 other corporation to each player.
-- Deal each player 10 project cards from the deck.
-- (Prelude) Shuffle the Prelude deck.
-- (Prelude) Deal each player 4 Preludes from the Prelude deck.
+- **5a.** Shuffle the corporations deck, adding in Corporate Era, Prelude, Venus Next, Colonies, Turmoil and Promo corporations based on what expansions are being used in the game.
+- **5b.** Deal each player 2 corporations.
+  - If any player(s) are new to Terraforming Mars, they can be dealt a Beginner corporation instead of 2 normal corporations from the deck.
+- **5c.** If playing with the optional Prelude, Venus Next, or Colonies corporation variants, deal 1 corporation from the appropriate expansion, and 1 other corporation to each player.
+- **5d.** Deal each player 10 project cards from the deck.
+- **5e.** (Prelude) Shuffle the Prelude deck.
+- **5f.** (Prelude) Deal each player 4 Preludes from the Prelude deck.
 
 **Choosing Starting Cards**
 
-6 Players select 1 of the 2 corporations dealt to them and 0-10 project cards to keep in their starting hand (each project card costs 3 MC to keep.)
-
-- (Prelude) Along with their corporation and starting project cards, if playing the Prelude expansion each player selects 2 out of their 4 Preludes to play.
-- Note that everyone must make decisions on what corporation and Preludes they are playing, and what project cards they are keeping BEFORE corporations and Preludes are revealed by all players.
+- **6.** Players select 1 of the 2 corporations dealt to them and 0-10 project cards to keep in their starting hand (each project card costs 3 MC to keep.)
+- **6b.** (Prelude) Along with their corporation and starting project cards, if playing the Prelude expansion each player selects 2 out of their 4 Preludes to play.
+  - Note that everyone must make decisions on what corporation and Preludes they are playing, and what project cards they are keeping BEFORE corporations and Preludes are revealed by all players.
 
 **Starting Conditions**
 
-7. In turn order, starting with the first player, each player first reveals and plays their corporation card, triggers any immediate corporation effects and gains all associated resources and/or production, pays for their starting cards (3 MC per card, 5 MC for Polyphemos and 1 MC for Terralabs), discards unselected project cards facedown in the discard pile, and returns unselected corporations to the box before the remaining players do the same one by one.
-
-- Note that this process occurs BEFORE the Prelude phase if playing with
-  that expansion; therefore, you must pay for your starting cards before that phase and cannot use money from your Preludes to help pay for cards.
-- Any corporation action/effect that states “As your first action…” is not
-  performed during this step, but only later in the Action phase.
-- Playing your corporation may trigger other players’ corporation effects,
-  and other corporations may trigger yours during this phase.
-- Players using the Beginner corporation get to keep all 10 cards for free.
-- (Prelude) In turn order, starting with the first player, each player plays
-  their two Prelude cards in any order they choose, revealing and completely
-  resolving the effects of the first card before revealing and resolving the
-  second. They then discarding unselected Prelude cards (into the game box.)
-- Playing your Preludes may trigger corporation effects, either yours or
-  those of other players.
-- The order that Preludes are played can matter in many cases (e.g.,
-  money obtained from the first one can be used for the second, or cards obtained from the first Prelude can be played using the second.)
-- If you try to play a prelude card and it turns out to be unplayable for any reason, you must prove this to your opponents, discard it back to the box, and gain 15 MC. [NEW]
-
-
-8. The game begins with the Action phase of the Starting player.
+- **7.** In turn order, starting with the first player, each player first reveals and plays their corporation card, triggers any immediate corporation effects and gains all associated resources and/or production, pays for their starting cards (3 MC per card, 5 MC for Polyphemos and 1 MC for Terralabs), discards unselected project cards facedown in the discard pile, and returns unselected corporations to the box before the remaining players do the same one by one.
+  - Note that this process occurs BEFORE the Prelude phase if playing with that expansion; therefore, you must pay for your starting cards before that phase and cannot use money from your Preludes to help pay for cards.
+  - Any corporation action/effect that states “As your first action…” is not performed during this step, but only later in the Action phase.
+  - Playing your corporation may trigger other players’ corporation effects, and other corporations may trigger yours during this phase.
+  - Players using the Beginner corporation get to keep all 10 cards for free.
+- **7b.** (Prelude) In turn order, starting with the first player, each player plays their two Prelude cards in any order they choose, revealing and completely resolving the effects of the first card before revealing and resolving the second. They then discarding unselected Prelude cards (into the game box.)
+  - Playing your Preludes may trigger corporation effects, either yours or those of other players.
+  - The order that Preludes are played can matter in many cases (e.g., money obtained from the first one can be used for the second, or cards obtained from the first Prelude can be played using the second.)
+  - If you try to play a prelude card and it turns out to be unplayable for any reason, you must prove this to your opponents, discard it back to the box, and gain 15 MC. [NEW]
+- **8.** The game begins with the Action phase of the Starting player.
 
 NOTES: It is possible that early revealed corporation tags may not trigger later revealed corporation effects based on turn order (e.g., a player revealing Viron with a microbe tag as their chosen corporation prior to another player revealing Splice, which grants 2 MC to a player that plays a microbe tag.) Conversely, an earlier revealed corporation could be triggered by one revealed later (e.g., in the previous example, if Splice were revealed earlier in turn order, its ability would be triggered by a player revealing Viron or Recyclon)
 
@@ -313,7 +298,7 @@ Note that blue cards/corporations with red action arrows can only be used once p
 
 ### What are Standard Projects?
 
-Standard Projects include the 5 printed on the player boards (Sell Patents, Power Plant, Asteroid, Aquifer, Greenery, City), 1 on the Venus board (Air Scrapping), 1 with Colonies (Build Colony) and 1 with the TR solo variant (Buffer Gas.)
+Standard Projects include the 6 printed on the player boards (Sell Patents, Power Plant, Asteroid, Aquifer, Greenery, City), 1 on the Venus board (Air Scrapping), 1 with Colonies (Build Colony) and 1 with the TR solo variant (Buffer Gas.)
 
 - Each Standard Project is available to and can be performed by **any player** as one of the two actions on their turn.
 - Standard Projects can be performed an unlimited number of times.
@@ -508,7 +493,7 @@ The following card/action effects are **_optional (non-mandatory)_** – you can
   - A card that states that an Effect MAY be triggered is the exception here – no one can
     force you to invoke it (e.g., “Mars University” [7])
 
-[(Source 1](https://boardgamegeek.com/article/27901395#27901395), [Source 2](https://boardgamegeek.com/article/29279818#29279818), [Source 3](https://boardgamegeek.com/article/29972040#29972040), [Source 4](https://boardgamegeek.com/article/30197493#30197493)▪[Source 5]▪(https://boardgamegeek.com/thread/2374854/article/34114400#34114400)[Source 6)](https://boardgamegeek.com/thread/2374233/article/34114388#34114388)
+[(Source 1](https://boardgamegeek.com/article/27901395#27901395), [Source 2](https://boardgamegeek.com/article/29279818#29279818), [Source 3](https://boardgamegeek.com/article/29972040#29972040), [Source 4](https://boardgamegeek.com/article/30197493#30197493), [Source 5](https://boardgamegeek.com/thread/2374854/article/34114400#34114400), [Source 6)](https://boardgamegeek.com/thread/2374233/article/34114388#34114388)
 
 ### Are Effects in Terraforming Mars cumulative?
 
@@ -656,13 +641,13 @@ There are several general rules to follow when placing tiles on the board:
   - Exceptions include “Noctis City” on the standard (Tharsis) map, “Lava Tube Settlement”
     [50] on the standard (Tharsis) and Elysium maps, and “Urbanized Area”.
 
-- Greenery tiles (unless a card specifies otherwise) MUST be placed next to a **tile** that the active player owns (whether that is a city, or another tile.) For this purpose, the cube placed by “Land Claim” [49] or by the Arcadian Systems corporation DOES NOT count as a tile. If a greenery is the first tile that a player is placing on Mars (i.e., the player does not yet own any tiles on Mars) OR spaces adjacent to his/her tiles are ALL occupied, then the player can choose ANY non-reserved spot to place the greenery.
+- Greenery tiles (unless a card specifies otherwise) MUST be placed next to a **tile** that the active player owns (whether that is a city, or another tile.) For this purpose, the cube placed by “Land Claim” [49] or by the Arcadian Communities corporation DOES NOT count as a tile. If a greenery is the first tile that a player is placing on Mars (i.e., the player does not yet own any tiles on Mars) OR spaces adjacent to his/her tiles are ALL occupied, then the player can choose ANY non-reserved spot to place the greenery.
 
 - Unless a card specifies otherwise, ocean tiles can only be placed on the reserved blue coloured spots on the board.
 
 - No tiles can be played on the reserved blue coloured ocean spots on Mars unless a card says otherwise (there are 3 cards that are exceptions.)
 
-- Only an Arcadian Systems player can place tiles on spots that he/she has reserved.
+- Only an Arcadian Communities player can place tiles on spots that he/she has reserved.
 
 - Only the player that has reserved a spot on the board with “Land Claim” [49] can place a tile there.
 
@@ -725,128 +710,58 @@ You choose these at the same time you are choosing project cards, corporations, 
 
 ### What are the solo starting conditions when playing with X expansion(s)?
 
-TODO
+Refer to the chart below when playing with specific combinations of expansions. VN = Venus Next, P = Prelude, C = Colonies
 
-<!-- Refer to the chart below when playing with specific combinations of expansions. VN = Venus Next, P = Prelude, C = Colonies
-Expansions
-Generations
-Solo
-Starting
-Starting MC
-World
-Included
-before
-Goal
-variant
-TR
-production*  Government?
-VN (P) (C)
-game end
-**X **
-**X **
-**X **
-14
-14
-0
-N
-Standard
-**X **
-✓**  X **
-14
-12
-0
-N
-Max oxygen, temperature,
-(w/o VN)
-**X **
-**X**
-✓
-14
-14
--2
-N
-and ocean tiles
-**X **
-✓**  **✓
-14
-12
--2
-N
-✓**  X  X**
-14
-14
-0
-Y
-Standard
-✓**  **✓**  X**
-14
-12
-0
-Y
-Max oxygen, temperature,
-(w/ VN)
-✓**  X  **✓
-14
-14
--2
-Y
-ocean tiles and Venus
-✓**  **✓**  **✓
-14
-12
--2
-Y
-**X **
-**X **
-**X**
-14
-14
-0
-N
-✓**  X**  **X **
-14
-14
-0
-Y
-**X **
-✓**  X**
-14
-12
-0
-N
-TR Solo/
-**X **
-**X **
-✓
-14
-14
--2
-N
-Reach a TR of 63
-TR63
-✓**  **✓**  X**
-14
-12
-0
-Y
-✓  **X**  ✓
-14
-14
--2
-Y
-**X**
-✓  ✓
-14
-12
--2
-N
-✓**  **✓  ✓
-14
-12
--2
-Y
-*Not including corporation or Prelude production
--->
+<table>
+  <thead>
+    <tr>
+      <th rowspan="2">Solo variant</th>
+      <th colspan="3">Expansions Included</th>
+      <th rowspan="2">Starting TR</th>
+      <th rowspan="2">Generations before game end</th>
+      <th rowspan="2">Starting MC production*</th>
+      <th rowspan="2">World Government?</th>
+      <th rowspan="2">Goal</th>
+    </tr>
+    <tr>
+      <th>VN</th>
+      <th>P</th>
+      <th>C</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td rowspan="4">Standard (w/o VN)</td>
+      <td>✗</td><td>✗</td><td>✗</td><td>14</td><td>14</td><td>0</td><td>N</td>
+      <td rowspan="4">Max oxygen, temperature, and ocean tiles</td>
+    </tr>
+    <tr><td>✗</td><td>✓</td><td>✗</td><td>14</td><td>12</td><td>0</td><td>N</td></tr>
+    <tr><td>✗</td><td>✗</td><td>✓</td><td>14</td><td>14</td><td>-2</td><td>N</td></tr>
+    <tr><td>✗</td><td>✓</td><td>✓</td><td>14</td><td>12</td><td>-2</td><td>N</td></tr>
+    <tr>
+      <td rowspan="4">Standard (w/ VN)</td>
+      <td>✓</td><td>✗</td><td>✗</td><td>14</td><td>14</td><td>0</td><td>Y</td>
+      <td rowspan="4">Max oxygen, temperature, ocean tiles and Venus</td>
+    </tr>
+    <tr><td>✓</td><td>✓</td><td>✗</td><td>14</td><td>12</td><td>0</td><td>Y</td></tr>
+    <tr><td>✓</td><td>✗</td><td>✓</td><td>14</td><td>14</td><td>-2</td><td>Y</td></tr>
+    <tr><td>✓</td><td>✓</td><td>✓</td><td>14</td><td>12</td><td>-2</td><td>Y</td></tr>
+    <tr>
+      <td rowspan="8">TR Solo/TR63</td>
+      <td>✗</td><td>✗</td><td>✗</td><td>14</td><td>14</td><td>0</td><td>N</td>
+      <td rowspan="8">Reach a TR of 63</td>
+    </tr>
+    <tr><td>✓</td><td>✗</td><td>✗</td><td>14</td><td>14</td><td>0</td><td>Y</td></tr>
+    <tr><td>✗</td><td>✓</td><td>✗</td><td>14</td><td>12</td><td>0</td><td>N</td></tr>
+    <tr><td>✗</td><td>✗</td><td>✓</td><td>14</td><td>14</td><td>-2</td><td>N</td></tr>
+    <tr><td>✓</td><td>✓</td><td>✗</td><td>14</td><td>12</td><td>0</td><td>Y</td></tr>
+    <tr><td>✓</td><td>✗</td><td>✓</td><td>14</td><td>14</td><td>-2</td><td>Y</td></tr>
+    <tr><td>✗</td><td>✓</td><td>✓</td><td>14</td><td>12</td><td>-2</td><td>N</td></tr>
+    <tr><td>✓</td><td>✓</td><td>✓</td><td>14</td><td>12</td><td>-2</td><td>Y</td></tr>
+  </tbody>
+</table>
+
+\*Not including corporation or Prelude production
 
 **Further notes:**
 
@@ -1072,10 +987,9 @@ The 6 MC cost for placing a bonus is an effect that can be resolved any time dur
 
 Cards that are specific to volcanic areas (e.g., “Lava Tube Settlement” [50]) can be placed ANYWHERE on the Hellas board (as there are no volcanic areas.)
 
-Corporation Clarifications
-Card types: S = Standard, CE = Corporate Era, VN = Venus Next, P = Prelude, PRO = Promo, C = Colonies, T = Turmoil, B = Big Box **Corporation **
-**Type **
-**Notes/Clarifications **
+## Corporation Clarifications
+
+Card types: S = Standard, CE = Corporate Era, VN = Venus Next, P = Prelude, PRO = Promo, C = Colonies, T = Turmoil, B = Big Box
 
 ### Aphrodite (VN)
 
@@ -1202,7 +1116,7 @@ Reducing production as required by a card however is MANDATORY; if you do not wa
 
 If both of a player’s actions on a turn are attacks (either removing resources or production from an opponent) Mons Insurance has to pay 3 MC for each instance to the respective victim (even if the victim of both attacks was the same) for a total of 6 MC.
 
-When any cards state to “steal” resources, this counts as a single action of removing resources from one player and adding them to another player (“Hire Raiders” [58], “Law Suit” [59], “Air Raid”.) The Mons Insurance effect cannot be triggered in between the removal and addition of resources; the full transfer of resources must be resolved, and THEN Mons Insurance must compensate the victim.
+When any cards state to “steal” resources, this counts as a single action of removing resources from one player and adding them to another player (“Hired Raiders” [58], “Law Suit” [59], “Air Raid”.) The Mons Insurance effect cannot be triggered in between the removal and addition of resources; the full transfer of resources must be resolved, and THEN Mons Insurance must compensate the victim.
 
 If the ability of the Pharmacy Union corporation is triggered by another player playing a microbe tag (lose 4 MC and add a disease token), Mons Insurance DOES NOT have to compensate that player for the loss, as it is the ability of Pharmacy Union that resulted in the loss of resources, not the other player.
 
@@ -1469,7 +1383,7 @@ In solo play, the “Fund an Award for Free” effect is not used.
 
 ## Project Card Clarifications
 
-Card types: S = Standard, CE = Corporate Era, VN = Venus Next, P = Prelude, PRO = Promo, C = Colonies, T = Turmoil, (T/PRO) = Turmoil Promo, B/PRO = Big Box Promo **Number **
+Card types: S = Standard, CE = Corporate Era, VN = Venus Next, P = Prelude, PRO = Promo, C = Colonies, T = Turmoil, (T/PRO) = Turmoil Promo, B/PRO = Big Box Promo
 
 ### Adaptation Technology 153 (S)
 
@@ -1516,7 +1430,7 @@ Note that if you choose to consume a cube on “Ants” and replace it with anot
 
 [(Source)](https://boardgamegeek.com/article/24387139#24387139)
 
-### Applied Science (?) (PRO)
+### Applied Science P43 (PRO)
 
 If Applied Science is your only card with at least 1 resource, and it has exactly 1 resource on it, you cannot use the second option of removing one resource to add 1 resource.
 
@@ -1726,13 +1640,6 @@ While the text on early versions of this project state “Effect: When you play 
 
 [(Source)](https://boardgamegeek.com/thread/2559952/article/36521772#36521772)
 
-### Power Supply Consortium 160 (CE)
-
-While the production effects of the card are MANDATORY, they
-can be resolved in any order. As such, if no player has energy production, this card can still be played to raise your own energy production and then reduce it again (i.e., if you required the tag, etc..)
-
-[(Source)](https://boardgamegeek.com/thread/3143578/article/42862758#42862758)
-
 ### Eos Chasma National Park 026 (S)
 
 If you have no animal cards in play when you play Eos Chasma, you may ignore this effect and resolve the other effects (2 MC production, 3 plants.)
@@ -1753,7 +1660,7 @@ When playing this card, you can choose to obtain _either_ option for resources, 
 When scoring this card at end game, Jovian tags on your
 corporation and on your Preludes count towards the score.
 
-### GHG Producing Bacteria 033 (S)
+### GHG Producing Bacteria 034 (S)
 
 You may keep adding microbes to this card (with no effect) even
 after the temperature has been maxed out.
@@ -1781,9 +1688,8 @@ When counting tags to determine MC production, each wild tag can only be counted
 When playing any solo variant of the game, you steal 3 MC or 2 Steel from your neutral opponent (i.e., take the resources from the general supply.) The “steal” action is a simultaneous removal of resources from an opponent and addition of resources to the active player, rather than two separate actions. As such, it cannot be split up for the purposes of resolving the effect of the Mons Insurance corporation.
 
 [(Source)](https://boardgamegeek.com/thread/2300815/article/36488491#36488491)
-231 (VN)
 
-### Hydrogen to Venus
+### Hydrogen to Venus 231 (VN)
 
 All floaters obtained from this card must be placed on a single Venus card, and cannot be split amongst multiple cards.
 
@@ -1826,9 +1732,9 @@ You may perform this action even if you do not have the required 3 MC to buy the
 
 [(Source)](https://boardgamegeek.com/article/28573169#28573169)
 
-### Io Mining 092 (CE)
+### Io Mining Industries 092 (CE)
 
-When scoring this card at end game, Jovian tags on your Industries corporation and on your Preludes count towards the score.
+When scoring this card at end game, Jovian tags on your corporation and on your Preludes count towards the score.
 
 ### Ironworks [36] 101 (S)
 
@@ -2482,7 +2388,7 @@ If taking a microbe/animal resource, it must go on the card that triggered “Vi
 
 If playing a card with multiple applicable tags (e.g., both a plant and an animal tag) each tag will trigger “Viral Enhancers” separately, and can be resolved separately (e.g., playing “Ecological Zone” [4] and taking a plant for one tag and an animal for the other.)
 
-If the Ecology Experts prelude is used to play this card, then the tags on the prelude WOULD trigger “Viral Enhancers” to grant 2 plants, as playing “Decomposers” is an effect that is part of the action of playing the Ecology Experts prelude.
+If the Ecology Experts prelude is used to play this card, then the tags on the prelude WOULD trigger “Viral Enhancers” to grant 2 plants, as playing “Viral Enhancers” is an effect that is part of the action of playing the Ecology Experts prelude.
 
 [(Source)](https://boardgamegeek.com/article/23907366#23907366)
 
@@ -2518,7 +2424,7 @@ This card CAN be played during the Prelude phase with the Ecology Experts or Exc
 
 ## Milestone/Award Clarifications
 
-Boards: S = Standard, H = Hellas, E = Elysium, A = All; Type: M = Milestone, A = Award \*\*Milestone/Award Board:Type Notes/Clarifications
+Boards: S = Standard, H = Hellas, E = Elysium, A = All; Type: M = Milestone, A = Award
 
 ### Banker S:A
 
@@ -2629,7 +2535,7 @@ If playing with the Venus Next expansion, this Award is added to the 5 existing 
 When played, this Prelude requires you to reveal cards (to all players) from the
 deck until you find two cards with a space tag; then, take those cards into hand and discard all other cards that were drawn. Both the cards that are drawn and discarded (if any) and the cards taken into hand should be visible to all players.
 
-## Ecology Experts
+### Ecology Experts
 
 When playing a card from hand, ONLY global requirements (temperature, ocean, oxygen, or Venus) can be ignored. Other requirements must be satisfied. Note that all 4 global parameters can be ignored (some translations of the card note only 3, which is an error.)
 
@@ -2982,7 +2888,7 @@ This document was compiled by Jeffrey Anchan. Thanks to Jacob Fryxelius for desi
 
 [27] Mercurian Alloys (Blue Card, 3 MC, 2 Science tag requirement), _Effect: Your titanium resources are worth 1 MC extra._
 
-[28] Rego Plastics (Blue Card, 10 MC), _Effect: Your titanium resources are worth 1 MC extra._
+[28] Rego Plastics (Blue Card, 10 MC), _Effect: Your steel resources are worth 1 MC extra._
 
 [29] Aquifer Pumping (18 MC, Blue Card), _Action: Spend 8 MC to place 1 ocean tile. Steel may be used as if you were playing a building card._
 
