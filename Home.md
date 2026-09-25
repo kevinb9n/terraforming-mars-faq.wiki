@@ -6,7 +6,7 @@ Transferred to Markdown by Robert Konigsberg
 
 Source: https://boardgamegeek.com/filepage/199985/comprehensive-faq-and-card-clarification-reference
 
-A copy of the source document is available here: [FAQ v1.8 (PDF)](./FAQ_v1.8.pdf)
+A copy of the source document is available here: [FAQ v1.8 (PDF)](./FAQ_v1.8.pdf). The previous version is also available: [FAQ v1.7 (PDF)](./FAQ_v1.7.pdf)
 
 ## A Note About The Markdown Version
 
@@ -3757,6 +3757,149 @@ The Ruling Policy of this party stacks with the effects of “[Advanced Alloys](
 Wild tags cannot be used to obtain the Ruling Bonus as these tags are not considered any tag unless used during an action (and Ruling Bonuses are resolved during the Solar Phase NOT the Action Phase).
 
 [(Source)](https://boardgamegeek.com/thread/2701800/article/38190191#38190191)
+
+## Numerical List of Cited Project Cards
+
+| Number | Type | Card |
+|---|---|---|
+| 2 | CE | [Asteroid Mining Consortium](#asteroid-mining-consortium-002-ce) |
+| 5 | S | [Search for Life](#search-for-life-005-s) |
+| 6 | CE | [Inventor’s Guild](#inventors-guild-006-ce) |
+| 7 | S | [Martian Rails](#martian-rails-007-s) |
+| 8 | S | [Capital](#capital-008-s) |
+| 12 | S | [Water Import from Europa](#water-import-from-europa-012-s) |
+| 13 | CE | [Space Elevator](#space-elevator-013-ce) |
+| 17 | S | [Noctis City](#noctis-city-017-s) |
+| 20 | S | [Research Outpost](#research-outpost-020-s) |
+| 23 | S | [Arctic Algae](#arctic-algae-023-s) |
+| 24 | S | [Predators](#predators-024-s) |
+| 26 | S | [Eos Chasma National Park](#eos-chasma-national-park-026-s) |
+| 31 | S | [Optimal Aerobraking](#optimal-aerobraking-031-s) |
+| 33 | S | [GHG Producing Bacteria](#ghg-producing-bacteria-034-s) |
+| 33 | S | [Regolith Eaters](#regolith-eaters-033-s) |
+| 35 | S | [Ants](#ants-035-s) |
+| 37 | S | [Nitrogen-Rich Asteroid](#nitrogen-rich-037-s) |
+| 38 | S | [Rover Construction](#rover-construction-038-s) |
+| 44 | S | [Natural Preserve](#natural-preserve-044-s) |
+| 50 | CE | [Virus](#virus-050-ce) |
+| 59 | S | [Mangrove](#mangrove-059-s) |
+| 64 | CE | [Mining Area](#mining-area-064-ce) |
+| 66 | CE | [Land Claim](#land-claim-066-ce) |
+| 67 | S | [Mining Rights](#mining-rights-067-s) |
+| 69 | CE | [Electro Catapult](#electro-catapult-069-ce) |
+| 71 | CE | [Advanced Alloys](#advanced-alloys-071-ce) |
+| 72 | S | [Birds](#birds-072-s) |
+| 73 | CE | [Mars University](#mars-university-073-ce) |
+| 74 | CE | [Viral Enhancers](#viral-enhancers-074-ce) |
+| 76 | S | [Space Mirrors](#space-mirrors-076-s) |
+| 81 | S | [Ganymede Colony](#ganymede-colony-081-s) |
+| 85 | CE | [Commercial District](#commercial-district-085-ce) |
+| 86 | CE | [Robotic Workforce](#robotic-workforce-086-ce) |
+| 90 | CE | [Research](#research-090-ce) |
+| 92 | CE | [Io Mining Industries](#io-mining-industries-092-ce) |
+| 99 | CE | [Toll Station](#toll-station-099-ce) |
+| 101 | S | [Ironworks](#ironworks-101-s) |
+| 103 | S | [Steelworks](#steelworks-103-s) |
+| 104 | S | [Ore Processor](#ore-processor-104-s) |
+| 105 | CE | [Earth Office](#earth-office-105-ce) |
+| 109 | CE | [Media Group](#media-group-109-ce) |
+| 110 | CE | [Business Network](#business-network-110-ce) |
+| 124 | CE | [Hired Raiders](#hired-raiders-124-ce) |
+| 125 | CE | [Hackers](#hackers-125-ce) |
+| 128 | S | [Ecological Zone](#ecological-zone-128-s) |
+| 131 | S | [Decomposers](#decomposers-131-s) |
+| 133 | S | [Symbiotic Fungus](#symbiotic-fungus-133-s) |
+| 140 | S | [Lava Flows](#lava-flows-140-s) |
+| 149 | CE | [CEO’s Favorite Project](#ceos-favorite-project-149-ce) |
+| 152 | S | [Insulation](#insulation-152-s) |
+| 153 | S | [Adaptation Technology](#adaptation-technology-153-s) |
+| 154 | CE | [Caretaker Contract](#caretaker-contract-154-ce) |
+| 156 | CE | [Standard Technology](#standard-technology-156-ce) |
+| 160 | CE | [Power Supply Consortium](#power-supply-consortium-160-ce) |
+| 172 | S | [Pets](#pets-172-s) |
+| 173 | CE | [Protected Habitats](#protected-habitats-173-ce) |
+| 174 | S | [Protected Valley](#protected-valley-174-s) |
+| 175 | CE | [Satellites](#satellites-175-ce) |
+| 178 | S | [Heat Trappers](#heat-trappers-178-s) |
+| 185 | CE | [Olympus Conference](#olympus-conference-185-ce) |
+| 187 | S | [Aquifer Pumping](#aquifer-pumping-187-s) |
+| 190 | S | [Local Heat Trapping](#local-heat-trapping-190-s) |
+| 193 | S | [Plantation](#plantation-193-s) |
+| 194 | CE | [Power Infrastructure](#power-infrastructure-194-ce) |
+| 195 | CE | [Indentured Workers](#indentured-workers-195-ce) |
+| 198 | S | [Immigration Shuttles](#immigration-shuttles-198-s) |
+| 200 | S | [Immigrant City](#immigrant-city-200-s) |
+| 201 | CE | [Energy Tapping](#energy-tapping-201-ce) |
+| 206 | S | [Special Design](#special-design-206-s) |
+| 207 | CE | [Medical Lab](#medical-lab-207-ce) |
+| 210 | PRO | [Self-Replicating Robots](#self-replicating-robots-210-pro) |
+| 217 | VN | [Atmoscoop](#atmoscoop-217-vn) |
+| 219 | VN | [Corroder Suits](#corroder-suits-219-vn) |
+| 222 | VN | [Dirigibles](#dirigibles-222-vn) |
+| 227 | VN | [Freyja Biodomes](#freyja-biodomes-227-vn) |
+| 230 | VN | [Gyropolis](#gyropolis-230-vn) |
+| 231 | VN | [Hydrogen to Venus](#hydrogen-to-venus-231-vn) |
+| 238 | VN | [Maxwell Base](#maxwell-base-238-vn) |
+| 243 | VN | [Rotator Impacts](#rotator-impacts-243-vn) |
+| 247 | VN | [Sponsored Academies](#sponsored-academies-247-vn) |
+| 249 | VN | [Stratospheric Birds](#stratospheric-birds-249-vn) |
+| 251 | VN | [Sulfur-Eating Bacteria](#sulfur-eating-bacteria-251-vn) |
+| 255 | VN | [Venus Governor](#venus-governor-255-vn) |
+| C02 | C | [Air Raid](#air-raid-c02-c) |
+| C02 | C/PRO | [Jovian Lanterns](#jovian-lanterns-c02-cpro) |
+| C04 | C | [Community Services](#community-services-c04-c) |
+| C05 | C | [Conscription](#conscription-c05-c) |
+| C07 | C | [Cryo-Sleep](#cryo-sleep-c07-c) |
+| C19 | C | [Jupiter Floating Station](#jupiter-floating-station-c19-c) |
+| C20 | C | [Luna Governor](#luna-governor-c20-c) |
+| C23 | C | [Market Manipulation](#market-manipulation-c23-c) |
+| C24 | C | [Martian Zoo](#martian-zoo-c24-c) |
+| C26 | C | [Minority Refuge](#minority-refuge---c26-c) |
+| C29 | C | [Pioneer Settlement](#pioneer-settlement-c29-c) |
+| C30 | C | [Productive Outpost](#productive-outpost-c30-c) |
+| C34 | C | [Research Colony](#research-colony-c34-c) |
+| C35 | C | [Rim Freighters](#rim-freighters-c35-c) |
+| C39 | C | [Space Port](#space-port-c39-c) |
+| C40 | C | [Space Port Colony](#space-port-colony-c40-c) |
+| C41 | C | [Spin-off Department](#spin-off-department-c41-c) |
+| C44 | C | [Titan Floating Launch-Pad](#titan-floating-launch-pad-c44-c) |
+| C45 | C | [Titan Shuttles](#titan-shuttles-c45-c) |
+| C46 | C | [Trade Envoys](#trade-envoys-c46-c) |
+| C47 | C | [Trading Colony](#trading-colony-c47-c) |
+| P37 | P | [Lava Tube Settlement](#lava-tube-settlement-p37-p) |
+| P39 | P | [Psychrophiles](#psychrophiles-p39-p) |
+| P40 | P | [Research Coordination](#research-coordination-p40-p) |
+| T02 | T | [Banned Delegate](#banned-delegate-t02-t) |
+| T03 | T | [Cultural Metropolis](#cultural-metropolis-t03-t) |
+| T04 | T | [Diaspora Movement](#diaspora-movement-t04-t) |
+| T05 | T | [Event Analysts](#event-analysts-t05-t) |
+| T06 | T | [GMO Contract](#gmo-contract-t06-t) |
+| T07 | T | [Martian Media Center](#martian-media-center-t07-t) |
+| T11 | T | [Recruitment](#recruitment-t11-t) |
+| T12 | T | [Red Tourism Wave](#red-tourism-wave-t12-t) |
+| T15 | T | [Wildlife Dome](#wildlife-dome-t15-t) |
+| T16 | T | [Vote of No Confidence](#vote-of-no-confidence-t16-t) |
+| X02 | T/PRO | [Project Inspection](#project-inspection-x02-tpro) |
+| X03 | T/PRO | [Energy Market](#energy-market-x03-tpro) |
+| X04 | T/PRO | [Hi-Tech Lab](#hi-tech-lab-x04-tpro) |
+| X05 | T/PRO | [Interplanetary Trade](#interplanetary-trade-x05-tpro) |
+| X06 | T/PRO | [Law Suit](#law-suit-x06-tpro) |
+| X07 | T/PRO | [Mercurian Alloys](#mercurian-alloys-x07-tpro) |
+| X09 | T/PRO | [Political Alliance](#political-alliance-x09-tpro) |
+| X10 | T/PRO | [Rego Plastics](#rego-plastics-x10-tpro) |
+| X11 | T/PRO | [Saturn Surfing](#saturn-surfing-x11-tpro) |
+| X12 | T/PRO | [Stanford Torus](#stanford-torus-x12-tpro) |
+| X17 | B/PRO | [Cutting Edge Technology](#cutting-edge-technology-x17-bpro) |
+| X19 | B/PRO | [Directed Impactors](#directed-impactors-x19-bpro) |
+| X21 | B/PRO | [Meltworks](#meltworks-x21-bpro) |
+| X23 | B/PRO | [Diversity Support](#diversity-support-x23-bpro) |
+| X25 | B/PRO | [Topsoil Contract](#topsoil-contract-x25-bpro) |
+| X30 | B/PRO | [Meat Industries](#meat-industries-x30-bpro) |
+| X32 | B/PRO | [Deimos Down](#deimos-down-x32-bpro) |
+| X32 | B/PRO | [Great Dam](#great-dam-x32-bpro) |
+| X33 | B/PRO | [Magnetic Field Generators](#magnetic-field-generators-x33-bpro) |
+| X35 | PRO | [Bactoviral Research](#bactoviral-research-x35-pro) |
+| X38 | PRO | [Outdoor Sports](#outdoor-sports-x38-pro) |
 
 ## Acknowledgements
 
