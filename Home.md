@@ -214,7 +214,7 @@ Terraform Rating (TR) is earned from global parameters (oceans, oxygen, temperat
 
 ### Can I play the game with X expansion and without Y expansion?
 
-Yes. Every expansion can be incorporated into the game individually and is not dependent on any other expansion. You can play with all expansions simultaneously, or just choose some (in any combination)!
+Yes, except that Prelude 2 requires Prelude. Every other expansion can be incorporated into the game individually and is not dependent on any other expansion. You can play with all expansions simultaneously, or just choose some, subject to that exception!
 
 ## FAQ: Cards and Actions
 
@@ -315,7 +315,7 @@ The Wild tag can only be chosen to represent another tag by the owner of the tag
 Only at the time when the card is played. At this point, the tags on an event matter for the following situations:
 
 - If you have a discount on a specific tag, this would apply to the event in question.
-- If the tag for the event triggers an effect on another card (e.g., a Science tag triggering “[Olympus Conference](#olympus-conference-185-ce)”, allowing you to discard a card from hand and draw another) this would apply when it is played.
+- If the tag for the event triggers an effect on another card (e.g., a Science tag triggering “[Mars University](#mars-university-073-ce)”, allowing you to discard a card from hand and draw another) this would apply when it is played.
 - If an event has a space tag, you can use titanium towards its costs.
 - If the event card has you count tags in play, the appropriate tag on _that event_ would count towards that tally.
 
@@ -529,7 +529,7 @@ The following card/action effects are mandatory (must be satisfied in order to p
 - When trading with a colony adds resources to a card and you have a card that can hold those resources. You must add these resources to the appropriate cards if you have the ability to do so. Conversely, however, you are allowed to trade on a colony even if you cannot hold the resources it grants (e.g., trading with [Enceladus](#enceladus) when you have no microbe cards.) In this case you would trade as normal, and the awarded microbes would not be added (mostly applicable when blocking another player.)
 
 - If your corporation has action to be performed “as your first action”, this action MUST be
-  performed before you can perform any other actions (assuming you are able to.) If for any reason you are not able to perform your mandatory first action (e.g., if all 3 Awards are claimed before starting your turn as [Vitor](#vitor-p)), you can skip this and proceed with other actions instead.
+  performed before you can perform any other actions (assuming you are able to.) If for any reason you are not able to perform your mandatory first action (e.g., if there is no valid space to place a colony as [Poseidon](#card-poseidon)), you can skip this and proceed with other actions instead.
   - If you pass without performing any actions in the first generation, you must still perform your mandatory first action in the next generation, if possible!
 
 The following card/action effects are **_optional (non-mandatory)_** – you can play the card or perform the action even if the effect is not met:
@@ -1841,7 +1841,7 @@ While the text on early versions of this project state “Effect: When you play 
 
 ### Electro Catapult 069 (CE)
 
-Having the “[Advanced Alloys](#advanced-alloys-071-ce)” or “[Rego Plastics](#rego-plastics-x10-tpro)” cards would not alter the 5 M€ gained if spending steel on this card action.
+Having the “[Advanced Alloys](#advanced-alloys-071-ce)” or “[Rego Plastics](#rego-plastics-x10-tpro)” cards would not alter the 7 M€ gained if spending steel on this card action.
 
 However, “[Advanced Alloys](#advanced-alloys-071-ce)” and/or “[Rego Plastics](#rego-plastics-x10-tpro)”, would increase the value of steel used to pay for the card when first playing it (given that it has a building tag.)
 
@@ -2102,7 +2102,7 @@ Both manipulated tracks must be different (the track that is raised and the one 
 
 ### Mars University 073 (CE)
 
-The effect of this card is optional – you need not use its trigger if you do not want to. You cannot, however, draw a card without first discarding one when you choose to use the effect (i.e. the order of the effects is specified, and a card from hand must be discarded BEFORE another can be drawn.) “[Research](#research-090-ce)” will trigger this effect twice, but you must draw and discard in two separate actions (drawing and discarding from the first trigger before drawing and discarding for the second.)
+The effect of this card is optional – you need not use its trigger if you do not want to. You cannot, however, draw a card without first discarding one when you choose to use the effect (i.e. the order of the effects is specified, and a card from hand must be discarded BEFORE another can be drawn.) “[Research](#research-090-ce)” triggers this effect twice, and each trigger resolution is optional. For each trigger you choose to resolve, discard a card before drawing a card. If you use both triggers, finish the first discard/draw before resolving the second. These trigger resolutions are not separate actions.
 
 Note that you must discard a card FIRST, before drawing a new one; this is not a case where you can choose the order in which to resolve the Effect.
 
@@ -2875,7 +2875,7 @@ Any type of resource on a project, corporation or Prelude card in play counts to
 
 Resources that are on an unplayed card placed on “[Self-Replicating Robots](#self-replicating-robots-210-pro)”, however, are NOT counted towards Excentric.
 
-([Source 1](https://boardgamegeek.com/article/27647699#27647699), [Source 2](https://boardgamegeek.com/article/26880799#26880799))
+([Source](https://boardgamegeek.com/article/26880799#26880799))
 
 ### Farmer V/X:M
 
@@ -3027,8 +3027,6 @@ This Award is tallied after the final production phase and final conversion of p
 
 Description: 1 city, 1 greenery and 1 special tile.
 
-This Award is tallied after the final production phase and final conversion of plants to forest tiles for board placement.
-
 This Milestone counts cities both on and off Mars. In addition, the “[Capital](#capital-008-s)” card (white city) is a city for all purposes including for this Milestone.
 
 Special tiles refer to any unique tiles associated with a specific card e.g. “[Mining Rights](#mining-rights-067-s)”, “[Restricted Area](#card-restricted-area)”, “[Ecological Zone](#ecological-zone-128-s)” etc. In the base game these are designated by brown cardboard tiles (with special symbols on each that match the card).
@@ -3074,13 +3072,11 @@ Description: Having 2 of each standard resource after paying the claim cost.
 
 This Milestone requires you to have at least 10 M€ to claim it (in addition to 2 of every other standard resource – steel, titanium, plants, energy, and heat), so that after you pay 8 M€ to claim it you have 2 or more M€ remaining.
 
-Note that 2 individual resources of each type are required for this award, NOT production.
+Note that 2 individual resources of each type are required for this milestone, NOT production.
 
 ### Metallurgist X:M
 
 Description: 6 (Milestones and Awards)/5 ([Utopia Planitia](#utopia-planitia)) steel and titanium production combined.
-
-When playing with the [Terra Cimmeria](#terra-cimmeria) board version of this milestone, any combination of 5 Earth, Jovian or Venus tags are required to claim this.
 
 ### Metropolist U/X:A
 
@@ -3428,8 +3424,7 @@ Conversely, the [Greens](#greens) are the ruling party during the Prelude phase 
 
 ### Experimental Forest
 
-This greenery must follow all normal greenery placement rules – i.e., it must be
-placed next to a tile you own, unless it is your very first tile on Mars.
+This greenery must follow [the normal greenery placement rules](#what-are-the-rules-for-placing-tiles).
 
 This Prelude requires you to reveal cards (to all players) from the deck until you find two cards with a plant tag; then, take those cards into hand and discard all other cards that were drawn. Both the cards that are drawn and discarded (if any) and the cards taken into hand should be visible to all players.
 
@@ -3592,7 +3587,7 @@ colony _(max 5)_. Gain 1 titanium for each influence.”
 - The original text did not include the “(max 5)”, when in fact you can
   count only maximum 5 colonies for the event resolution.
 
-The first part of the event grants 1 M€ for each colony YOU own.
+The first part of the event increases your M€ production by 1 step per colony YOU own, up to a maximum of 5 steps.
 
 ([Source](https://boardgamegeek.com/article/33629564#33629564))
 
@@ -4129,7 +4124,7 @@ This document was compiled by Jeffrey Anchan. Thanks to Jacob Fryxelius for desi
 
 <a name="card-stratospheric-expedition"></a>Stratospheric Expedition (12 M€, Event, 1 VP), _Add 2 floaters to ANY CARD. Draw 2 Venus cards._
 
-[Symbiotic Fungus](#symbiotic-fungus-133-s) (4 M€, Blue Card, Maximum -14°C Temperature Requirement), _Top - Action: Add a microbe to ANOTHER card. Bottom - Requires -14°C or warmer._
+[Symbiotic Fungus](#symbiotic-fungus-133-s) (4 M€, Blue Card, Minimum -14°C Temperature Requirement), _Top - Action: Add a microbe to ANOTHER card. Bottom - Requires -14°C or warmer._
 
 <a name="card-tardigrades"></a>Tardigrades (4 M€, Blue Card), _Top - Action: Add 1 microbe to this card. Bottom - 1 VP per 4 microbes on this card._
 
