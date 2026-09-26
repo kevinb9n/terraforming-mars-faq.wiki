@@ -1,2 +1,1 @@
-- Use `[NEW]` for a new ruling and `[EDIT]` for a substantive correction to the source. Routine spelling, punctuation, formatting, and link repairs do not need a label.
 - `origin` is the writable wiki of `kevinb9n/terraforming-mars-faq`; `upstream` is the original `terraforming-mars/faq.wiki.git`. Push only to `origin`.

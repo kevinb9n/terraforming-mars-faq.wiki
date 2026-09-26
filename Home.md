@@ -10,7 +10,7 @@ A copy of the source document is available here: [FAQ v1.8 (PDF)](./FAQ_v1.8.pdf
 
 ## A Note About The Markdown Version
 
-**Any place where this FAQ differs from its source document, trust the source document, unless specifically noted. Look for [NEW] and [EDIT] tags through the document for local contributions.**
+**Any place where this FAQ differs from its source document, trust the source document, unless specifically noted.**
 
 Thank you Jeffrey for this amazing resource, which I have taken to reading a little more every week. It hasn't made me better at the game yet, though.
 
@@ -1611,7 +1611,7 @@ Note that if you choose to consume a cube on “Ants” and replace it with anot
 
 ### Applied Science P43 (PRO)
 
-[NEW] If “Applied Science” is your only card with at least 1 resource, and it has exactly 1 resource on it, you cannot use the second option of removing one resource to add 1 resource.
+If “Applied Science” is your only card with at least 1 resource, and it has exactly 1 resource on it, you cannot use the second option of removing one resource to add 1 resource.
 
 ([Source](https://boardgamegeek.com/article/42907957#42907957))
 
@@ -4075,6 +4075,4 @@ The contribution guide below serves two purposes: 1) to keep this version from d
 
 * Contributions will only be accepted in the form of GitHub pull requests.
 
-* If the contribution represents a new ruling, add [NEW] at or near the start of your addition.
-* If the contribution represents a correction, add [EDIT] at or near the start of your correction.
 * Formatting and spelling corrections are welcome.
